@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="1100" height="680" fill="#ffffff"/>
+  <text x="550" y="32" text-anchor="middle" font-size="18" font-weight="bold" fill="#111">Entity-Relationship Diagram (3NF Retail Order &amp; Supplier Schema)</text>
+
+  <!-- Relationship Lines -->
+  <!-- categories (1) to products (0..N) -->
+  <line x1="250" y1="125" x2="400" y2="125" stroke="#333" stroke-width="1.8"/>
+  <text x="262" y="118" font-size="11" fill="#333">1</text>
+  <text x="368" y="118" font-size="11" fill="#333">0..*</text>
+
+  <!-- products (1) to product_suppliers (1..N) -->
+  <line x1="660" y1="150" x2="800" y2="150" stroke="#333" stroke-width="1.8"/>
+  <text x="670" y="143" font-size="11" fill="#333">1</text>
+  <text x="768" y="143" font-size="11" fill="#333">1..*</text>
+
+  <!-- suppliers (1) to product_suppliers (0..N) -->
+  <line x1="930" y1="350" x2="930" y2="235" stroke="#333" stroke-width="1.8"/>
+  <text x="938" y="340" font-size="11" fill="#333">1</text>
+  <text x="938" y="252" font-size="11" fill="#333">0..*</text>
+
+  <!-- products (1) to order_items (0..N) -->
+  <line x1="530" y1="250" x2="530" y2="410" stroke="#333" stroke-width="1.8"/>
+  <text x="538" y="268" font-size="11" fill="#333">1</text>
+  <text x="538" y="398" font-size="11" fill="#333">0..*</text>
+
+  <!-- customers (1) to orders (0..N) -->
+  <line x1="145" y1="380" x2="145" y2="460" stroke="#333" stroke-width="1.8"/>
+  <text x="153" y="396" font-size="11" fill="#333">1</text>
+  <text x="153" y="450" font-size="11" fill="#333">0..*</text>
+
+  <!-- orders (1) to order_items (1..N) -->
+  <line x1="270" y1="520" x2="400" y2="520" stroke="#333" stroke-width="1.8"/>
+  <text x="280" y="512" font-size="11" fill="#333">1</text>
+  <text x="368" y="512" font-size="11" fill="#333">1..*</text>
+
+  <!-- Table: categories -->
+  <g transform="translate(30, 75)">
+    <rect width="220" height="90" fill="#f8f9fa" stroke="#222" stroke-width="1.5"/>
+    <rect width="220" height="28" fill="#e9ecef" stroke="#222" stroke-width="1.5"/>
+    <text x="110" y="19" text-anchor="middle" font-weight="bold">categories</text>
+    <text x="10" y="48">PK  category_id : INT</text>
+    <text x="10" y="70">UQ  category_name : VARCHAR(100)</text>
+  </g>
+
+  <!-- Table: products -->
+  <g transform="translate(400, 60)">
+    <rect width="260" height="190" fill="#f8f9fa" stroke="#222" stroke-width="1.5"/>
+    <rect width="260" height="28" fill="#e9ecef" stroke="#222" stroke-width="1.5"/>
+    <text x="130" y="19" text-anchor="middle" font-weight="bold">products</text>
+    <text x="10" y="48">PK  product_id : INT</text>
+    <text x="10" y="70">UQ  sku : VARCHAR(32)</text>
+    <text x="10" y="92">    product_name : VARCHAR(150)</text>
+    <text x="10" y="114">FK  category_id : INT</text>
+    <text x="10" y="136">    unit_price : NUMERIC(10,2) &gt; 0</text>
+    <text x="10" y="158">    discontinued : BOOLEAN</text>
+  </g>
+
+  <!-- Table: product_suppliers -->
+  <g transform="translate(800, 75)">
+    <rect width="260" height="160" fill="#f8f9fa" stroke="#222" stroke-width="1.5"/>
+    <rect width="260" height="28" fill="#dfe7fd" stroke="#222" stroke-width="1.5"/>
+    <text x="130" y="19" text-anchor="middle" font-weight="bold">product_suppliers (M:N)</text>
+    <text x="10" y="48">PK,FK  product_id : INT</text>
+    <text x="10" y="70">PK,FK  supplier_id : INT</text>
+    <text x="10" y="92">       supply_cost : NUMERIC(10,2) &gt; 0</text>
+    <text x="10" y="114">       lead_time_days : INT &gt;= 1</text>
+  </g>
+
+  <!-- Table: suppliers -->
+  <g transform="translate(800, 350)">
+    <rect width="260" height="140" fill="#f8f9fa" stroke="#222" stroke-width="1.5"/>
+    <rect width="260" height="28" fill="#e9ecef" stroke="#222" stroke-width="1.5"/>
+    <text x="130" y="19" text-anchor="middle" font-weight="bold">suppliers</text>
+    <text x="10" y="48">PK  supplier_id : INT</text>
+    <text x="10" y="70">    supplier_name : VARCHAR(150)</text>
+    <text x="10" y="92">UQ  contact_email : VARCHAR(255)</text>
+    <text x="10" y="114">    country : VARCHAR(80)</text>
+  </g>
+
+  <!-- Table: customers -->
+  <g transform="translate(30, 210)">
+    <rect width="240" height="170" fill="#f8f9fa" stroke="#222" stroke-width="1.5"/>
+    <rect width="240" height="28" fill="#e9ecef" stroke="#222" stroke-width="1.5"/>
+    <text x="120" y="19" text-anchor="middle" font-weight="bold">customers</text>
+    <text x="10" y="48">PK  customer_id : INT</text>
+    <text x="10" y="70">    full_name : VARCHAR(120)</text>
+    <text x="10" y="92">UQ  email : VARCHAR(255)</text>
+    <text x="10" y="114">    city : VARCHAR(80)</text>
+    <text x="10" y="136">    state : CHAR(2)</text>
+    <text x="10" y="158">    created_at : DATE</text>
+  </g>
+
+  <!-- Table: orders -->
+  <g transform="translate(30, 460)">
+    <rect width="240" height="150" fill="#f8f9fa" stroke="#222" stroke-width="1.5"/>
+    <rect width="240" height="28" fill="#e9ecef" stroke="#222" stroke-width="1.5"/>
+    <text x="120" y="19" text-anchor="middle" font-weight="bold">orders</text>
+    <text x="10" y="48">PK  order_id : INT</text>
+    <text x="10" y="70">FK  customer_id : INT</text>
+    <text x="10" y="92">    order_date : DATE</text>
+    <text x="10" y="114">    shipped_date : DATE (NULLABLE)</text>
+    <text x="10" y="136">    status : VARCHAR(20)</text>
+  </g>
+
+  <!-- Table: order_items -->
+  <g transform="translate(400, 410)">
+    <rect width="270" height="165" fill="#f8f9fa" stroke="#222" stroke-width="1.5"/>
+    <rect width="270" height="28" fill="#dfe7fd" stroke="#222" stroke-width="1.5"/>
+    <text x="135" y="19" text-anchor="middle" font-weight="bold">order_items (M:N)</text>
+    <text x="10" y="48">PK,FK  order_id : INT</text>
+    <text x="10" y="70">PK,FK  product_id : INT</text>
+    <text x="10" y="92">       quantity : INT &gt; 0</text>
+    <text x="10" y="114">       unit_price : NUMERIC(10,2) &gt; 0</text>
+    <text x="10" y="136">       discount_pct : NUMERIC(5,2) 0..100</text>
+  </g>
+</svg>

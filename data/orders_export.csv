@@ -1,0 +1,1008 @@
+order_id,order_date,shipped_date,status,customer_id,customer_name,customer_email,customer_city,customer_state,customer_created_at,product_id,sku,product_name,category_id,category_name,catalog_unit_price,discontinued,quantity,item_unit_price,discount_pct
+1001,2025-07-01,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,3,24.00,0.00
+1001,2025-07-01,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,2,59.95,0.00
+1001,2025-07-01,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,4,79.50,0.00
+1002,2025-07-01,2025-07-04,shipped,73,Elizabeth Johnson,elizabeth.johnson73@example.com,Philadelphia,PA,2025-05-27,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,3,21.00,
+1003,2025-07-01,2025-07-05,shipped,84,Richard Jackson,richard.jackson84@example.com,Atlanta,GA,2025-06-18,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,2,26.00,0.00
+1003,2025-07-01,2025-07-05,shipped,84,Richard Jackson,richard.jackson84@example.com,Atlanta,GA,2025-06-18,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,0.00
+1004,2025-07-02,2025-07-07,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,4,28.50,0.00
+1004,2025-07-02,2025-07-07,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,2,29.99,0.00
+1004,2025-07-02,2025-07-07,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,1,21.00,0.00
+1005,2025-07-02,,paid,106,Charles Thompson,charles.thompson106@example.com,Buffalo,NY,2025-02-02,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,1,89.99,0.00
+1006,2025-07-02,,pending,117,Lisa Martinez,lisa.martinez117@example.com,Miami,FL,2025-02-24,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,3,27.50,
+1006,2025-07-02,,pending,117,Lisa Martinez,lisa.martinez117@example.com,Miami,FL,2025-02-24,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,3,21.00,0.00
+1007,2025-07-03,,cancelled,128,Anthony Clark,anthony.clark128@example.com,Denver,CO,2025-03-18,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,2,29.50,10.00
+1007,2025-07-03,,cancelled,128,Anthony Clark,anthony.clark128@example.com,Denver,CO,2025-03-18,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,3,41.00,0.00
+1007,2025-07-03,,cancelled,128,Anthony Clark,anthony.clark128@example.com,Denver,CO,2025-03-18,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,2,49.99,0.00
+1008,2025-07-03,2025-07-07,shipped,139,Margaret Wilson,margaret.wilson139@example.com,Chicago,IL,2025-04-09,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,3,33.50,0.00
+1009,2025-07-03,2025-07-08,shipped,150,James Smith,james.smith150@example.com,New York,NY,2025-05-01,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,2,16.75,0.00
+1009,2025-07-03,2025-07-08,shipped,150,James Smith,james.smith150@example.com,New York,NY,2025-05-01,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,1,34.00,0.00
+1010,2025-07-04,2025-07-05,shipped,11,Patricia Moore,patricia.moore11@example.com,Portland,OR,2025-01-23,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,1,79.50,0.00
+1010,2025-07-04,2025-07-05,shipped,11,Patricia Moore,patricia.moore11@example.com,Portland,OR,2025-01-23,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,1,49.99,0.00
+1010,2025-07-04,2025-07-05,shipped,11,Patricia Moore,patricia.moore11@example.com,Portland,OR,2025-01-23,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,1,65.00,0.00
+1011,2025-07-04,,paid,22,Michael Jones,michael.jones22@example.com,Seattle,WA,2025-02-14,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,3,28.50,0.00
+1012,2025-07-04,,pending,33,Elizabeth Perez,elizabeth.perez33@example.com,Boston,MA,2025-03-08,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,2,38.00,10.00
+1012,2025-07-04,,pending,33,Elizabeth Perez,elizabeth.perez33@example.com,Boston,MA,2025-03-08,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,4,49.00,0.00
+1013,2025-07-05,,cancelled,44,Richard Rodriguez,richard.rodriguez44@example.com,Minneapolis,MN,2025-03-30,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,4,79.50,
+1013,2025-07-05,,cancelled,44,Richard Rodriguez,richard.rodriguez44@example.com,Minneapolis,MN,2025-03-30,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,2,62.00,0.00
+1013,2025-07-05,,cancelled,44,Richard Rodriguez,richard.rodriguez44@example.com,Minneapolis,MN,2025-03-30,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,3,18.99,0.00
+1014,2025-07-05,2025-07-10,shipped,55,Jessica Sanchez,jessica.sanchez55@example.com,Phoenix,AZ,2025-04-21,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,1,129.00,10.00
+1015,2025-07-05,2025-07-06,shipped,66,Charles Gonzalez,charles.gonzalez66@example.com,Dallas,TX,2025-05-13,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,2,31.50,
+1015,2025-07-05,2025-07-06,shipped,66,Charles Gonzalez,charles.gonzalez66@example.com,Dallas,TX,2025-05-13,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,1,68.00,10.00
+1016,2025-07-06,2025-07-08,shipped,77,Lisa Robinson,lisa.robinson77@example.com,Rochester,NY,2025-06-04,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,4,41.00,0.00
+1016,2025-07-06,2025-07-08,shipped,77,Lisa Robinson,lisa.robinson77@example.com,Rochester,NY,2025-06-04,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,4,19.50,
+1016,2025-07-06,2025-07-08,shipped,77,Lisa Robinson,lisa.robinson77@example.com,Rochester,NY,2025-06-04,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,4,28.50,0.00
+1017,2025-07-06,,paid,88,Anthony Taylor,anthony.taylor88@example.com,Philadelphia,PA,2025-06-26,29,SKU-03-0029,Monitor Arm,3,Office Supplies,54.00,false,3,54.00,0.00
+1018,2025-07-06,,pending,99,Margaret Brown,margaret.brown99@example.com,Atlanta,GA,2025-01-19,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,1,33.50,0.00
+1018,2025-07-06,,pending,99,Margaret Brown,margaret.brown99@example.com,Atlanta,GA,2025-01-19,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,1,26.00,
+1019,2025-07-07,,cancelled,110,James Lee,james.lee110@example.com,Austin,TX,2025-02-10,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,4,14.99,
+1019,2025-07-07,,cancelled,110,James Lee,james.lee110@example.com,Austin,TX,2025-02-10,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,4,16.50,10.00
+1019,2025-07-07,,cancelled,110,James Lee,james.lee110@example.com,Austin,TX,2025-02-10,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,1,24.99,10.00
+1020,2025-07-07,2025-07-08,shipped,121,Patricia Davis,patricia.davis121@example.com,Buffalo,ny,2025-03-04,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,2,16.00,0.00
+1021,2025-07-07,2025-07-09,shipped,132,Michael Harris,michael.harris132@example.com,Miami,FL,2025-03-26,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,2,14.99,0.00
+1021,2025-07-07,2025-07-09,shipped,132,Michael Harris,michael.harris132@example.com,Miami,FL,2025-03-26,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,1,32.00,0.00
+1022,2025-07-08,2025-07-11,shipped,143,Elizabeth Lopez,elizabeth.lopez143@example.com,Denver,CO,2025-04-17,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,4,68.00,0.00
+1022,2025-07-08,2025-07-11,shipped,143,Elizabeth Lopez,elizabeth.lopez143@example.com,Denver,CO,2025-04-17,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,3,16.75,
+1022,2025-07-08,2025-07-11,shipped,143,Elizabeth Lopez,elizabeth.lopez143@example.com,Denver,CO,2025-04-17,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,1,12.99,0.00
+1023,2025-07-08,,paid,4,Richard Lewis,richard.lewis4@example.com,Chicago,IL,2025-01-09,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,2,26.00,0.00
+1024,2025-07-08,,pending,15,Jessica Thomas,jessica.thomas15@example.com,New York,NY,2025-01-31,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,3,14.50,0.00
+1024,2025-07-08,,pending,15,Jessica Thomas,jessica.thomas15@example.com,New York,NY,2025-01-31,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,3,65.00,0.00
+1025,2025-07-09,,cancelled,26,Charles Williams, CHARLES.WILLIAMS26@EXAMPLE.COM ,Portland,OR,2025-02-22,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,3,16.00,0.00
+1025,2025-07-09,,cancelled,26,Charles Williams, CHARLES.WILLIAMS26@EXAMPLE.COM ,Portland,OR,2025-02-22,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,4,12.99,0.00
+1025,2025-07-09,,cancelled,26,Charles Williams, CHARLES.WILLIAMS26@EXAMPLE.COM ,Portland,OR,2025-02-22,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,1,89.99,0.00
+1026,2025-07-09,2025-07-11,shipped,37,Lisa Martin,lisa.martin37@example.com,Seattle,WA,2025-03-16,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,1,49.99,0.00
+1027,2025-07-09,2025-07-12,shipped,48,Anthony Miller,anthony.miller48@example.com,Boston,MA,2025-04-07,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,1,64.99,0.00
+1027,2025-07-09,2025-07-12,shipped,48,Anthony Miller,anthony.miller48@example.com,Boston,MA,2025-04-07,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,3,89.99,0.00
+1028,2025-07-10,2025-07-14,shipped,59,Margaret White,margaret.white59@example.com,Minneapolis,MN,2025-04-29,23,SKU-03-0023,Gel Pens 12-Pack,3,Office Supplies,9.99,false,4,9.99,0.00
+1028,2025-07-10,2025-07-14,shipped,59,Margaret White,margaret.white59@example.com,Minneapolis,MN,2025-04-29,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,4,23.50,0.00
+1028,2025-07-10,2025-07-14,shipped,59,Margaret White,margaret.white59@example.com,Minneapolis,MN,2025-04-29,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,4,49.00,0.00
+1029,2025-07-10,,paid,70,James Hernandez,james.hernandez70@example.com,Phoenix,AZ,2025-05-21,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,3,22.00,0.00
+1030,2025-07-10,,pending,81,Patricia Ramirez,patricia.ramirez81@example.com,Dallas,TX,2025-06-12,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,3,14.99,0.00
+1030,2025-07-10,,pending,81,Patricia Ramirez,patricia.ramirez81@example.com,Dallas,TX,2025-06-12,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,2,34.00,0.00
+1031,2025-07-11,,cancelled,92,Michael Anderson,michael.anderson92@example.com,Rochester,NY,2025-01-05,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,3,13.50,
+1031,2025-07-11,,cancelled,92,Michael Anderson,michael.anderson92@example.com,Rochester,NY,2025-01-05,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,2,17.99,0.00
+1031,2025-07-11,,cancelled,92,Michael Anderson,michael.anderson92@example.com,Rochester,NY,2025-01-05,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,3,41.00,0.00
+1032,2025-07-11,2025-07-14,shipped,103,Elizabeth Johnson,elizabeth.johnson103@example.com,Philadelphia,PA,2025-01-27,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,1,59.95,10.00
+1033,2025-07-11,2025-07-15,shipped,114,Richard Jackson,richard.jackson114@example.com,Atlanta,GA,2025-02-18,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,2,47.99,0.00
+1033,2025-07-11,2025-07-15,shipped,114,Richard Jackson,richard.jackson114@example.com,Atlanta,GA,2025-02-18,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,3,64.99,0.00
+1034,2025-07-12,2025-07-17,shipped,125,Jessica Garcia,jessica.garcia125@example.com,Austin,TX,2025-03-12,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,1,49.99,10.00
+1034,2025-07-12,2025-07-17,shipped,125,Jessica Garcia,jessica.garcia125@example.com,Austin,TX,2025-03-12,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,3,62.00,10.00
+1034,2025-07-12,2025-07-17,shipped,125,Jessica Garcia,jessica.garcia125@example.com,Austin,TX,2025-03-12,19,SKU-02-0019,Air Fryer 4Qt,2,Home & Kitchen,84.00,false,2,84.00,0.00
+1035,2025-07-12,,paid,136,Charles Thompson,charles.thompson136@example.com,Buffalo,NY,2025-04-03,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,2,25.99,0.00
+1036,2025-07-12,,pending,147,Lisa Martinez,lisa.martinez147@example.com,Miami,FL,2025-04-25,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,2,24.00,0.00
+1036,2025-07-12,,pending,147,Lisa Martinez,lisa.martinez147@example.com,Miami,FL,2025-04-25,40,SKU-04-0040,Network Security Basics,4,Books,44.00,false,1,44.00,0.00
+1037,2025-07-13,,cancelled,8,Anthony Clark,anthony.clark8@example.com,Denver,CO,2025-01-17,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,3,11.99,0.00
+1037,2025-07-13,,cancelled,8,Anthony Clark,anthony.clark8@example.com,Denver,CO,2025-01-17,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,2,16.50,0.00
+1037,2025-07-13,,cancelled,8,Anthony Clark,anthony.clark8@example.com,Denver,CO,2025-01-17,24,SKU-03-0024,Desk Lamp LED,3,Office Supplies,35.00,false,2,35.00,0.00
+1038,2025-07-13,2025-07-17,shipped,19,Margaret Wilson,margaret.wilson19@example.com,Chicago,IL,2025-02-08,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,4,69.99,10.00
+1039,2025-07-13,2025-07-18,shipped,30,James Smith,james.smith30@example.com,New York,NY,2025-03-02,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,1,18.99,0.00
+1039,2025-07-13,2025-07-18,shipped,30,James Smith,james.smith30@example.com,New York,NY,2025-03-02,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,2,129.00,
+1040,2025-07-14,2025-07-15,shipped,41,Patricia Moore,patricia.moore41@example.com,Portland,or,2025-03-24,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,2,149.00,10.00
+1040,2025-07-14,2025-07-15,shipped,41,Patricia Moore,patricia.moore41@example.com,Portland,or,2025-03-24,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,4,34.00,
+1040,2025-07-14,2025-07-15,shipped,41,Patricia Moore,patricia.moore41@example.com,Portland,or,2025-03-24,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,4,19.99,0.00
+1041,2025-07-14,,paid,52,Michael Jones,michael.jones52@example.com,Seattle,WA,2025-04-15,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,1,28.50,0.00
+1042,2025-07-14,,pending,63,Elizabeth Perez,elizabeth.perez63@example.com,Boston,MA,2025-05-07,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,1,45.00,
+1042,2025-07-14,,pending,63,Elizabeth Perez,elizabeth.perez63@example.com,Boston,MA,2025-05-07,19,SKU-02-0019,Air Fryer 4Qt,2,Home & Kitchen,84.00,false,2,84.00,0.00
+1043,2025-07-15,,cancelled,74,Richard Rodriguez,richard.rodriguez74@example.com,Minneapolis,MN,2025-05-29,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,2,49.99,0.00
+1043,2025-07-15,,cancelled,74,Richard Rodriguez,richard.rodriguez74@example.com,Minneapolis,MN,2025-05-29,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,3,23.50,0.00
+1043,2025-07-15,,cancelled,74,Richard Rodriguez,richard.rodriguez74@example.com,Minneapolis,MN,2025-05-29,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,3,28.50,0.00
+1044,2025-07-15,2025-07-20,shipped,85,Jessica Sanchez,jessica.sanchez85@example.com,Phoenix,AZ,2025-06-20,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,1,16.50,10.00
+1045,2025-07-15,2025-07-16,shipped,96,Charles Gonzalez,charles.gonzalez96@example.com,Dallas,TX,2025-01-13,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,1,89.99,0.00
+1045,2025-07-15,2025-07-16,shipped,96,Charles Gonzalez,charles.gonzalez96@example.com,Dallas,TX,2025-01-13,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,3,64.99,10.00
+1046,2025-07-16,2025-07-18,shipped,107,Lisa Robinson,lisa.robinson107@example.com,Rochester,NY,2025-02-04,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,1,26.00,
+1046,2025-07-16,2025-07-18,shipped,107,Lisa Robinson,lisa.robinson107@example.com,Rochester,NY,2025-02-04,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,1,17.99,0.00
+1046,2025-07-16,2025-07-18,shipped,107,Lisa Robinson,lisa.robinson107@example.com,Rochester,NY,2025-02-04,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,4,24.00,0.00
+1047,2025-07-16,,paid,118,Anthony Taylor,anthony.taylor118@example.com,Philadelphia,PA,2025-02-26,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,2,25.99,0.00
+1048,2025-07-16,,pending,129,Margaret Brown,margaret.brown129@example.com,Atlanta,GA,2025-03-20,24,SKU-03-0024,Desk Lamp LED,3,Office Supplies,35.00,false,1,35.00,0.00
+1048,2025-07-16,,pending,129,Margaret Brown,margaret.brown129@example.com,Atlanta,GA,2025-03-20,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,4,32.00,0.00
+1049,2025-07-17,,cancelled,140,James Lee,james.lee140@example.com,Austin,TX,2025-04-11,24,SKU-03-0024,Desk Lamp LED,3,Office Supplies,35.00,false,2,35.00,0.00
+1049,2025-07-17,,cancelled,140,James Lee,james.lee140@example.com,Austin,TX,2025-04-11,23,SKU-03-0023,Gel Pens 12-Pack,3,Office Supplies,9.99,false,1,9.99,0.00
+1049,2025-07-17,,cancelled,140,James Lee,james.lee140@example.com,Austin,TX,2025-04-11,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,4,65.00,0.00
+1050,2025-07-17,2025-07-18,shipped,1,Patricia Davis, PATRICIA.DAVIS1@EXAMPLE.COM ,Buffalo,NY,2025-01-03,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,2,19.99,0.00
+1051,2025-07-17,2025-07-19,shipped,12,Michael Harris,michael.harris12@example.com,Miami,FL,2025-01-25,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,2,26.00,0.00
+1051,2025-07-17,2025-07-19,shipped,12,Michael Harris,michael.harris12@example.com,Miami,FL,2025-01-25,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,1,68.00,0.00
+1052,2025-07-18,2025-07-21,shipped,23,Elizabeth Lopez,elizabeth.lopez23@example.com,Denver,CO,2025-02-16,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,1,47.99,0.00
+1052,2025-07-18,2025-07-21,shipped,23,Elizabeth Lopez,elizabeth.lopez23@example.com,Denver,CO,2025-02-16,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,1,27.50,0.00
+1052,2025-07-18,2025-07-21,shipped,23,Elizabeth Lopez,elizabeth.lopez23@example.com,Denver,CO,2025-02-16,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,3,31.50,0.00
+1053,2025-07-18,,paid,34,Richard Lewis,richard.lewis34@example.com,Chicago,IL,2025-03-10,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,3,149.00,0.00
+1054,2025-07-18,,pending,45,Jessica Thomas,jessica.thomas45@example.com,New York,NY,2025-04-01,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,2,49.00,0.00
+1054,2025-07-18,,pending,45,Jessica Thomas,jessica.thomas45@example.com,New York,NY,2025-04-01,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,4,24.00,10.00
+1055,2025-07-19,,cancelled,56,Charles Williams,charles.williams56@example.com,Portland,OR,2025-04-23,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,3,32.00,0.00
+1055,2025-07-19,,cancelled,56,Charles Williams,charles.williams56@example.com,Portland,OR,2025-04-23,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,3,41.00,10.00
+1055,2025-07-19,,cancelled,56,Charles Williams,charles.williams56@example.com,Portland,OR,2025-04-23,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,3,13.50,0.00
+1056,2025-07-19,2025-07-21,shipped,67,Lisa Martin,lisa.martin67@example.com,Seattle,WA,2025-05-15,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,1,39.99,0.00
+1057,2025-07-19,2025-07-22,shipped,78,Anthony Miller,anthony.miller78@example.com,Boston,MA,2025-06-06,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,1,32.00,0.00
+1057,2025-07-19,2025-07-22,shipped,78,Anthony Miller,anthony.miller78@example.com,Boston,MA,2025-06-06,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,4,17.99,0.00
+1058,2025-07-20,2025-07-24,shipped,89,Margaret White,margaret.white89@example.com,Minneapolis,MN,2025-06-28,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,4,64.99,0.00
+1058,2025-07-20,2025-07-24,shipped,89,Margaret White,margaret.white89@example.com,Minneapolis,MN,2025-06-28,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,1,26.00,0.00
+1058,2025-07-20,2025-07-24,shipped,89,Margaret White,margaret.white89@example.com,Minneapolis,MN,2025-06-28,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,3,47.99,0.00
+1059,2025-07-20,,paid,100,James Hernandez,james.hernandez100@example.com,Phoenix,AZ,2025-01-21,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,1,24.00,10.00
+1060,2025-07-20,,pending,111,Patricia Ramirez,patricia.ramirez111@example.com,Dallas,tx,2025-02-12,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,2,68.00,10.00
+1060,2025-07-20,,pending,111,Patricia Ramirez,patricia.ramirez111@example.com,Dallas,tx,2025-02-12,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,1,62.00,0.00
+1061,2025-07-21,,cancelled,122,Michael Anderson,michael.anderson122@example.com,Rochester,NY,2025-03-06,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,1,28.50,0.00
+1061,2025-07-21,,cancelled,122,Michael Anderson,michael.anderson122@example.com,Rochester,NY,2025-03-06,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,2,27.50,10.00
+1061,2025-07-21,,cancelled,122,Michael Anderson,michael.anderson122@example.com,Rochester,NY,2025-03-06,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,3,199.00,0.00
+1062,2025-07-21,2025-07-24,shipped,133,Elizabeth Johnson,elizabeth.johnson133@example.com,Philadelphia,PA,2025-03-28,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,1,25.99,0.00
+1063,2025-07-21,2025-07-25,shipped,144,Richard Jackson,richard.jackson144@example.com,Atlanta,GA,2025-04-19,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,2,45.00,
+1063,2025-07-21,2025-07-25,shipped,144,Richard Jackson,richard.jackson144@example.com,Atlanta,GA,2025-04-19,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,4,249.99,0.00
+1064,2025-07-22,2025-07-27,shipped,5,Jessica Garcia,jessica.garcia5@example.com,Austin,TX,2025-01-11,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,4,28.50,0.00
+1064,2025-07-22,2025-07-27,shipped,5,Jessica Garcia,jessica.garcia5@example.com,Austin,TX,2025-01-11,53,SKU-06-0053,Humidifier Ultrasonic,6,Health & Personal Care,42.00,false,2,42.00,0.00
+1064,2025-07-22,2025-07-27,shipped,5,Jessica Garcia,jessica.garcia5@example.com,Austin,TX,2025-01-11,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,4,34.00,0.00
+1065,2025-07-22,,paid,16,Charles Thompson,charles.thompson16@example.com,Buffalo,NY,2025-02-02,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,2,14.99,0.00
+1066,2025-07-22,,pending,27,Lisa Martinez,lisa.martinez27@example.com,Miami,FL,2025-02-24,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,4,199.00,0.00
+1066,2025-07-22,,pending,27,Lisa Martinez,lisa.martinez27@example.com,Miami,FL,2025-02-24,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,1,48.00,
+1067,2025-07-23,,cancelled,38,Anthony Clark,anthony.clark38@example.com,Denver,CO,2025-03-18,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,2,26.00,
+1067,2025-07-23,,cancelled,38,Anthony Clark,anthony.clark38@example.com,Denver,CO,2025-03-18,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,1,149.00,0.00
+1067,2025-07-23,,cancelled,38,Anthony Clark,anthony.clark38@example.com,Denver,CO,2025-03-18,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,2,65.00,0.00
+1068,2025-07-23,2025-07-27,shipped,49,Margaret Wilson,margaret.wilson49@example.com,Chicago,IL,2025-04-09,59,SKU-06-0059,Nail Grooming Kit,6,Health & Personal Care,15.00,false,4,15.00,
+1069,2025-07-23,2025-07-28,shipped,60,James Smith,james.smith60@example.com,New York,NY,2025-05-01,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,3,69.99,
+1069,2025-07-23,2025-07-28,shipped,60,James Smith,james.smith60@example.com,New York,NY,2025-05-01,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,3,11.99,0.00
+1070,2025-07-24,2025-07-25,shipped,71,Patricia Moore,patricia.moore71@example.com,Portland,OR,2025-05-23,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,1,129.00,0.00
+1070,2025-07-24,2025-07-25,shipped,71,Patricia Moore,patricia.moore71@example.com,Portland,OR,2025-05-23,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,4,199.00,0.00
+1070,2025-07-24,2025-07-25,shipped,71,Patricia Moore,patricia.moore71@example.com,Portland,OR,2025-05-23,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,1,65.00,0.00
+1071,2025-07-24,,paid,82,Michael Jones,michael.jones82@example.com,Seattle,WA,2025-06-14,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,2,31.50,
+1072,2025-07-24,,pending,93,Elizabeth Perez,elizabeth.perez93@example.com,Boston,MA,2025-01-07,32,SKU-04-0032,Python Data Engineering,4,Books,46.50,false,1,46.50,0.00
+1072,2025-07-24,,pending,93,Elizabeth Perez,elizabeth.perez93@example.com,Boston,MA,2025-01-07,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,3,48.00,0.00
+1073,2025-07-25,,cancelled,104,Richard Rodriguez,richard.rodriguez104@example.com,Minneapolis,MN,2025-01-29,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,3,11.99,10.00
+1073,2025-07-25,,cancelled,104,Richard Rodriguez,richard.rodriguez104@example.com,Minneapolis,MN,2025-01-29,59,SKU-06-0059,Nail Grooming Kit,6,Health & Personal Care,15.00,false,1,15.00,0.00
+1073,2025-07-25,,cancelled,104,Richard Rodriguez,richard.rodriguez104@example.com,Minneapolis,MN,2025-01-29,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,4,31.50,10.00
+1074,2025-07-25,2025-07-30,shipped,115,Jessica Sanchez,jessica.sanchez115@example.com,Phoenix,AZ,2025-02-20,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,1,17.99,0.00
+1075,2025-07-25,2025-07-26,shipped,126,Charles Gonzalez, CHARLES.GONZALEZ126@EXAMPLE.COM ,Dallas,TX,2025-03-14,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,2,14.50,
+1075,2025-07-25,2025-07-26,shipped,126,Charles Gonzalez, CHARLES.GONZALEZ126@EXAMPLE.COM ,Dallas,TX,2025-03-14,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,1,22.00,
+1076,2025-07-26,2025-07-28,shipped,137,Lisa Robinson,lisa.robinson137@example.com,Rochester,NY,2025-04-05,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,2,29.99,
+1076,2025-07-26,2025-07-28,shipped,137,Lisa Robinson,lisa.robinson137@example.com,Rochester,NY,2025-04-05,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,1,39.99,
+1076,2025-07-26,2025-07-28,shipped,137,Lisa Robinson,lisa.robinson137@example.com,Rochester,NY,2025-04-05,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,1,21.00,0.00
+1077,2025-07-26,,paid,148,Anthony Taylor,anthony.taylor148@example.com,Philadelphia,PA,2025-04-27,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,2,62.00,
+1078,2025-07-26,,pending,9,Margaret Brown,margaret.brown9@example.com,Atlanta,GA,2025-01-19,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,2,41.00,
+1078,2025-07-26,,pending,9,Margaret Brown,margaret.brown9@example.com,Atlanta,GA,2025-01-19,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,4,22.00,10.00
+1079,2025-07-27,,cancelled,20,James Lee,james.lee20@example.com,Austin,TX,2025-02-10,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,4,21.00,
+1079,2025-07-27,,cancelled,20,James Lee,james.lee20@example.com,Austin,TX,2025-02-10,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,2,33.50,0.00
+1079,2025-07-27,,cancelled,20,James Lee,james.lee20@example.com,Austin,TX,2025-02-10,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,4,16.75,0.00
+1080,2025-07-27,2025-07-28,shipped,31,Patricia Davis,patricia.davis31@example.com,Buffalo,ny,2025-03-04,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,3,29.50,0.00
+1081,2025-07-27,2025-07-29,shipped,42,Michael Harris,michael.harris42@example.com,Miami,FL,2025-03-26,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,4,33.50,0.00
+1081,2025-07-27,2025-07-29,shipped,42,Michael Harris,michael.harris42@example.com,Miami,FL,2025-03-26,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,4,48.00,0.00
+1082,2025-07-28,2025-07-31,shipped,53,Elizabeth Lopez,elizabeth.lopez53@example.com,Denver,CO,2025-04-17,24,SKU-03-0024,Desk Lamp LED,3,Office Supplies,35.00,false,3,35.00,
+1082,2025-07-28,2025-07-31,shipped,53,Elizabeth Lopez,elizabeth.lopez53@example.com,Denver,CO,2025-04-17,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,2,28.50,0.00
+1082,2025-07-28,2025-07-31,shipped,53,Elizabeth Lopez,elizabeth.lopez53@example.com,Denver,CO,2025-04-17,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,4,29.99,0.00
+1083,2025-07-28,,paid,64,Richard Lewis,richard.lewis64@example.com,Chicago,IL,2025-05-09,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,1,38.00,0.00
+1084,2025-07-28,,pending,75,Jessica Thomas,jessica.thomas75@example.com,New York,NY,2025-05-31,32,SKU-04-0032,Python Data Engineering,4,Books,46.50,false,1,46.50,0.00
+1084,2025-07-28,,pending,75,Jessica Thomas,jessica.thomas75@example.com,New York,NY,2025-05-31,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,3,49.99,10.00
+1085,2025-07-29,,cancelled,86,Charles Williams,charles.williams86@example.com,Portland,OR,2025-06-22,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,3,16.00,
+1085,2025-07-29,,cancelled,86,Charles Williams,charles.williams86@example.com,Portland,OR,2025-06-22,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,2,249.99,0.00
+1085,2025-07-29,,cancelled,86,Charles Williams,charles.williams86@example.com,Portland,OR,2025-06-22,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,2,16.50,
+1086,2025-07-29,2025-07-31,shipped,97,Lisa Martin,lisa.martin97@example.com,Seattle,WA,2025-01-15,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,3,59.95,0.00
+1087,2025-07-29,2025-08-01,shipped,108,Anthony Miller,anthony.miller108@example.com,Boston,MA,2025-02-06,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,2,14.50,0.00
+1087,2025-07-29,2025-08-01,shipped,108,Anthony Miller,anthony.miller108@example.com,Boston,MA,2025-02-06,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,1,24.00,0.00
+1088,2025-07-30,2025-08-03,shipped,119,Margaret White,margaret.white119@example.com,Minneapolis,MN,2025-02-28,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,4,32.00,
+1088,2025-07-30,2025-08-03,shipped,119,Margaret White,margaret.white119@example.com,Minneapolis,MN,2025-02-28,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,4,59.00,0.00
+1088,2025-07-30,2025-08-03,shipped,119,Margaret White,margaret.white119@example.com,Minneapolis,MN,2025-02-28,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,1,27.50,0.00
+1089,2025-07-30,,paid,130,James Hernandez,james.hernandez130@example.com,Phoenix,AZ,2025-03-22,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,2,16.75,0.00
+1090,2025-07-30,,pending,141,Patricia Ramirez,patricia.ramirez141@example.com,Dallas,TX,2025-04-13,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,2,49.00,0.00
+1090,2025-07-30,,pending,141,Patricia Ramirez,patricia.ramirez141@example.com,Dallas,TX,2025-04-13,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,4,149.00,10.00
+1091,2025-07-31,,cancelled,2,Michael Anderson,michael.anderson2@example.com,Rochester,NY,2025-01-05,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,1,64.99,0.00
+1091,2025-07-31,,cancelled,2,Michael Anderson,michael.anderson2@example.com,Rochester,NY,2025-01-05,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,3,49.00,10.00
+1091,2025-07-31,,cancelled,2,Michael Anderson,michael.anderson2@example.com,Rochester,NY,2025-01-05,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,2,17.99,0.00
+1092,2025-07-31,2025-08-03,shipped,13,Elizabeth Johnson,elizabeth.johnson13@example.com,Philadelphia,PA,2025-01-27,34,SKU-04-0034,Distributed Systems Guide,4,Books,58.00,false,3,58.00,0.00
+1093,2025-07-31,2025-08-04,shipped,24,Richard Jackson,richard.jackson24@example.com,Atlanta,GA,2025-02-18,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,3,22.00,10.00
+1093,2025-07-31,2025-08-04,shipped,24,Richard Jackson,richard.jackson24@example.com,Atlanta,GA,2025-02-18,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,2,62.00,0.00
+1094,2025-08-01,2025-08-06,shipped,35,Jessica Garcia,jessica.garcia35@example.com,Austin,TX,2025-03-12,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,3,16.50,10.00
+1094,2025-08-01,2025-08-06,shipped,35,Jessica Garcia,jessica.garcia35@example.com,Austin,TX,2025-03-12,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,4,24.99,10.00
+1094,2025-08-01,2025-08-06,shipped,35,Jessica Garcia,jessica.garcia35@example.com,Austin,TX,2025-03-12,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,3,27.50,0.00
+1095,2025-08-01,,paid,46,Charles Thompson,charles.thompson46@example.com,Buffalo,NY,2025-04-03,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,3,13.50,0.00
+1096,2025-08-01,,pending,57,Lisa Martinez,lisa.martinez57@example.com,Miami,FL,2025-04-25,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,1,59.95,0.00
+1096,2025-08-01,,pending,57,Lisa Martinez,lisa.martinez57@example.com,Miami,FL,2025-04-25,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,1,27.50,10.00
+1097,2025-08-02,,cancelled,68,Anthony Clark,anthony.clark68@example.com,Denver,CO,2025-05-17,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,3,11.99,0.00
+1097,2025-08-02,,cancelled,68,Anthony Clark,anthony.clark68@example.com,Denver,CO,2025-05-17,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,1,41.00,0.00
+1097,2025-08-02,,cancelled,68,Anthony Clark,anthony.clark68@example.com,Denver,CO,2025-05-17,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,3,16.00,0.00
+1098,2025-08-02,2025-08-06,shipped,79,Margaret Wilson,margaret.wilson79@example.com,Chicago,IL,2025-06-08,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,1,26.00,0.00
+1099,2025-08-02,2025-08-07,shipped,90,James Smith,james.smith90@example.com,New York,NY,2025-01-01,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,2,45.00,0.00
+1099,2025-08-02,2025-08-07,shipped,90,James Smith,james.smith90@example.com,New York,NY,2025-01-01,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,2,31.50,
+1100,2025-08-03,2025-08-04,shipped,101,Patricia Moore, PATRICIA.MOORE101@EXAMPLE.COM ,Portland,or,2025-01-23,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,3,12.99,0.00
+1100,2025-08-03,2025-08-04,shipped,101,Patricia Moore, PATRICIA.MOORE101@EXAMPLE.COM ,Portland,or,2025-01-23,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,1,59.95,0.00
+1100,2025-08-03,2025-08-04,shipped,101,Patricia Moore, PATRICIA.MOORE101@EXAMPLE.COM ,Portland,or,2025-01-23,19,SKU-02-0019,Air Fryer 4Qt,2,Home & Kitchen,84.00,false,4,84.00,0.00
+1101,2025-08-03,,paid,112,Michael Jones,michael.jones112@example.com,Seattle,WA,2025-02-14,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,2,16.75,0.00
+1102,2025-08-03,,pending,123,Elizabeth Perez,elizabeth.perez123@example.com,Boston,MA,2025-03-08,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,2,32.00,
+1102,2025-08-03,,pending,123,Elizabeth Perez,elizabeth.perez123@example.com,Boston,MA,2025-03-08,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,1,17.99,0.00
+1103,2025-08-04,,cancelled,134,Richard Rodriguez,richard.rodriguez134@example.com,Minneapolis,MN,2025-03-30,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,1,24.99,0.00
+1103,2025-08-04,,cancelled,134,Richard Rodriguez,richard.rodriguez134@example.com,Minneapolis,MN,2025-03-30,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,3,13.50,10.00
+1103,2025-08-04,,cancelled,134,Richard Rodriguez,richard.rodriguez134@example.com,Minneapolis,MN,2025-03-30,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,1,11.99,10.00
+1104,2025-08-04,2025-08-09,shipped,145,Jessica Sanchez,jessica.sanchez145@example.com,Phoenix,AZ,2025-04-21,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,4,13.50,0.00
+1105,2025-08-04,2025-08-05,shipped,6,Charles Gonzalez,charles.gonzalez6@example.com,Dallas,TX,2025-01-13,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,3,22.00,0.00
+1105,2025-08-04,2025-08-05,shipped,6,Charles Gonzalez,charles.gonzalez6@example.com,Dallas,TX,2025-01-13,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,3,38.00,0.00
+1106,2025-08-05,2025-08-07,shipped,17,Lisa Robinson,lisa.robinson17@example.com,Rochester,NY,2025-02-04,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,4,16.00,
+1106,2025-08-05,2025-08-07,shipped,17,Lisa Robinson,lisa.robinson17@example.com,Rochester,NY,2025-02-04,12,SKU-02-0012,Cast Iron Skillet,2,Home & Kitchen,44.95,false,3,44.95,0.00
+1106,2025-08-05,2025-08-07,shipped,17,Lisa Robinson,lisa.robinson17@example.com,Rochester,NY,2025-02-04,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,4,38.00,0.00
+1107,2025-08-05,,paid,28,Anthony Taylor,anthony.taylor28@example.com,Philadelphia,PA,2025-02-26,59,SKU-06-0059,Nail Grooming Kit,6,Health & Personal Care,15.00,false,3,15.00,0.00
+1108,2025-08-05,,pending,39,Margaret Brown,margaret.brown39@example.com,Atlanta,GA,2025-03-20,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,4,89.99,10.00
+1108,2025-08-05,,pending,39,Margaret Brown,margaret.brown39@example.com,Atlanta,GA,2025-03-20,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,1,16.50,0.00
+1109,2025-08-06,,cancelled,50,James Lee,james.lee50@example.com,Austin,TX,2025-04-11,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,3,24.00,10.00
+1109,2025-08-06,,cancelled,50,James Lee,james.lee50@example.com,Austin,TX,2025-04-11,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,2,15.99,0.00
+1109,2025-08-06,,cancelled,50,James Lee,james.lee50@example.com,Austin,TX,2025-04-11,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,4,25.99,0.00
+1110,2025-08-06,2025-08-07,shipped,61,Patricia Davis,patricia.davis61@example.com,Buffalo,NY,2025-05-03,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,4,24.00,0.00
+1111,2025-08-06,2025-08-08,shipped,72,Michael Harris,michael.harris72@example.com,Miami,FL,2025-05-25,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,1,38.00,0.00
+1111,2025-08-06,2025-08-08,shipped,72,Michael Harris,michael.harris72@example.com,Miami,FL,2025-05-25,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,3,49.00,10.00
+1112,2025-08-07,2025-08-10,shipped,83,Elizabeth Lopez,elizabeth.lopez83@example.com,Denver,CO,2025-06-16,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,2,18.99,10.00
+1112,2025-08-07,2025-08-10,shipped,83,Elizabeth Lopez,elizabeth.lopez83@example.com,Denver,CO,2025-06-16,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,3,14.50,0.00
+1112,2025-08-07,2025-08-10,shipped,83,Elizabeth Lopez,elizabeth.lopez83@example.com,Denver,CO,2025-06-16,24,SKU-03-0024,Desk Lamp LED,3,Office Supplies,35.00,false,1,35.00,0.00
+1113,2025-08-07,,paid,94,Richard Lewis,richard.lewis94@example.com,Chicago,IL,2025-01-09,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,3,16.00,
+1114,2025-08-07,,pending,105,Jessica Thomas,jessica.thomas105@example.com,New York,NY,2025-01-31,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,2,32.00,10.00
+1114,2025-08-07,,pending,105,Jessica Thomas,jessica.thomas105@example.com,New York,NY,2025-01-31,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,2,41.00,0.00
+1115,2025-08-08,,cancelled,116,Charles Williams,charles.williams116@example.com,Portland,OR,2025-02-22,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,2,45.00,10.00
+1115,2025-08-08,,cancelled,116,Charles Williams,charles.williams116@example.com,Portland,OR,2025-02-22,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,4,47.99,10.00
+1115,2025-08-08,,cancelled,116,Charles Williams,charles.williams116@example.com,Portland,OR,2025-02-22,34,SKU-04-0034,Distributed Systems Guide,4,Books,58.00,false,2,58.00,0.00
+1116,2025-08-08,2025-08-10,shipped,127,Lisa Martin,lisa.martin127@example.com,Seattle,WA,2025-03-16,59,SKU-06-0059,Nail Grooming Kit,6,Health & Personal Care,15.00,false,4,15.00,10.00
+1117,2025-08-08,2025-08-11,shipped,138,Anthony Miller,anthony.miller138@example.com,Boston,MA,2025-04-07,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,3,24.99,0.00
+1117,2025-08-08,2025-08-11,shipped,138,Anthony Miller,anthony.miller138@example.com,Boston,MA,2025-04-07,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,1,49.00,0.00
+1118,2025-08-09,2025-08-13,shipped,149,Margaret White,margaret.white149@example.com,Minneapolis,MN,2025-04-29,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,4,199.00,0.00
+1118,2025-08-09,2025-08-13,shipped,149,Margaret White,margaret.white149@example.com,Minneapolis,MN,2025-04-29,32,SKU-04-0032,Python Data Engineering,4,Books,46.50,false,3,46.50,10.00
+1118,2025-08-09,2025-08-13,shipped,149,Margaret White,margaret.white149@example.com,Minneapolis,MN,2025-04-29,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,1,79.50,
+1119,2025-08-09,,paid,10,James Hernandez,james.hernandez10@example.com,Phoenix,AZ,2025-01-21,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,4,59.95,
+1120,2025-08-09,,pending,21,Patricia Ramirez,patricia.ramirez21@example.com,Dallas,tx,2025-02-12,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,1,47.99,10.00
+1120,2025-08-09,,pending,21,Patricia Ramirez,patricia.ramirez21@example.com,Dallas,tx,2025-02-12,24,SKU-03-0024,Desk Lamp LED,3,Office Supplies,35.00,false,1,35.00,0.00
+1121,2025-08-10,,cancelled,32,Michael Anderson,michael.anderson32@example.com,Rochester,NY,2025-03-06,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,3,11.99,0.00
+1121,2025-08-10,,cancelled,32,Michael Anderson,michael.anderson32@example.com,Rochester,NY,2025-03-06,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,4,25.99,10.00
+1121,2025-08-10,,cancelled,32,Michael Anderson,michael.anderson32@example.com,Rochester,NY,2025-03-06,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,2,14.99,0.00
+1122,2025-08-10,2025-08-13,shipped,43,Elizabeth Johnson,elizabeth.johnson43@example.com,Philadelphia,PA,2025-03-28,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,3,15.99,0.00
+1123,2025-08-10,2025-08-14,shipped,54,Richard Jackson,richard.jackson54@example.com,Atlanta,GA,2025-04-19,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,0.00
+1123,2025-08-10,2025-08-14,shipped,54,Richard Jackson,richard.jackson54@example.com,Atlanta,GA,2025-04-19,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,4,249.99,
+1124,2025-08-11,2025-08-16,shipped,65,Jessica Garcia,jessica.garcia65@example.com,Austin,TX,2025-05-11,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,1,39.99,10.00
+1124,2025-08-11,2025-08-16,shipped,65,Jessica Garcia,jessica.garcia65@example.com,Austin,TX,2025-05-11,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,2,11.99,0.00
+1124,2025-08-11,2025-08-16,shipped,65,Jessica Garcia,jessica.garcia65@example.com,Austin,TX,2025-05-11,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,2,69.99,0.00
+1125,2025-08-11,,paid,76,Charles Thompson, CHARLES.THOMPSON76@EXAMPLE.COM ,Buffalo,NY,2025-06-02,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,4,49.99,0.00
+1126,2025-08-11,,pending,87,Lisa Martinez,lisa.martinez87@example.com,Miami,FL,2025-06-24,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,1,49.99,0.00
+1126,2025-08-11,,pending,87,Lisa Martinez,lisa.martinez87@example.com,Miami,FL,2025-06-24,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,2,13.50,0.00
+1127,2025-08-12,,cancelled,98,Anthony Clark,anthony.clark98@example.com,Denver,CO,2025-01-17,32,SKU-04-0032,Python Data Engineering,4,Books,46.50,false,4,46.50,0.00
+1127,2025-08-12,,cancelled,98,Anthony Clark,anthony.clark98@example.com,Denver,CO,2025-01-17,53,SKU-06-0053,Humidifier Ultrasonic,6,Health & Personal Care,42.00,false,1,42.00,10.00
+1127,2025-08-12,,cancelled,98,Anthony Clark,anthony.clark98@example.com,Denver,CO,2025-01-17,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,1,149.00,0.00
+1128,2025-08-12,2025-08-16,shipped,109,Margaret Wilson,margaret.wilson109@example.com,Chicago,IL,2025-02-08,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,2,16.00,0.00
+1129,2025-08-12,2025-08-17,shipped,120,James Smith,james.smith120@example.com,New York,NY,2025-03-02,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,1,41.00,0.00
+1129,2025-08-12,2025-08-17,shipped,120,James Smith,james.smith120@example.com,New York,NY,2025-03-02,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,4,45.00,0.00
+1130,2025-08-13,2025-08-14,shipped,131,Patricia Moore,patricia.moore131@example.com,Portland,OR,2025-03-24,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,4,29.99,0.00
+1130,2025-08-13,2025-08-14,shipped,131,Patricia Moore,patricia.moore131@example.com,Portland,OR,2025-03-24,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,2,19.99,0.00
+1130,2025-08-13,2025-08-14,shipped,131,Patricia Moore,patricia.moore131@example.com,Portland,OR,2025-03-24,31,SKU-04-0031,Relational Database Design,4,Books,52.00,false,2,52.00,0.00
+1131,2025-08-13,,paid,142,Michael Jones,michael.jones142@example.com,Seattle,WA,2025-04-15,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,4,62.00,0.00
+1132,2025-08-13,,pending,3,Elizabeth Perez,elizabeth.perez3@example.com,Boston,MA,2025-01-07,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,4,32.00,0.00
+1132,2025-08-13,,pending,3,Elizabeth Perez,elizabeth.perez3@example.com,Boston,MA,2025-01-07,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,2,22.00,0.00
+1133,2025-08-14,,cancelled,14,Richard Rodriguez,richard.rodriguez14@example.com,Minneapolis,MN,2025-01-29,34,SKU-04-0034,Distributed Systems Guide,4,Books,58.00,false,4,58.00,0.00
+1133,2025-08-14,,cancelled,14,Richard Rodriguez,richard.rodriguez14@example.com,Minneapolis,MN,2025-01-29,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,2,16.50,0.00
+1133,2025-08-14,,cancelled,14,Richard Rodriguez,richard.rodriguez14@example.com,Minneapolis,MN,2025-01-29,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,1,49.00,0.00
+1134,2025-08-14,2025-08-19,shipped,25,Jessica Sanchez,jessica.sanchez25@example.com,Phoenix,AZ,2025-02-20,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,3,16.75,
+1135,2025-08-14,2025-08-15,shipped,36,Charles Gonzalez,charles.gonzalez36@example.com,Dallas,TX,2025-03-14,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,2,65.00,0.00
+1135,2025-08-14,2025-08-15,shipped,36,Charles Gonzalez,charles.gonzalez36@example.com,Dallas,TX,2025-03-14,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,4,47.99,10.00
+1136,2025-08-15,2025-08-17,shipped,47,Lisa Robinson,lisa.robinson47@example.com,Rochester,NY,2025-04-05,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,4,41.00,0.00
+1136,2025-08-15,2025-08-17,shipped,47,Lisa Robinson,lisa.robinson47@example.com,Rochester,NY,2025-04-05,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,2,16.00,10.00
+1136,2025-08-15,2025-08-17,shipped,47,Lisa Robinson,lisa.robinson47@example.com,Rochester,NY,2025-04-05,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,4,13.50,
+1137,2025-08-15,,paid,58,Anthony Taylor,anthony.taylor58@example.com,Philadelphia,PA,2025-04-27,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,3,68.00,0.00
+1138,2025-08-15,,pending,69,Margaret Brown,margaret.brown69@example.com,Atlanta,GA,2025-05-19,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,4,18.99,0.00
+1138,2025-08-15,,pending,69,Margaret Brown,margaret.brown69@example.com,Atlanta,GA,2025-05-19,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,1,129.00,0.00
+1139,2025-08-16,,cancelled,80,James Lee,james.lee80@example.com,Austin,TX,2025-06-10,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,4,15.99,0.00
+1139,2025-08-16,,cancelled,80,James Lee,james.lee80@example.com,Austin,TX,2025-06-10,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,2,48.00,10.00
+1139,2025-08-16,,cancelled,80,James Lee,james.lee80@example.com,Austin,TX,2025-06-10,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,3,19.99,0.00
+1140,2025-08-16,2025-08-17,shipped,91,Patricia Davis,patricia.davis91@example.com,Buffalo,ny,2025-01-03,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,3,31.50,0.00
+1141,2025-08-16,2025-08-18,shipped,102,Michael Harris,michael.harris102@example.com,Miami,FL,2025-01-25,24,SKU-03-0024,Desk Lamp LED,3,Office Supplies,35.00,false,2,35.00,10.00
+1141,2025-08-16,2025-08-18,shipped,102,Michael Harris,michael.harris102@example.com,Miami,FL,2025-01-25,29,SKU-03-0029,Monitor Arm,3,Office Supplies,54.00,false,3,54.00,10.00
+1142,2025-08-17,2025-08-20,shipped,113,Elizabeth Lopez,elizabeth.lopez113@example.com,Denver,CO,2025-02-16,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,1,29.50,10.00
+1142,2025-08-17,2025-08-20,shipped,113,Elizabeth Lopez,elizabeth.lopez113@example.com,Denver,CO,2025-02-16,34,SKU-04-0034,Distributed Systems Guide,4,Books,58.00,false,1,58.00,
+1142,2025-08-17,2025-08-20,shipped,113,Elizabeth Lopez,elizabeth.lopez113@example.com,Denver,CO,2025-02-16,29,SKU-03-0029,Monitor Arm,3,Office Supplies,54.00,false,4,54.00,0.00
+1143,2025-08-17,,paid,124,Richard Lewis,richard.lewis124@example.com,Chicago,IL,2025-03-10,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,4,59.95,0.00
+1144,2025-08-17,,pending,135,Jessica Thomas,jessica.thomas135@example.com,New York,NY,2025-04-01,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,1,39.99,10.00
+1144,2025-08-17,,pending,135,Jessica Thomas,jessica.thomas135@example.com,New York,NY,2025-04-01,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,4,28.50,0.00
+1145,2025-08-18,,cancelled,146,Charles Williams,charles.williams146@example.com,Portland,OR,2025-04-23,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,3,149.00,10.00
+1145,2025-08-18,,cancelled,146,Charles Williams,charles.williams146@example.com,Portland,OR,2025-04-23,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,4,12.99,0.00
+1145,2025-08-18,,cancelled,146,Charles Williams,charles.williams146@example.com,Portland,OR,2025-04-23,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,4,79.50,0.00
+1146,2025-08-18,2025-08-20,shipped,7,Lisa Martin,lisa.martin7@example.com,Seattle,WA,2025-01-15,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,1,33.50,0.00
+1147,2025-08-18,2025-08-21,shipped,18,Anthony Miller,anthony.miller18@example.com,Boston,MA,2025-02-06,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,4,62.00,
+1147,2025-08-18,2025-08-21,shipped,18,Anthony Miller,anthony.miller18@example.com,Boston,MA,2025-02-06,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,3,28.50,
+1148,2025-08-19,2025-08-23,shipped,29,Margaret White,margaret.white29@example.com,Minneapolis,MN,2025-02-28,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,3,33.50,0.00
+1148,2025-08-19,2025-08-23,shipped,29,Margaret White,margaret.white29@example.com,Minneapolis,MN,2025-02-28,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,4,28.50,0.00
+1148,2025-08-19,2025-08-23,shipped,29,Margaret White,margaret.white29@example.com,Minneapolis,MN,2025-02-28,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,2,24.99,0.00
+1149,2025-08-19,,paid,40,James Hernandez,james.hernandez40@example.com,Phoenix,AZ,2025-03-22,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,3,149.00,0.00
+1150,2025-08-19,,pending,51,Patricia Ramirez, PATRICIA.RAMIREZ51@EXAMPLE.COM ,Dallas,TX,2025-04-13,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,1,129.00,0.00
+1150,2025-08-19,,pending,51,Patricia Ramirez, PATRICIA.RAMIREZ51@EXAMPLE.COM ,Dallas,TX,2025-04-13,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,4,24.00,0.00
+1151,2025-08-20,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,4,249.99,
+1151,2025-08-20,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,3,28.50,0.00
+1151,2025-08-20,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,1,149.00,0.00
+1152,2025-08-20,2025-08-23,shipped,73,Elizabeth Johnson,elizabeth.johnson73@example.com,Philadelphia,PA,2025-05-27,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,3,29.50,10.00
+1153,2025-08-20,2025-08-24,shipped,84,Richard Jackson,richard.jackson84@example.com,Atlanta,GA,2025-06-18,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,1,34.00,0.00
+1153,2025-08-20,2025-08-24,shipped,84,Richard Jackson,richard.jackson84@example.com,Atlanta,GA,2025-06-18,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,2,16.50,0.00
+1154,2025-08-21,2025-08-26,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,1,12.99,
+1154,2025-08-21,2025-08-26,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,4,149.00,0.00
+1154,2025-08-21,2025-08-26,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,4,38.00,0.00
+1155,2025-08-21,,paid,106,Charles Thompson,charles.thompson106@example.com,Buffalo,NY,2025-02-02,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,0.00
+1156,2025-08-21,,pending,117,Lisa Martinez,lisa.martinez117@example.com,Miami,FL,2025-02-24,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,3,26.00,0.00
+1156,2025-08-21,,pending,117,Lisa Martinez,lisa.martinez117@example.com,Miami,FL,2025-02-24,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,4,19.99,0.00
+1157,2025-08-22,,cancelled,128,Anthony Clark,anthony.clark128@example.com,Denver,CO,2025-03-18,32,SKU-04-0032,Python Data Engineering,4,Books,46.50,false,2,46.50,0.00
+1157,2025-08-22,,cancelled,128,Anthony Clark,anthony.clark128@example.com,Denver,CO,2025-03-18,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,4,65.00,0.00
+1157,2025-08-22,,cancelled,128,Anthony Clark,anthony.clark128@example.com,Denver,CO,2025-03-18,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,1,41.00,0.00
+1158,2025-08-22,2025-08-26,shipped,139,Margaret Wilson,margaret.wilson139@example.com,Chicago,IL,2025-04-09,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,4,29.99,0.00
+1159,2025-08-22,2025-08-27,shipped,150,James Smith,james.smith150@example.com,New York,NY,2025-05-01,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,3,13.50,0.00
+1159,2025-08-22,2025-08-27,shipped,150,James Smith,james.smith150@example.com,New York,NY,2025-05-01,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,4,47.99,0.00
+1160,2025-08-23,2025-08-24,shipped,11,Patricia Moore,patricia.moore11@example.com,Portland,or,2025-01-23,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,2,11.99,0.00
+1160,2025-08-23,2025-08-24,shipped,11,Patricia Moore,patricia.moore11@example.com,Portland,or,2025-01-23,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,2,69.99,
+1160,2025-08-23,2025-08-24,shipped,11,Patricia Moore,patricia.moore11@example.com,Portland,or,2025-01-23,31,SKU-04-0031,Relational Database Design,4,Books,52.00,false,4,52.00,0.00
+1161,2025-08-23,,paid,22,Michael Jones,michael.jones22@example.com,Seattle,WA,2025-02-14,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,2,39.99,0.00
+1162,2025-08-23,,pending,33,Elizabeth Perez,elizabeth.perez33@example.com,Boston,MA,2025-03-08,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,2,59.00,0.00
+1162,2025-08-23,,pending,33,Elizabeth Perez,elizabeth.perez33@example.com,Boston,MA,2025-03-08,31,SKU-04-0031,Relational Database Design,4,Books,52.00,false,2,52.00,0.00
+1163,2025-08-24,,cancelled,44,Richard Rodriguez,richard.rodriguez44@example.com,Minneapolis,MN,2025-03-30,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,4,14.99,10.00
+1163,2025-08-24,,cancelled,44,Richard Rodriguez,richard.rodriguez44@example.com,Minneapolis,MN,2025-03-30,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,3,19.50,
+1163,2025-08-24,,cancelled,44,Richard Rodriguez,richard.rodriguez44@example.com,Minneapolis,MN,2025-03-30,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,1,18.99,
+1164,2025-08-24,2025-08-29,shipped,55,Jessica Sanchez,jessica.sanchez55@example.com,Phoenix,AZ,2025-04-21,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,4,89.99,0.00
+1165,2025-08-24,2025-08-25,shipped,66,Charles Gonzalez,charles.gonzalez66@example.com,Dallas,TX,2025-05-13,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,1,89.99,0.00
+1165,2025-08-24,2025-08-25,shipped,66,Charles Gonzalez,charles.gonzalez66@example.com,Dallas,TX,2025-05-13,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,1,19.99,0.00
+1166,2025-08-25,2025-08-27,shipped,77,Lisa Robinson,lisa.robinson77@example.com,Rochester,NY,2025-06-04,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,3,16.75,0.00
+1166,2025-08-25,2025-08-27,shipped,77,Lisa Robinson,lisa.robinson77@example.com,Rochester,NY,2025-06-04,23,SKU-03-0023,Gel Pens 12-Pack,3,Office Supplies,9.99,false,2,9.99,0.00
+1166,2025-08-25,2025-08-27,shipped,77,Lisa Robinson,lisa.robinson77@example.com,Rochester,NY,2025-06-04,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,2,19.50,0.00
+1167,2025-08-25,,paid,88,Anthony Taylor,anthony.taylor88@example.com,Philadelphia,PA,2025-06-26,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,2,17.99,
+1168,2025-08-25,,pending,99,Margaret Brown,margaret.brown99@example.com,Atlanta,GA,2025-01-19,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,1,16.50,0.00
+1168,2025-08-25,,pending,99,Margaret Brown,margaret.brown99@example.com,Atlanta,GA,2025-01-19,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,4,13.50,10.00
+1169,2025-08-26,,cancelled,110,James Lee,james.lee110@example.com,Austin,TX,2025-02-10,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,2,249.99,0.00
+1169,2025-08-26,,cancelled,110,James Lee,james.lee110@example.com,Austin,TX,2025-02-10,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,2,27.50,0.00
+1169,2025-08-26,,cancelled,110,James Lee,james.lee110@example.com,Austin,TX,2025-02-10,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,4,31.50,
+1170,2025-08-26,2025-08-27,shipped,121,Patricia Davis,patricia.davis121@example.com,Buffalo,NY,2025-03-04,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,1,31.50,0.00
+1171,2025-08-26,2025-08-28,shipped,132,Michael Harris,michael.harris132@example.com,Miami,FL,2025-03-26,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,3,89.99,0.00
+1171,2025-08-26,2025-08-28,shipped,132,Michael Harris,michael.harris132@example.com,Miami,FL,2025-03-26,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,4,249.99,10.00
+1172,2025-08-27,2025-08-30,shipped,143,Elizabeth Lopez,elizabeth.lopez143@example.com,Denver,CO,2025-04-17,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,3,48.00,0.00
+1172,2025-08-27,2025-08-30,shipped,143,Elizabeth Lopez,elizabeth.lopez143@example.com,Denver,CO,2025-04-17,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,4,13.50,0.00
+1172,2025-08-27,2025-08-30,shipped,143,Elizabeth Lopez,elizabeth.lopez143@example.com,Denver,CO,2025-04-17,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,3,12.99,0.00
+1173,2025-08-27,,paid,4,Richard Lewis,richard.lewis4@example.com,Chicago,IL,2025-01-09,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,2,14.99,
+1174,2025-08-27,,pending,15,Jessica Thomas,jessica.thomas15@example.com,New York,NY,2025-01-31,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,3,16.50,10.00
+1174,2025-08-27,,pending,15,Jessica Thomas,jessica.thomas15@example.com,New York,NY,2025-01-31,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,2,89.99,0.00
+1175,2025-08-28,,cancelled,26,Charles Williams, CHARLES.WILLIAMS26@EXAMPLE.COM ,Portland,OR,2025-02-22,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,0.00
+1175,2025-08-28,,cancelled,26,Charles Williams, CHARLES.WILLIAMS26@EXAMPLE.COM ,Portland,OR,2025-02-22,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,1,18.99,0.00
+1175,2025-08-28,,cancelled,26,Charles Williams, CHARLES.WILLIAMS26@EXAMPLE.COM ,Portland,OR,2025-02-22,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,3,41.00,10.00
+1176,2025-08-28,2025-08-30,shipped,37,Lisa Martin,lisa.martin37@example.com,Seattle,WA,2025-03-16,29,SKU-03-0029,Monitor Arm,3,Office Supplies,54.00,false,2,54.00,10.00
+1177,2025-08-28,2025-08-31,shipped,48,Anthony Miller,anthony.miller48@example.com,Boston,MA,2025-04-07,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,3,29.99,0.00
+1177,2025-08-28,2025-08-31,shipped,48,Anthony Miller,anthony.miller48@example.com,Boston,MA,2025-04-07,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,2,16.75,10.00
+1178,2025-08-29,2025-09-02,shipped,59,Margaret White,margaret.white59@example.com,Minneapolis,MN,2025-04-29,12,SKU-02-0012,Cast Iron Skillet,2,Home & Kitchen,44.95,false,3,44.95,
+1178,2025-08-29,2025-09-02,shipped,59,Margaret White,margaret.white59@example.com,Minneapolis,MN,2025-04-29,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,1,26.00,0.00
+1178,2025-08-29,2025-09-02,shipped,59,Margaret White,margaret.white59@example.com,Minneapolis,MN,2025-04-29,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,1,17.99,0.00
+1179,2025-08-29,,paid,70,James Hernandez,james.hernandez70@example.com,Phoenix,AZ,2025-05-21,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,10.00
+1180,2025-08-29,,pending,81,Patricia Ramirez,patricia.ramirez81@example.com,Dallas,tx,2025-06-12,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,1,16.50,0.00
+1180,2025-08-29,,pending,81,Patricia Ramirez,patricia.ramirez81@example.com,Dallas,tx,2025-06-12,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,1,47.99,10.00
+1181,2025-08-30,,cancelled,92,Michael Anderson,michael.anderson92@example.com,Rochester,NY,2025-01-05,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,3,149.00,0.00
+1181,2025-08-30,,cancelled,92,Michael Anderson,michael.anderson92@example.com,Rochester,NY,2025-01-05,29,SKU-03-0029,Monitor Arm,3,Office Supplies,54.00,false,3,54.00,10.00
+1181,2025-08-30,,cancelled,92,Michael Anderson,michael.anderson92@example.com,Rochester,NY,2025-01-05,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,2,14.99,0.00
+1182,2025-08-30,2025-09-02,shipped,103,Elizabeth Johnson,elizabeth.johnson103@example.com,Philadelphia,PA,2025-01-27,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,3,16.50,0.00
+1183,2025-08-30,2025-09-03,shipped,114,Richard Jackson,richard.jackson114@example.com,Atlanta,GA,2025-02-18,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,3,23.50,0.00
+1183,2025-08-30,2025-09-03,shipped,114,Richard Jackson,richard.jackson114@example.com,Atlanta,GA,2025-02-18,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,4,62.00,0.00
+1184,2025-08-31,2025-09-05,shipped,125,Jessica Garcia,jessica.garcia125@example.com,Austin,TX,2025-03-12,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,4,89.99,0.00
+1184,2025-08-31,2025-09-05,shipped,125,Jessica Garcia,jessica.garcia125@example.com,Austin,TX,2025-03-12,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,1,249.99,0.00
+1184,2025-08-31,2025-09-05,shipped,125,Jessica Garcia,jessica.garcia125@example.com,Austin,TX,2025-03-12,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,3,31.50,0.00
+1185,2025-08-31,,paid,136,Charles Thompson,charles.thompson136@example.com,Buffalo,NY,2025-04-03,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,1,41.00,10.00
+1186,2025-08-31,,pending,147,Lisa Martinez,lisa.martinez147@example.com,Miami,FL,2025-04-25,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,1,25.99,10.00
+1186,2025-08-31,,pending,147,Lisa Martinez,lisa.martinez147@example.com,Miami,FL,2025-04-25,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,4,24.99,0.00
+1187,2025-09-01,,cancelled,8,Anthony Clark,anthony.clark8@example.com,Denver,CO,2025-01-17,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,2,49.99,0.00
+1187,2025-09-01,,cancelled,8,Anthony Clark,anthony.clark8@example.com,Denver,CO,2025-01-17,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,4,47.99,0.00
+1187,2025-09-01,,cancelled,8,Anthony Clark,anthony.clark8@example.com,Denver,CO,2025-01-17,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,1,16.00,0.00
+1188,2025-09-01,2025-09-05,shipped,19,Margaret Wilson,margaret.wilson19@example.com,Chicago,IL,2025-02-08,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,4,23.50,0.00
+1189,2025-09-01,2025-09-06,shipped,30,James Smith,james.smith30@example.com,New York,NY,2025-03-02,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,2,39.99,10.00
+1189,2025-09-01,2025-09-06,shipped,30,James Smith,james.smith30@example.com,New York,NY,2025-03-02,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,1,32.00,10.00
+1190,2025-09-02,2025-09-03,shipped,41,Patricia Moore,patricia.moore41@example.com,Portland,OR,2025-03-24,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,2,19.50,0.00
+1190,2025-09-02,2025-09-03,shipped,41,Patricia Moore,patricia.moore41@example.com,Portland,OR,2025-03-24,32,SKU-04-0032,Python Data Engineering,4,Books,46.50,false,3,46.50,0.00
+1190,2025-09-02,2025-09-03,shipped,41,Patricia Moore,patricia.moore41@example.com,Portland,OR,2025-03-24,31,SKU-04-0031,Relational Database Design,4,Books,52.00,false,2,52.00,0.00
+1191,2025-09-02,,paid,52,Michael Jones,michael.jones52@example.com,Seattle,WA,2025-04-15,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,2,65.00,10.00
+1192,2025-09-02,,pending,63,Elizabeth Perez,elizabeth.perez63@example.com,Boston,MA,2025-05-07,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,1,16.50,0.00
+1192,2025-09-02,,pending,63,Elizabeth Perez,elizabeth.perez63@example.com,Boston,MA,2025-05-07,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,3,48.00,
+1193,2025-09-03,,cancelled,74,Richard Rodriguez,richard.rodriguez74@example.com,Minneapolis,MN,2025-05-29,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,4,29.50,0.00
+1193,2025-09-03,,cancelled,74,Richard Rodriguez,richard.rodriguez74@example.com,Minneapolis,MN,2025-05-29,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,2,249.99,
+1193,2025-09-03,,cancelled,74,Richard Rodriguez,richard.rodriguez74@example.com,Minneapolis,MN,2025-05-29,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,1,32.00,
+1194,2025-09-03,2025-09-08,shipped,85,Jessica Sanchez,jessica.sanchez85@example.com,Phoenix,AZ,2025-06-20,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,4,64.99,0.00
+1195,2025-09-03,2025-09-04,shipped,96,Charles Gonzalez,charles.gonzalez96@example.com,Dallas,TX,2025-01-13,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,1,24.99,0.00
+1195,2025-09-03,2025-09-04,shipped,96,Charles Gonzalez,charles.gonzalez96@example.com,Dallas,TX,2025-01-13,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,1,64.99,10.00
+1196,2025-09-04,2025-09-06,shipped,107,Lisa Robinson,lisa.robinson107@example.com,Rochester,NY,2025-02-04,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,2,22.00,0.00
+1196,2025-09-04,2025-09-06,shipped,107,Lisa Robinson,lisa.robinson107@example.com,Rochester,NY,2025-02-04,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,1,47.99,0.00
+1196,2025-09-04,2025-09-06,shipped,107,Lisa Robinson,lisa.robinson107@example.com,Rochester,NY,2025-02-04,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,4,59.00,0.00
+1197,2025-09-04,,paid,118,Anthony Taylor,anthony.taylor118@example.com,Philadelphia,PA,2025-02-26,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,1,59.00,0.00
+1198,2025-09-04,,pending,129,Margaret Brown,margaret.brown129@example.com,Atlanta,GA,2025-03-20,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,1,17.99,0.00
+1198,2025-09-04,,pending,129,Margaret Brown,margaret.brown129@example.com,Atlanta,GA,2025-03-20,19,SKU-02-0019,Air Fryer 4Qt,2,Home & Kitchen,84.00,false,2,84.00,0.00
+1199,2025-09-05,,cancelled,140,James Lee,james.lee140@example.com,Austin,TX,2025-04-11,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,4,16.75,0.00
+1199,2025-09-05,,cancelled,140,James Lee,james.lee140@example.com,Austin,TX,2025-04-11,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,1,68.00,0.00
+1199,2025-09-05,,cancelled,140,James Lee,james.lee140@example.com,Austin,TX,2025-04-11,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,3,13.50,
+1200,2025-09-05,2025-09-06,shipped,1,Patricia Davis, PATRICIA.DAVIS1@EXAMPLE.COM ,Buffalo,ny,2025-01-03,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,4,59.00,0.00
+1201,2025-09-05,2025-09-07,shipped,12,Michael Harris,michael.harris12@example.com,Miami,FL,2025-01-25,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,2,62.00,0.00
+1201,2025-09-05,2025-09-07,shipped,12,Michael Harris,michael.harris12@example.com,Miami,FL,2025-01-25,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,1,19.99,0.00
+1202,2025-09-06,2025-09-09,shipped,23,Elizabeth Lopez,elizabeth.lopez23@example.com,Denver,CO,2025-02-16,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,1,129.00,0.00
+1202,2025-09-06,2025-09-09,shipped,23,Elizabeth Lopez,elizabeth.lopez23@example.com,Denver,CO,2025-02-16,32,SKU-04-0032,Python Data Engineering,4,Books,46.50,false,3,46.50,0.00
+1202,2025-09-06,2025-09-09,shipped,23,Elizabeth Lopez,elizabeth.lopez23@example.com,Denver,CO,2025-02-16,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,1,14.50,0.00
+1203,2025-09-06,,paid,34,Richard Lewis,richard.lewis34@example.com,Chicago,IL,2025-03-10,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,1,18.99,0.00
+1204,2025-09-06,,pending,45,Jessica Thomas,jessica.thomas45@example.com,New York,NY,2025-04-01,19,SKU-02-0019,Air Fryer 4Qt,2,Home & Kitchen,84.00,false,4,84.00,0.00
+1204,2025-09-06,,pending,45,Jessica Thomas,jessica.thomas45@example.com,New York,NY,2025-04-01,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,3,65.00,
+1205,2025-09-07,,cancelled,56,Charles Williams,charles.williams56@example.com,Portland,OR,2025-04-23,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,2,249.99,0.00
+1205,2025-09-07,,cancelled,56,Charles Williams,charles.williams56@example.com,Portland,OR,2025-04-23,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,4,33.50,0.00
+1205,2025-09-07,,cancelled,56,Charles Williams,charles.williams56@example.com,Portland,OR,2025-04-23,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,2,21.00,
+1206,2025-09-07,2025-09-09,shipped,67,Lisa Martin,lisa.martin67@example.com,Seattle,WA,2025-05-15,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,2,41.00,0.00
+1207,2025-09-07,2025-09-10,shipped,78,Anthony Miller,anthony.miller78@example.com,Boston,MA,2025-06-06,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,4,249.99,
+1207,2025-09-07,2025-09-10,shipped,78,Anthony Miller,anthony.miller78@example.com,Boston,MA,2025-06-06,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,4,21.00,10.00
+1208,2025-09-08,2025-09-12,shipped,89,Margaret White,margaret.white89@example.com,Minneapolis,MN,2025-06-28,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,2,199.00,0.00
+1208,2025-09-08,2025-09-12,shipped,89,Margaret White,margaret.white89@example.com,Minneapolis,MN,2025-06-28,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,1,249.99,0.00
+1208,2025-09-08,2025-09-12,shipped,89,Margaret White,margaret.white89@example.com,Minneapolis,MN,2025-06-28,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,3,33.50,
+1209,2025-09-08,,paid,100,James Hernandez,james.hernandez100@example.com,Phoenix,AZ,2025-01-21,31,SKU-04-0031,Relational Database Design,4,Books,52.00,false,1,52.00,10.00
+1210,2025-09-08,,pending,111,Patricia Ramirez,patricia.ramirez111@example.com,Dallas,TX,2025-02-12,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,4,38.00,0.00
+1210,2025-09-08,,pending,111,Patricia Ramirez,patricia.ramirez111@example.com,Dallas,TX,2025-02-12,59,SKU-06-0059,Nail Grooming Kit,6,Health & Personal Care,15.00,false,2,15.00,0.00
+1211,2025-09-09,,cancelled,122,Michael Anderson,michael.anderson122@example.com,Rochester,NY,2025-03-06,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,3,23.50,0.00
+1211,2025-09-09,,cancelled,122,Michael Anderson,michael.anderson122@example.com,Rochester,NY,2025-03-06,34,SKU-04-0034,Distributed Systems Guide,4,Books,58.00,false,2,58.00,10.00
+1211,2025-09-09,,cancelled,122,Michael Anderson,michael.anderson122@example.com,Rochester,NY,2025-03-06,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,3,32.00,0.00
+1212,2025-09-09,2025-09-12,shipped,133,Elizabeth Johnson,elizabeth.johnson133@example.com,Philadelphia,PA,2025-03-28,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,1,249.99,0.00
+1213,2025-09-09,2025-09-13,shipped,144,Richard Jackson,richard.jackson144@example.com,Atlanta,GA,2025-04-19,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,3,38.00,
+1213,2025-09-09,2025-09-13,shipped,144,Richard Jackson,richard.jackson144@example.com,Atlanta,GA,2025-04-19,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,4,49.99,0.00
+1214,2025-09-10,2025-09-15,shipped,5,Jessica Garcia,jessica.garcia5@example.com,Austin,TX,2025-01-11,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,2,23.50,0.00
+1214,2025-09-10,2025-09-15,shipped,5,Jessica Garcia,jessica.garcia5@example.com,Austin,TX,2025-01-11,12,SKU-02-0012,Cast Iron Skillet,2,Home & Kitchen,44.95,false,3,44.95,0.00
+1214,2025-09-10,2025-09-15,shipped,5,Jessica Garcia,jessica.garcia5@example.com,Austin,TX,2025-01-11,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,4,149.00,0.00
+1215,2025-09-10,,paid,16,Charles Thompson,charles.thompson16@example.com,Buffalo,NY,2025-02-02,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,3,49.00,0.00
+1216,2025-09-10,,pending,27,Lisa Martinez,lisa.martinez27@example.com,Miami,FL,2025-02-24,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,2,149.00,0.00
+1216,2025-09-10,,pending,27,Lisa Martinez,lisa.martinez27@example.com,Miami,FL,2025-02-24,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,1,27.50,
+1217,2025-09-11,,cancelled,38,Anthony Clark,anthony.clark38@example.com,Denver,CO,2025-03-18,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,2,16.50,0.00
+1217,2025-09-11,,cancelled,38,Anthony Clark,anthony.clark38@example.com,Denver,CO,2025-03-18,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,2,39.99,0.00
+1217,2025-09-11,,cancelled,38,Anthony Clark,anthony.clark38@example.com,Denver,CO,2025-03-18,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,4,48.00,0.00
+1218,2025-09-11,2025-09-15,shipped,49,Margaret Wilson,margaret.wilson49@example.com,Chicago,IL,2025-04-09,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,3,59.95,0.00
+1219,2025-09-11,2025-09-16,shipped,60,James Smith,james.smith60@example.com,New York,NY,2025-05-01,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,1,11.99,0.00
+1219,2025-09-11,2025-09-16,shipped,60,James Smith,james.smith60@example.com,New York,NY,2025-05-01,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,1,69.99,0.00
+1220,2025-09-12,2025-09-13,shipped,71,Patricia Moore,patricia.moore71@example.com,Portland,or,2025-05-23,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,1,39.99,0.00
+1220,2025-09-12,2025-09-13,shipped,71,Patricia Moore,patricia.moore71@example.com,Portland,or,2025-05-23,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,3,33.50,0.00
+1220,2025-09-12,2025-09-13,shipped,71,Patricia Moore,patricia.moore71@example.com,Portland,or,2025-05-23,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,4,49.00,0.00
+1221,2025-09-12,,paid,82,Michael Jones,michael.jones82@example.com,Seattle,WA,2025-06-14,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,1,34.00,0.00
+1222,2025-09-12,,pending,93,Elizabeth Perez,elizabeth.perez93@example.com,Boston,MA,2025-01-07,40,SKU-04-0040,Network Security Basics,4,Books,44.00,false,3,44.00,0.00
+1222,2025-09-12,,pending,93,Elizabeth Perez,elizabeth.perez93@example.com,Boston,MA,2025-01-07,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,1,49.99,0.00
+1223,2025-09-13,,cancelled,104,Richard Rodriguez,richard.rodriguez104@example.com,Minneapolis,MN,2025-01-29,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,3,19.50,10.00
+1223,2025-09-13,,cancelled,104,Richard Rodriguez,richard.rodriguez104@example.com,Minneapolis,MN,2025-01-29,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,3,19.99,0.00
+1223,2025-09-13,,cancelled,104,Richard Rodriguez,richard.rodriguez104@example.com,Minneapolis,MN,2025-01-29,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,2,33.50,0.00
+1224,2025-09-13,2025-09-18,shipped,115,Jessica Sanchez,jessica.sanchez115@example.com,Phoenix,AZ,2025-02-20,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,2,69.99,0.00
+1225,2025-09-13,2025-09-14,shipped,126,Charles Gonzalez, CHARLES.GONZALEZ126@EXAMPLE.COM ,Dallas,TX,2025-03-14,34,SKU-04-0034,Distributed Systems Guide,4,Books,58.00,false,4,58.00,0.00
+1225,2025-09-13,2025-09-14,shipped,126,Charles Gonzalez, CHARLES.GONZALEZ126@EXAMPLE.COM ,Dallas,TX,2025-03-14,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,3,199.00,
+1226,2025-09-14,2025-09-16,shipped,137,Lisa Robinson,lisa.robinson137@example.com,Rochester,NY,2025-04-05,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,3,47.99,0.00
+1226,2025-09-14,2025-09-16,shipped,137,Lisa Robinson,lisa.robinson137@example.com,Rochester,NY,2025-04-05,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,4,22.00,0.00
+1226,2025-09-14,2025-09-16,shipped,137,Lisa Robinson,lisa.robinson137@example.com,Rochester,NY,2025-04-05,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,1,65.00,10.00
+1227,2025-09-14,,paid,148,Anthony Taylor,anthony.taylor148@example.com,Philadelphia,PA,2025-04-27,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,3,19.99,10.00
+1228,2025-09-14,,pending,9,Margaret Brown,margaret.brown9@example.com,Atlanta,GA,2025-01-19,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,3,129.00,
+1228,2025-09-14,,pending,9,Margaret Brown,margaret.brown9@example.com,Atlanta,GA,2025-01-19,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,2,199.00,0.00
+1229,2025-09-15,,cancelled,20,James Lee,james.lee20@example.com,Austin,TX,2025-02-10,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,2,39.99,10.00
+1229,2025-09-15,,cancelled,20,James Lee,james.lee20@example.com,Austin,TX,2025-02-10,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,3,22.00,
+1229,2025-09-15,,cancelled,20,James Lee,james.lee20@example.com,Austin,TX,2025-02-10,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,4,48.00,10.00
+1230,2025-09-15,2025-09-16,shipped,31,Patricia Davis,patricia.davis31@example.com,Buffalo,NY,2025-03-04,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,4,29.99,
+1231,2025-09-15,2025-09-17,shipped,42,Michael Harris,michael.harris42@example.com,Miami,FL,2025-03-26,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,3,19.99,
+1231,2025-09-15,2025-09-17,shipped,42,Michael Harris,michael.harris42@example.com,Miami,FL,2025-03-26,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,2,31.50,0.00
+1232,2025-09-16,2025-09-19,shipped,53,Elizabeth Lopez,elizabeth.lopez53@example.com,Denver,CO,2025-04-17,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,1,15.99,0.00
+1232,2025-09-16,2025-09-19,shipped,53,Elizabeth Lopez,elizabeth.lopez53@example.com,Denver,CO,2025-04-17,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,3,17.99,0.00
+1232,2025-09-16,2025-09-19,shipped,53,Elizabeth Lopez,elizabeth.lopez53@example.com,Denver,CO,2025-04-17,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,2,199.00,
+1233,2025-09-16,,paid,64,Richard Lewis,richard.lewis64@example.com,Chicago,IL,2025-05-09,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,2,47.99,0.00
+1234,2025-09-16,,pending,75,Jessica Thomas,jessica.thomas75@example.com,New York,NY,2025-05-31,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,4,16.00,0.00
+1234,2025-09-16,,pending,75,Jessica Thomas,jessica.thomas75@example.com,New York,NY,2025-05-31,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,3,47.99,0.00
+1235,2025-09-17,,cancelled,86,Charles Williams,charles.williams86@example.com,Portland,OR,2025-06-22,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,1,149.00,10.00
+1235,2025-09-17,,cancelled,86,Charles Williams,charles.williams86@example.com,Portland,OR,2025-06-22,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,1,24.99,0.00
+1235,2025-09-17,,cancelled,86,Charles Williams,charles.williams86@example.com,Portland,OR,2025-06-22,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,2,17.99,10.00
+1236,2025-09-17,2025-09-19,shipped,97,Lisa Martin,lisa.martin97@example.com,Seattle,WA,2025-01-15,40,SKU-04-0040,Network Security Basics,4,Books,44.00,false,1,44.00,0.00
+1237,2025-09-17,2025-09-20,shipped,108,Anthony Miller,anthony.miller108@example.com,Boston,MA,2025-02-06,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,3,69.99,
+1237,2025-09-17,2025-09-20,shipped,108,Anthony Miller,anthony.miller108@example.com,Boston,MA,2025-02-06,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,1,89.99,0.00
+1238,2025-09-18,2025-09-22,shipped,119,Margaret White,margaret.white119@example.com,Minneapolis,MN,2025-02-28,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,4,149.00,0.00
+1238,2025-09-18,2025-09-22,shipped,119,Margaret White,margaret.white119@example.com,Minneapolis,MN,2025-02-28,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,2,41.00,0.00
+1238,2025-09-18,2025-09-22,shipped,119,Margaret White,margaret.white119@example.com,Minneapolis,MN,2025-02-28,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,1,65.00,0.00
+1239,2025-09-18,,paid,130,James Hernandez,james.hernandez130@example.com,Phoenix,AZ,2025-03-22,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,1,38.00,0.00
+1240,2025-09-18,,pending,141,Patricia Ramirez,patricia.ramirez141@example.com,Dallas,tx,2025-04-13,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,2,22.00,0.00
+1240,2025-09-18,,pending,141,Patricia Ramirez,patricia.ramirez141@example.com,Dallas,tx,2025-04-13,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,2,29.99,0.00
+1241,2025-09-19,,cancelled,2,Michael Anderson,michael.anderson2@example.com,Rochester,NY,2025-01-05,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,2,47.99,0.00
+1241,2025-09-19,,cancelled,2,Michael Anderson,michael.anderson2@example.com,Rochester,NY,2025-01-05,23,SKU-03-0023,Gel Pens 12-Pack,3,Office Supplies,9.99,false,1,9.99,0.00
+1241,2025-09-19,,cancelled,2,Michael Anderson,michael.anderson2@example.com,Rochester,NY,2025-01-05,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,3,11.99,0.00
+1242,2025-09-19,2025-09-22,shipped,13,Elizabeth Johnson,elizabeth.johnson13@example.com,Philadelphia,PA,2025-01-27,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,4,149.00,0.00
+1243,2025-09-19,2025-09-23,shipped,24,Richard Jackson,richard.jackson24@example.com,Atlanta,GA,2025-02-18,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,1,11.99,10.00
+1243,2025-09-19,2025-09-23,shipped,24,Richard Jackson,richard.jackson24@example.com,Atlanta,GA,2025-02-18,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,0.00
+1244,2025-09-20,2025-09-25,shipped,35,Jessica Garcia,jessica.garcia35@example.com,Austin,TX,2025-03-12,24,SKU-03-0024,Desk Lamp LED,3,Office Supplies,35.00,false,1,35.00,0.00
+1244,2025-09-20,2025-09-25,shipped,35,Jessica Garcia,jessica.garcia35@example.com,Austin,TX,2025-03-12,19,SKU-02-0019,Air Fryer 4Qt,2,Home & Kitchen,84.00,false,4,84.00,0.00
+1244,2025-09-20,2025-09-25,shipped,35,Jessica Garcia,jessica.garcia35@example.com,Austin,TX,2025-03-12,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,4,32.00,10.00
+1245,2025-09-20,,paid,46,Charles Thompson,charles.thompson46@example.com,Buffalo,NY,2025-04-03,29,SKU-03-0029,Monitor Arm,3,Office Supplies,54.00,false,3,54.00,
+1246,2025-09-20,,pending,57,Lisa Martinez,lisa.martinez57@example.com,Miami,FL,2025-04-25,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,1,25.99,10.00
+1246,2025-09-20,,pending,57,Lisa Martinez,lisa.martinez57@example.com,Miami,FL,2025-04-25,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,2,41.00,
+1247,2025-09-21,,cancelled,68,Anthony Clark,anthony.clark68@example.com,Denver,CO,2025-05-17,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,2,129.00,0.00
+1247,2025-09-21,,cancelled,68,Anthony Clark,anthony.clark68@example.com,Denver,CO,2025-05-17,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,4,15.99,
+1247,2025-09-21,,cancelled,68,Anthony Clark,anthony.clark68@example.com,Denver,CO,2025-05-17,40,SKU-04-0040,Network Security Basics,4,Books,44.00,false,4,44.00,0.00
+1248,2025-09-21,2025-09-25,shipped,79,Margaret Wilson,margaret.wilson79@example.com,Chicago,IL,2025-06-08,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,1,14.99,10.00
+1249,2025-09-21,2025-09-26,shipped,90,James Smith,james.smith90@example.com,New York,NY,2025-01-01,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,4,31.50,0.00
+1249,2025-09-21,2025-09-26,shipped,90,James Smith,james.smith90@example.com,New York,NY,2025-01-01,34,SKU-04-0034,Distributed Systems Guide,4,Books,58.00,false,4,58.00,0.00
+1250,2025-09-22,2025-09-23,shipped,101,Patricia Moore, PATRICIA.MOORE101@EXAMPLE.COM ,Portland,OR,2025-01-23,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,4,24.99,0.00
+1250,2025-09-22,2025-09-23,shipped,101,Patricia Moore, PATRICIA.MOORE101@EXAMPLE.COM ,Portland,OR,2025-01-23,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,2,19.99,0.00
+1250,2025-09-22,2025-09-23,shipped,101,Patricia Moore, PATRICIA.MOORE101@EXAMPLE.COM ,Portland,OR,2025-01-23,53,SKU-06-0053,Humidifier Ultrasonic,6,Health & Personal Care,42.00,false,4,42.00,0.00
+1251,2025-09-22,,paid,112,Michael Jones,michael.jones112@example.com,Seattle,WA,2025-02-14,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,4,62.00,0.00
+1252,2025-09-22,,pending,123,Elizabeth Perez,elizabeth.perez123@example.com,Boston,MA,2025-03-08,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,1,15.99,0.00
+1252,2025-09-22,,pending,123,Elizabeth Perez,elizabeth.perez123@example.com,Boston,MA,2025-03-08,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,1,47.99,0.00
+1253,2025-09-23,,cancelled,134,Richard Rodriguez,richard.rodriguez134@example.com,Minneapolis,MN,2025-03-30,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,1,19.99,0.00
+1253,2025-09-23,,cancelled,134,Richard Rodriguez,richard.rodriguez134@example.com,Minneapolis,MN,2025-03-30,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,1,89.99,
+1253,2025-09-23,,cancelled,134,Richard Rodriguez,richard.rodriguez134@example.com,Minneapolis,MN,2025-03-30,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,3,11.99,10.00
+1254,2025-09-23,2025-09-28,shipped,145,Jessica Sanchez,jessica.sanchez145@example.com,Phoenix,AZ,2025-04-21,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,4,29.99,0.00
+1255,2025-09-23,2025-09-24,shipped,6,Charles Gonzalez,charles.gonzalez6@example.com,Dallas,TX,2025-01-13,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,1,22.00,0.00
+1255,2025-09-23,2025-09-24,shipped,6,Charles Gonzalez,charles.gonzalez6@example.com,Dallas,TX,2025-01-13,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,4,59.95,0.00
+1256,2025-09-24,2025-09-26,shipped,17,Lisa Robinson,lisa.robinson17@example.com,Rochester,NY,2025-02-04,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,2,11.99,0.00
+1256,2025-09-24,2025-09-26,shipped,17,Lisa Robinson,lisa.robinson17@example.com,Rochester,NY,2025-02-04,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,4,89.99,0.00
+1256,2025-09-24,2025-09-26,shipped,17,Lisa Robinson,lisa.robinson17@example.com,Rochester,NY,2025-02-04,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,1,21.00,0.00
+1257,2025-09-24,,paid,28,Anthony Taylor,anthony.taylor28@example.com,Philadelphia,PA,2025-02-26,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,2,62.00,0.00
+1258,2025-09-24,,pending,39,Margaret Brown,margaret.brown39@example.com,Atlanta,GA,2025-03-20,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,1,14.50,0.00
+1258,2025-09-24,,pending,39,Margaret Brown,margaret.brown39@example.com,Atlanta,GA,2025-03-20,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,1,26.00,0.00
+1259,2025-09-25,,cancelled,50,James Lee,james.lee50@example.com,Austin,TX,2025-04-11,19,SKU-02-0019,Air Fryer 4Qt,2,Home & Kitchen,84.00,false,3,84.00,0.00
+1259,2025-09-25,,cancelled,50,James Lee,james.lee50@example.com,Austin,TX,2025-04-11,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,3,49.00,0.00
+1259,2025-09-25,,cancelled,50,James Lee,james.lee50@example.com,Austin,TX,2025-04-11,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,2,65.00,0.00
+1260,2025-09-25,2025-09-26,shipped,61,Patricia Davis,patricia.davis61@example.com,Buffalo,ny,2025-05-03,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,3,129.00,0.00
+1261,2025-09-25,2025-09-27,shipped,72,Michael Harris,michael.harris72@example.com,Miami,FL,2025-05-25,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,4,12.99,0.00
+1261,2025-09-25,2025-09-27,shipped,72,Michael Harris,michael.harris72@example.com,Miami,FL,2025-05-25,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,4,65.00,10.00
+1262,2025-09-26,2025-09-29,shipped,83,Elizabeth Lopez,elizabeth.lopez83@example.com,Denver,CO,2025-06-16,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,3,27.50,0.00
+1262,2025-09-26,2025-09-29,shipped,83,Elizabeth Lopez,elizabeth.lopez83@example.com,Denver,CO,2025-06-16,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,4,24.00,0.00
+1262,2025-09-26,2025-09-29,shipped,83,Elizabeth Lopez,elizabeth.lopez83@example.com,Denver,CO,2025-06-16,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,2,23.50,0.00
+1263,2025-09-26,,paid,94,Richard Lewis,richard.lewis94@example.com,Chicago,IL,2025-01-09,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,1,22.00,10.00
+1264,2025-09-26,,pending,105,Jessica Thomas,jessica.thomas105@example.com,New York,NY,2025-01-31,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,2,38.00,0.00
+1264,2025-09-26,,pending,105,Jessica Thomas,jessica.thomas105@example.com,New York,NY,2025-01-31,32,SKU-04-0032,Python Data Engineering,4,Books,46.50,false,1,46.50,0.00
+1265,2025-09-27,,cancelled,116,Charles Williams,charles.williams116@example.com,Portland,OR,2025-02-22,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,3,22.00,0.00
+1265,2025-09-27,,cancelled,116,Charles Williams,charles.williams116@example.com,Portland,OR,2025-02-22,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,4,29.50,
+1265,2025-09-27,,cancelled,116,Charles Williams,charles.williams116@example.com,Portland,OR,2025-02-22,59,SKU-06-0059,Nail Grooming Kit,6,Health & Personal Care,15.00,false,1,15.00,0.00
+1266,2025-09-27,2025-09-29,shipped,127,Lisa Martin,lisa.martin127@example.com,Seattle,WA,2025-03-16,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,2,23.50,0.00
+1267,2025-09-27,2025-09-30,shipped,138,Anthony Miller,anthony.miller138@example.com,Boston,MA,2025-04-07,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,4,249.99,0.00
+1267,2025-09-27,2025-09-30,shipped,138,Anthony Miller,anthony.miller138@example.com,Boston,MA,2025-04-07,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,2,49.99,0.00
+1268,2025-09-28,2025-10-02,shipped,149,Margaret White,margaret.white149@example.com,Minneapolis,MN,2025-04-29,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,2,24.00,
+1268,2025-09-28,2025-10-02,shipped,149,Margaret White,margaret.white149@example.com,Minneapolis,MN,2025-04-29,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,1,16.75,0.00
+1268,2025-09-28,2025-10-02,shipped,149,Margaret White,margaret.white149@example.com,Minneapolis,MN,2025-04-29,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,3,25.99,0.00
+1269,2025-09-28,,paid,10,James Hernandez,james.hernandez10@example.com,Phoenix,AZ,2025-01-21,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,4,26.00,0.00
+1270,2025-09-28,,pending,21,Patricia Ramirez,patricia.ramirez21@example.com,Dallas,TX,2025-02-12,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,2,34.00,0.00
+1270,2025-09-28,,pending,21,Patricia Ramirez,patricia.ramirez21@example.com,Dallas,TX,2025-02-12,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,4,24.99,0.00
+1271,2025-09-29,,cancelled,32,Michael Anderson,michael.anderson32@example.com,Rochester,NY,2025-03-06,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,2,12.99,0.00
+1271,2025-09-29,,cancelled,32,Michael Anderson,michael.anderson32@example.com,Rochester,NY,2025-03-06,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,2,45.00,0.00
+1271,2025-09-29,,cancelled,32,Michael Anderson,michael.anderson32@example.com,Rochester,NY,2025-03-06,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,1,29.99,10.00
+1272,2025-09-29,2025-10-02,shipped,43,Elizabeth Johnson,elizabeth.johnson43@example.com,Philadelphia,PA,2025-03-28,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,2,24.00,0.00
+1273,2025-09-29,2025-10-03,shipped,54,Richard Jackson,richard.jackson54@example.com,Atlanta,GA,2025-04-19,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,3,22.00,10.00
+1273,2025-09-29,2025-10-03,shipped,54,Richard Jackson,richard.jackson54@example.com,Atlanta,GA,2025-04-19,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,1,32.00,0.00
+1274,2025-09-30,2025-10-05,shipped,65,Jessica Garcia,jessica.garcia65@example.com,Austin,TX,2025-05-11,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,3,21.00,0.00
+1274,2025-09-30,2025-10-05,shipped,65,Jessica Garcia,jessica.garcia65@example.com,Austin,TX,2025-05-11,29,SKU-03-0029,Monitor Arm,3,Office Supplies,54.00,false,4,54.00,0.00
+1274,2025-09-30,2025-10-05,shipped,65,Jessica Garcia,jessica.garcia65@example.com,Austin,TX,2025-05-11,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,3,62.00,10.00
+1275,2025-09-30,,paid,76,Charles Thompson, CHARLES.THOMPSON76@EXAMPLE.COM ,Buffalo,NY,2025-06-02,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,2,129.00,0.00
+1276,2025-09-30,,pending,87,Lisa Martinez,lisa.martinez87@example.com,Miami,FL,2025-06-24,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,1,16.75,0.00
+1276,2025-09-30,,pending,87,Lisa Martinez,lisa.martinez87@example.com,Miami,FL,2025-06-24,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,1,62.00,0.00
+1277,2025-10-01,,cancelled,98,Anthony Clark,anthony.clark98@example.com,Denver,CO,2025-01-17,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,3,24.99,0.00
+1277,2025-10-01,,cancelled,98,Anthony Clark,anthony.clark98@example.com,Denver,CO,2025-01-17,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,2,59.95,10.00
+1277,2025-10-01,,cancelled,98,Anthony Clark,anthony.clark98@example.com,Denver,CO,2025-01-17,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,3,149.00,0.00
+1278,2025-10-01,2025-10-05,shipped,109,Margaret Wilson,margaret.wilson109@example.com,Chicago,IL,2025-02-08,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,4,11.99,10.00
+1279,2025-10-01,2025-10-06,shipped,120,James Smith,james.smith120@example.com,New York,NY,2025-03-02,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,1,68.00,0.00
+1279,2025-10-01,2025-10-06,shipped,120,James Smith,james.smith120@example.com,New York,NY,2025-03-02,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,2,29.50,
+1280,2025-10-02,2025-10-03,shipped,131,Patricia Moore,patricia.moore131@example.com,Portland,or,2025-03-24,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,3,14.50,10.00
+1280,2025-10-02,2025-10-03,shipped,131,Patricia Moore,patricia.moore131@example.com,Portland,or,2025-03-24,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,4,41.00,10.00
+1280,2025-10-02,2025-10-03,shipped,131,Patricia Moore,patricia.moore131@example.com,Portland,or,2025-03-24,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,4,34.00,0.00
+1281,2025-10-02,,paid,142,Michael Jones,michael.jones142@example.com,Seattle,WA,2025-04-15,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,4,25.99,10.00
+1282,2025-10-02,,pending,3,Elizabeth Perez,elizabeth.perez3@example.com,Boston,MA,2025-01-07,24,SKU-03-0024,Desk Lamp LED,3,Office Supplies,35.00,false,3,35.00,0.00
+1282,2025-10-02,,pending,3,Elizabeth Perez,elizabeth.perez3@example.com,Boston,MA,2025-01-07,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,1,33.50,10.00
+1283,2025-10-03,,cancelled,14,Richard Rodriguez,richard.rodriguez14@example.com,Minneapolis,MN,2025-01-29,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,4,62.00,0.00
+1283,2025-10-03,,cancelled,14,Richard Rodriguez,richard.rodriguez14@example.com,Minneapolis,MN,2025-01-29,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,2,14.50,0.00
+1283,2025-10-03,,cancelled,14,Richard Rodriguez,richard.rodriguez14@example.com,Minneapolis,MN,2025-01-29,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,4,16.75,0.00
+1284,2025-10-03,2025-10-08,shipped,25,Jessica Sanchez,jessica.sanchez25@example.com,Phoenix,AZ,2025-02-20,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,2,29.99,0.00
+1285,2025-10-03,2025-10-04,shipped,36,Charles Gonzalez,charles.gonzalez36@example.com,Dallas,TX,2025-03-14,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,1,34.00,
+1285,2025-10-03,2025-10-04,shipped,36,Charles Gonzalez,charles.gonzalez36@example.com,Dallas,TX,2025-03-14,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,2,15.99,10.00
+1286,2025-10-04,2025-10-06,shipped,47,Lisa Robinson,lisa.robinson47@example.com,Rochester,NY,2025-04-05,24,SKU-03-0024,Desk Lamp LED,3,Office Supplies,35.00,false,3,35.00,10.00
+1286,2025-10-04,2025-10-06,shipped,47,Lisa Robinson,lisa.robinson47@example.com,Rochester,NY,2025-04-05,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,1,29.50,
+1286,2025-10-04,2025-10-06,shipped,47,Lisa Robinson,lisa.robinson47@example.com,Rochester,NY,2025-04-05,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,3,47.99,0.00
+1287,2025-10-04,,paid,58,Anthony Taylor,anthony.taylor58@example.com,Philadelphia,PA,2025-04-27,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,3,59.00,0.00
+1288,2025-10-04,,pending,69,Margaret Brown,margaret.brown69@example.com,Atlanta,GA,2025-05-19,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,1,16.50,
+1288,2025-10-04,,pending,69,Margaret Brown,margaret.brown69@example.com,Atlanta,GA,2025-05-19,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,4,34.00,0.00
+1289,2025-10-05,,cancelled,80,James Lee,james.lee80@example.com,Austin,TX,2025-06-10,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,4,29.50,0.00
+1289,2025-10-05,,cancelled,80,James Lee,james.lee80@example.com,Austin,TX,2025-06-10,23,SKU-03-0023,Gel Pens 12-Pack,3,Office Supplies,9.99,false,1,9.99,0.00
+1289,2025-10-05,,cancelled,80,James Lee,james.lee80@example.com,Austin,TX,2025-06-10,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,4,65.00,0.00
+1290,2025-10-05,2025-10-06,shipped,91,Patricia Davis,patricia.davis91@example.com,Buffalo,NY,2025-01-03,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,3,27.50,0.00
+1291,2025-10-05,2025-10-07,shipped,102,Michael Harris,michael.harris102@example.com,Miami,FL,2025-01-25,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,0.00
+1291,2025-10-05,2025-10-07,shipped,102,Michael Harris,michael.harris102@example.com,Miami,FL,2025-01-25,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,3,19.99,0.00
+1292,2025-10-06,2025-10-09,shipped,113,Elizabeth Lopez,elizabeth.lopez113@example.com,Denver,CO,2025-02-16,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,4,89.99,0.00
+1292,2025-10-06,2025-10-09,shipped,113,Elizabeth Lopez,elizabeth.lopez113@example.com,Denver,CO,2025-02-16,23,SKU-03-0023,Gel Pens 12-Pack,3,Office Supplies,9.99,false,4,9.99,10.00
+1292,2025-10-06,2025-10-09,shipped,113,Elizabeth Lopez,elizabeth.lopez113@example.com,Denver,CO,2025-02-16,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,3,45.00,0.00
+1293,2025-10-06,,paid,124,Richard Lewis,richard.lewis124@example.com,Chicago,IL,2025-03-10,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,2,62.00,0.00
+1294,2025-10-06,,pending,135,Jessica Thomas,jessica.thomas135@example.com,New York,NY,2025-04-01,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,4,11.99,
+1294,2025-10-06,,pending,135,Jessica Thomas,jessica.thomas135@example.com,New York,NY,2025-04-01,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,3,16.50,10.00
+1295,2025-10-07,,cancelled,146,Charles Williams,charles.williams146@example.com,Portland,OR,2025-04-23,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,3,19.50,0.00
+1295,2025-10-07,,cancelled,146,Charles Williams,charles.williams146@example.com,Portland,OR,2025-04-23,40,SKU-04-0040,Network Security Basics,4,Books,44.00,false,4,44.00,10.00
+1295,2025-10-07,,cancelled,146,Charles Williams,charles.williams146@example.com,Portland,OR,2025-04-23,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,4,21.00,0.00
+1296,2025-10-07,2025-10-09,shipped,7,Lisa Martin,lisa.martin7@example.com,Seattle,WA,2025-01-15,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,3,14.50,0.00
+1297,2025-10-07,2025-10-10,shipped,18,Anthony Miller,anthony.miller18@example.com,Boston,MA,2025-02-06,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,2,47.99,0.00
+1297,2025-10-07,2025-10-10,shipped,18,Anthony Miller,anthony.miller18@example.com,Boston,MA,2025-02-06,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,2,39.99,0.00
+1298,2025-10-08,2025-10-12,shipped,29,Margaret White,margaret.white29@example.com,Minneapolis,MN,2025-02-28,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,3,16.50,0.00
+1298,2025-10-08,2025-10-12,shipped,29,Margaret White,margaret.white29@example.com,Minneapolis,MN,2025-02-28,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,2,32.00,
+1298,2025-10-08,2025-10-12,shipped,29,Margaret White,margaret.white29@example.com,Minneapolis,MN,2025-02-28,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,3,14.99,10.00
+1299,2025-10-08,,paid,40,James Hernandez,james.hernandez40@example.com,Phoenix,AZ,2025-03-22,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,4,14.99,
+1300,2025-10-08,,pending,51,Patricia Ramirez, PATRICIA.RAMIREZ51@EXAMPLE.COM ,Dallas,tx,2025-04-13,12,SKU-02-0012,Cast Iron Skillet,2,Home & Kitchen,44.95,false,1,44.95,0.00
+1300,2025-10-08,,pending,51,Patricia Ramirez, PATRICIA.RAMIREZ51@EXAMPLE.COM ,Dallas,tx,2025-04-13,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,2,11.99,0.00
+1301,2025-10-09,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,1,19.50,0.00
+1301,2025-10-09,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,4,79.50,0.00
+1301,2025-10-09,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,12,SKU-02-0012,Cast Iron Skillet,2,Home & Kitchen,44.95,false,2,44.95,0.00
+1302,2025-10-09,2025-10-12,shipped,73,Elizabeth Johnson,elizabeth.johnson73@example.com,Philadelphia,PA,2025-05-27,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,3,21.00,10.00
+1303,2025-10-09,2025-10-13,shipped,84,Richard Jackson,richard.jackson84@example.com,Atlanta,GA,2025-06-18,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,4,47.99,0.00
+1303,2025-10-09,2025-10-13,shipped,84,Richard Jackson,richard.jackson84@example.com,Atlanta,GA,2025-06-18,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,2,12.99,10.00
+1304,2025-10-10,2025-10-15,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,4,59.00,10.00
+1304,2025-10-10,2025-10-15,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,1,47.99,0.00
+1304,2025-10-10,2025-10-15,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,4,19.50,0.00
+1305,2025-10-10,,paid,106,Charles Thompson,charles.thompson106@example.com,Buffalo,NY,2025-02-02,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,2,14.99,0.00
+1306,2025-10-10,,pending,117,Lisa Martinez,lisa.martinez117@example.com,Miami,FL,2025-02-24,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,2,19.99,0.00
+1306,2025-10-10,,pending,117,Lisa Martinez,lisa.martinez117@example.com,Miami,FL,2025-02-24,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,3,16.50,0.00
+1307,2025-10-11,,cancelled,128,Anthony Clark,anthony.clark128@example.com,Denver,CO,2025-03-18,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,4,21.00,10.00
+1307,2025-10-11,,cancelled,128,Anthony Clark,anthony.clark128@example.com,Denver,CO,2025-03-18,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,4,14.99,0.00
+1307,2025-10-11,,cancelled,128,Anthony Clark,anthony.clark128@example.com,Denver,CO,2025-03-18,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,
+1308,2025-10-11,2025-10-15,shipped,139,Margaret Wilson,margaret.wilson139@example.com,Chicago,IL,2025-04-09,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,3,26.00,0.00
+1309,2025-10-11,2025-10-16,shipped,150,James Smith,james.smith150@example.com,New York,NY,2025-05-01,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,1,32.00,10.00
+1309,2025-10-11,2025-10-16,shipped,150,James Smith,james.smith150@example.com,New York,NY,2025-05-01,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,1,59.00,10.00
+1310,2025-10-12,2025-10-13,shipped,11,Patricia Moore,patricia.moore11@example.com,Portland,OR,2025-01-23,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,4,68.00,10.00
+1310,2025-10-12,2025-10-13,shipped,11,Patricia Moore,patricia.moore11@example.com,Portland,OR,2025-01-23,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,2,89.99,0.00
+1310,2025-10-12,2025-10-13,shipped,11,Patricia Moore,patricia.moore11@example.com,Portland,OR,2025-01-23,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,4,64.99,10.00
+1311,2025-10-12,,paid,22,Michael Jones,michael.jones22@example.com,Seattle,WA,2025-02-14,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,4,16.50,0.00
+1312,2025-10-12,,pending,33,Elizabeth Perez,elizabeth.perez33@example.com,Boston,MA,2025-03-08,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,4,34.00,10.00
+1312,2025-10-12,,pending,33,Elizabeth Perez,elizabeth.perez33@example.com,Boston,MA,2025-03-08,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,4,23.50,0.00
+1313,2025-10-13,,cancelled,44,Richard Rodriguez,richard.rodriguez44@example.com,Minneapolis,MN,2025-03-30,31,SKU-04-0031,Relational Database Design,4,Books,52.00,false,1,52.00,
+1313,2025-10-13,,cancelled,44,Richard Rodriguez,richard.rodriguez44@example.com,Minneapolis,MN,2025-03-30,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,1,28.50,0.00
+1313,2025-10-13,,cancelled,44,Richard Rodriguez,richard.rodriguez44@example.com,Minneapolis,MN,2025-03-30,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,3,18.99,0.00
+1314,2025-10-13,2025-10-18,shipped,55,Jessica Sanchez,jessica.sanchez55@example.com,Phoenix,AZ,2025-04-21,53,SKU-06-0053,Humidifier Ultrasonic,6,Health & Personal Care,42.00,false,4,42.00,0.00
+1315,2025-10-13,2025-10-14,shipped,66,Charles Gonzalez,charles.gonzalez66@example.com,Dallas,TX,2025-05-13,59,SKU-06-0059,Nail Grooming Kit,6,Health & Personal Care,15.00,false,3,15.00,0.00
+1315,2025-10-13,2025-10-14,shipped,66,Charles Gonzalez,charles.gonzalez66@example.com,Dallas,TX,2025-05-13,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,2,17.99,10.00
+1316,2025-10-14,2025-10-16,shipped,77,Lisa Robinson,lisa.robinson77@example.com,Rochester,NY,2025-06-04,23,SKU-03-0023,Gel Pens 12-Pack,3,Office Supplies,9.99,false,4,9.99,0.00
+1316,2025-10-14,2025-10-16,shipped,77,Lisa Robinson,lisa.robinson77@example.com,Rochester,NY,2025-06-04,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,1,15.99,0.00
+1316,2025-10-14,2025-10-16,shipped,77,Lisa Robinson,lisa.robinson77@example.com,Rochester,NY,2025-06-04,53,SKU-06-0053,Humidifier Ultrasonic,6,Health & Personal Care,42.00,false,2,42.00,0.00
+1317,2025-10-14,,paid,88,Anthony Taylor,anthony.taylor88@example.com,Philadelphia,PA,2025-06-26,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,1,59.00,0.00
+1318,2025-10-14,,pending,99,Margaret Brown,margaret.brown99@example.com,Atlanta,GA,2025-01-19,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,3,16.50,0.00
+1318,2025-10-14,,pending,99,Margaret Brown,margaret.brown99@example.com,Atlanta,GA,2025-01-19,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,2,28.50,0.00
+1319,2025-10-15,,cancelled,110,James Lee,james.lee110@example.com,Austin,TX,2025-02-10,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,3,28.50,0.00
+1319,2025-10-15,,cancelled,110,James Lee,james.lee110@example.com,Austin,TX,2025-02-10,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,2,79.50,0.00
+1319,2025-10-15,,cancelled,110,James Lee,james.lee110@example.com,Austin,TX,2025-02-10,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,3,19.99,0.00
+1320,2025-10-15,2025-10-16,shipped,121,Patricia Davis,patricia.davis121@example.com,Buffalo,ny,2025-03-04,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,2,18.99,0.00
+1321,2025-10-15,2025-10-17,shipped,132,Michael Harris,michael.harris132@example.com,Miami,FL,2025-03-26,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,4,48.00,0.00
+1321,2025-10-15,2025-10-17,shipped,132,Michael Harris,michael.harris132@example.com,Miami,FL,2025-03-26,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,4,12.99,0.00
+1322,2025-10-16,2025-10-19,shipped,143,Elizabeth Lopez,elizabeth.lopez143@example.com,Denver,CO,2025-04-17,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,1,26.00,10.00
+1322,2025-10-16,2025-10-19,shipped,143,Elizabeth Lopez,elizabeth.lopez143@example.com,Denver,CO,2025-04-17,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,3,16.50,0.00
+1322,2025-10-16,2025-10-19,shipped,143,Elizabeth Lopez,elizabeth.lopez143@example.com,Denver,CO,2025-04-17,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,4,149.00,0.00
+1323,2025-10-16,,paid,4,Richard Lewis,richard.lewis4@example.com,Chicago,IL,2025-01-09,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,2,45.00,0.00
+1324,2025-10-16,,pending,15,Jessica Thomas,jessica.thomas15@example.com,New York,NY,2025-01-31,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,3,26.00,0.00
+1324,2025-10-16,,pending,15,Jessica Thomas,jessica.thomas15@example.com,New York,NY,2025-01-31,23,SKU-03-0023,Gel Pens 12-Pack,3,Office Supplies,9.99,false,4,9.99,0.00
+1325,2025-10-17,,cancelled,26,Charles Williams, CHARLES.WILLIAMS26@EXAMPLE.COM ,Portland,OR,2025-02-22,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,4,31.50,0.00
+1325,2025-10-17,,cancelled,26,Charles Williams, CHARLES.WILLIAMS26@EXAMPLE.COM ,Portland,OR,2025-02-22,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,3,38.00,
+1325,2025-10-17,,cancelled,26,Charles Williams, CHARLES.WILLIAMS26@EXAMPLE.COM ,Portland,OR,2025-02-22,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,4,48.00,
+1326,2025-10-17,2025-10-19,shipped,37,Lisa Martin,lisa.martin37@example.com,Seattle,WA,2025-03-16,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,3,27.50,10.00
+1327,2025-10-17,2025-10-20,shipped,48,Anthony Miller,anthony.miller48@example.com,Boston,MA,2025-04-07,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,2,25.99,0.00
+1327,2025-10-17,2025-10-20,shipped,48,Anthony Miller,anthony.miller48@example.com,Boston,MA,2025-04-07,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,3,41.00,0.00
+1328,2025-10-18,2025-10-22,shipped,59,Margaret White,margaret.white59@example.com,Minneapolis,MN,2025-04-29,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,3,12.99,10.00
+1328,2025-10-18,2025-10-22,shipped,59,Margaret White,margaret.white59@example.com,Minneapolis,MN,2025-04-29,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,3,79.50,
+1328,2025-10-18,2025-10-22,shipped,59,Margaret White,margaret.white59@example.com,Minneapolis,MN,2025-04-29,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,1,59.95,0.00
+1329,2025-10-18,,paid,70,James Hernandez,james.hernandez70@example.com,Phoenix,AZ,2025-05-21,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,3,11.99,
+1330,2025-10-18,,pending,81,Patricia Ramirez,patricia.ramirez81@example.com,Dallas,TX,2025-06-12,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,4,22.00,0.00
+1330,2025-10-18,,pending,81,Patricia Ramirez,patricia.ramirez81@example.com,Dallas,TX,2025-06-12,12,SKU-02-0012,Cast Iron Skillet,2,Home & Kitchen,44.95,false,3,44.95,0.00
+1331,2025-10-19,,cancelled,92,Michael Anderson,michael.anderson92@example.com,Rochester,NY,2025-01-05,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,2,33.50,0.00
+1331,2025-10-19,,cancelled,92,Michael Anderson,michael.anderson92@example.com,Rochester,NY,2025-01-05,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,1,22.00,0.00
+1331,2025-10-19,,cancelled,92,Michael Anderson,michael.anderson92@example.com,Rochester,NY,2025-01-05,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,3,34.00,0.00
+1332,2025-10-19,2025-10-22,shipped,103,Elizabeth Johnson,elizabeth.johnson103@example.com,Philadelphia,PA,2025-01-27,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,4,89.99,0.00
+1333,2025-10-19,2025-10-23,shipped,114,Richard Jackson,richard.jackson114@example.com,Atlanta,GA,2025-02-18,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,1,49.00,
+1333,2025-10-19,2025-10-23,shipped,114,Richard Jackson,richard.jackson114@example.com,Atlanta,GA,2025-02-18,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,2,16.75,0.00
+1334,2025-10-20,2025-10-25,shipped,125,Jessica Garcia,jessica.garcia125@example.com,Austin,TX,2025-03-12,23,SKU-03-0023,Gel Pens 12-Pack,3,Office Supplies,9.99,false,2,9.99,0.00
+1334,2025-10-20,2025-10-25,shipped,125,Jessica Garcia,jessica.garcia125@example.com,Austin,TX,2025-03-12,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,2,13.50,0.00
+1334,2025-10-20,2025-10-25,shipped,125,Jessica Garcia,jessica.garcia125@example.com,Austin,TX,2025-03-12,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,2,59.00,10.00
+1335,2025-10-20,,paid,136,Charles Thompson,charles.thompson136@example.com,Buffalo,NY,2025-04-03,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,1,199.00,0.00
+1336,2025-10-20,,pending,147,Lisa Martinez,lisa.martinez147@example.com,Miami,FL,2025-04-25,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,1,16.75,0.00
+1336,2025-10-20,,pending,147,Lisa Martinez,lisa.martinez147@example.com,Miami,FL,2025-04-25,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,4,49.00,10.00
+1337,2025-10-21,,cancelled,8,Anthony Clark,anthony.clark8@example.com,Denver,CO,2025-01-17,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,3,38.00,10.00
+1337,2025-10-21,,cancelled,8,Anthony Clark,anthony.clark8@example.com,Denver,CO,2025-01-17,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,2,59.95,10.00
+1337,2025-10-21,,cancelled,8,Anthony Clark,anthony.clark8@example.com,Denver,CO,2025-01-17,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,3,64.99,0.00
+1338,2025-10-21,2025-10-25,shipped,19,Margaret Wilson,margaret.wilson19@example.com,Chicago,IL,2025-02-08,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,1,29.50,0.00
+1339,2025-10-21,2025-10-26,shipped,30,James Smith,james.smith30@example.com,New York,NY,2025-03-02,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,1,69.99,0.00
+1339,2025-10-21,2025-10-26,shipped,30,James Smith,james.smith30@example.com,New York,NY,2025-03-02,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,1,18.99,0.00
+1340,2025-10-22,2025-10-23,shipped,41,Patricia Moore,patricia.moore41@example.com,Portland,or,2025-03-24,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,2,22.00,0.00
+1340,2025-10-22,2025-10-23,shipped,41,Patricia Moore,patricia.moore41@example.com,Portland,or,2025-03-24,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,4,34.00,0.00
+1340,2025-10-22,2025-10-23,shipped,41,Patricia Moore,patricia.moore41@example.com,Portland,or,2025-03-24,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,3,129.00,
+1341,2025-10-22,,paid,52,Michael Jones,michael.jones52@example.com,Seattle,WA,2025-04-15,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,2,16.75,0.00
+1342,2025-10-22,,pending,63,Elizabeth Perez,elizabeth.perez63@example.com,Boston,MA,2025-05-07,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,4,24.99,0.00
+1342,2025-10-22,,pending,63,Elizabeth Perez,elizabeth.perez63@example.com,Boston,MA,2025-05-07,34,SKU-04-0034,Distributed Systems Guide,4,Books,58.00,false,1,58.00,0.00
+1343,2025-10-23,,cancelled,74,Richard Rodriguez,richard.rodriguez74@example.com,Minneapolis,MN,2025-05-29,60,SKU-06-0060,Blood Pressure Monitor,6,Health & Personal Care,47.99,false,4,47.99,0.00
+1343,2025-10-23,,cancelled,74,Richard Rodriguez,richard.rodriguez74@example.com,Minneapolis,MN,2025-05-29,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,4,14.99,10.00
+1343,2025-10-23,,cancelled,74,Richard Rodriguez,richard.rodriguez74@example.com,Minneapolis,MN,2025-05-29,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,3,41.00,0.00
+1344,2025-10-23,2025-10-28,shipped,85,Jessica Sanchez,jessica.sanchez85@example.com,Phoenix,AZ,2025-06-20,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,1,27.50,0.00
+1345,2025-10-23,2025-10-24,shipped,96,Charles Gonzalez,charles.gonzalez96@example.com,Dallas,TX,2025-01-13,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,1,13.50,0.00
+1345,2025-10-23,2025-10-24,shipped,96,Charles Gonzalez,charles.gonzalez96@example.com,Dallas,TX,2025-01-13,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,2,21.00,
+1346,2025-10-24,2025-10-26,shipped,107,Lisa Robinson,lisa.robinson107@example.com,Rochester,NY,2025-02-04,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,3,21.00,0.00
+1346,2025-10-24,2025-10-26,shipped,107,Lisa Robinson,lisa.robinson107@example.com,Rochester,NY,2025-02-04,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,2,19.99,0.00
+1346,2025-10-24,2025-10-26,shipped,107,Lisa Robinson,lisa.robinson107@example.com,Rochester,NY,2025-02-04,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,4,18.99,0.00
+1347,2025-10-24,,paid,118,Anthony Taylor,anthony.taylor118@example.com,Philadelphia,PA,2025-02-26,24,SKU-03-0024,Desk Lamp LED,3,Office Supplies,35.00,false,4,35.00,0.00
+1348,2025-10-24,,pending,129,Margaret Brown,margaret.brown129@example.com,Atlanta,GA,2025-03-20,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,1,16.75,0.00
+1348,2025-10-24,,pending,129,Margaret Brown,margaret.brown129@example.com,Atlanta,GA,2025-03-20,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,2,149.00,0.00
+1349,2025-10-25,,cancelled,140,James Lee,james.lee140@example.com,Austin,TX,2025-04-11,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,1,19.99,0.00
+1349,2025-10-25,,cancelled,140,James Lee,james.lee140@example.com,Austin,TX,2025-04-11,59,SKU-06-0059,Nail Grooming Kit,6,Health & Personal Care,15.00,false,1,15.00,0.00
+1349,2025-10-25,,cancelled,140,James Lee,james.lee140@example.com,Austin,TX,2025-04-11,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,4,12.99,0.00
+1350,2025-10-25,2025-10-26,shipped,1,Patricia Davis, PATRICIA.DAVIS1@EXAMPLE.COM ,Buffalo,NY,2025-01-03,40,SKU-04-0040,Network Security Basics,4,Books,44.00,false,3,44.00,10.00
+1351,2025-10-25,2025-10-27,shipped,12,Michael Harris,michael.harris12@example.com,Miami,FL,2025-01-25,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,1,199.00,
+1351,2025-10-25,2025-10-27,shipped,12,Michael Harris,michael.harris12@example.com,Miami,FL,2025-01-25,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,3,19.99,0.00
+1352,2025-10-26,2025-10-29,shipped,23,Elizabeth Lopez,elizabeth.lopez23@example.com,Denver,CO,2025-02-16,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,4,23.50,
+1352,2025-10-26,2025-10-29,shipped,23,Elizabeth Lopez,elizabeth.lopez23@example.com,Denver,CO,2025-02-16,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,1,59.95,10.00
+1352,2025-10-26,2025-10-29,shipped,23,Elizabeth Lopez,elizabeth.lopez23@example.com,Denver,CO,2025-02-16,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,4,13.50,0.00
+1353,2025-10-26,,paid,34,Richard Lewis,richard.lewis34@example.com,Chicago,IL,2025-03-10,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,4,29.50,0.00
+1354,2025-10-26,,pending,45,Jessica Thomas,jessica.thomas45@example.com,New York,NY,2025-04-01,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,3,15.99,0.00
+1354,2025-10-26,,pending,45,Jessica Thomas,jessica.thomas45@example.com,New York,NY,2025-04-01,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,4,38.00,0.00
+1355,2025-10-27,,cancelled,56,Charles Williams,charles.williams56@example.com,Portland,OR,2025-04-23,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,4,15.99,10.00
+1355,2025-10-27,,cancelled,56,Charles Williams,charles.williams56@example.com,Portland,OR,2025-04-23,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,3,19.99,0.00
+1355,2025-10-27,,cancelled,56,Charles Williams,charles.williams56@example.com,Portland,OR,2025-04-23,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,3,19.50,0.00
+1356,2025-10-27,2025-10-29,shipped,67,Lisa Martin,lisa.martin67@example.com,Seattle,WA,2025-05-15,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,2,199.00,0.00
+1357,2025-10-27,2025-10-30,shipped,78,Anthony Miller,anthony.miller78@example.com,Boston,MA,2025-06-06,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,4,48.00,0.00
+1357,2025-10-27,2025-10-30,shipped,78,Anthony Miller,anthony.miller78@example.com,Boston,MA,2025-06-06,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,3,68.00,0.00
+1358,2025-10-28,2025-11-01,shipped,89,Margaret White,margaret.white89@example.com,Minneapolis,MN,2025-06-28,19,SKU-02-0019,Air Fryer 4Qt,2,Home & Kitchen,84.00,false,2,84.00,0.00
+1358,2025-10-28,2025-11-01,shipped,89,Margaret White,margaret.white89@example.com,Minneapolis,MN,2025-06-28,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,3,62.00,0.00
+1358,2025-10-28,2025-11-01,shipped,89,Margaret White,margaret.white89@example.com,Minneapolis,MN,2025-06-28,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,4,29.99,0.00
+1359,2025-10-28,,paid,100,James Hernandez,james.hernandez100@example.com,Phoenix,AZ,2025-01-21,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,1,18.99,
+1360,2025-10-28,,pending,111,Patricia Ramirez,patricia.ramirez111@example.com,Dallas,tx,2025-02-12,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,4,19.50,0.00
+1360,2025-10-28,,pending,111,Patricia Ramirez,patricia.ramirez111@example.com,Dallas,tx,2025-02-12,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,4,19.99,0.00
+1361,2025-10-29,,cancelled,122,Michael Anderson,michael.anderson122@example.com,Rochester,NY,2025-03-06,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,3,64.99,
+1361,2025-10-29,,cancelled,122,Michael Anderson,michael.anderson122@example.com,Rochester,NY,2025-03-06,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,2,27.50,10.00
+1361,2025-10-29,,cancelled,122,Michael Anderson,michael.anderson122@example.com,Rochester,NY,2025-03-06,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,2,21.00,0.00
+1362,2025-10-29,2025-11-01,shipped,133,Elizabeth Johnson,elizabeth.johnson133@example.com,Philadelphia,PA,2025-03-28,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,1,29.50,10.00
+1363,2025-10-29,2025-11-02,shipped,144,Richard Jackson,richard.jackson144@example.com,Atlanta,GA,2025-04-19,12,SKU-02-0012,Cast Iron Skillet,2,Home & Kitchen,44.95,false,4,44.95,10.00
+1363,2025-10-29,2025-11-02,shipped,144,Richard Jackson,richard.jackson144@example.com,Atlanta,GA,2025-04-19,40,SKU-04-0040,Network Security Basics,4,Books,44.00,false,4,44.00,0.00
+1364,2025-10-30,2025-11-04,shipped,5,Jessica Garcia,jessica.garcia5@example.com,Austin,TX,2025-01-11,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,2,69.99,0.00
+1364,2025-10-30,2025-11-04,shipped,5,Jessica Garcia,jessica.garcia5@example.com,Austin,TX,2025-01-11,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,1,15.99,0.00
+1364,2025-10-30,2025-11-04,shipped,5,Jessica Garcia,jessica.garcia5@example.com,Austin,TX,2025-01-11,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,3,48.00,10.00
+1365,2025-10-30,,paid,16,Charles Thompson,charles.thompson16@example.com,Buffalo,NY,2025-02-02,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,2,62.00,0.00
+1366,2025-10-30,,pending,27,Lisa Martinez,lisa.martinez27@example.com,Miami,FL,2025-02-24,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,1,25.99,10.00
+1366,2025-10-30,,pending,27,Lisa Martinez,lisa.martinez27@example.com,Miami,FL,2025-02-24,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,4,24.99,0.00
+1367,2025-10-31,,cancelled,38,Anthony Clark,anthony.clark38@example.com,Denver,CO,2025-03-18,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,4,15.99,0.00
+1367,2025-10-31,,cancelled,38,Anthony Clark,anthony.clark38@example.com,Denver,CO,2025-03-18,19,SKU-02-0019,Air Fryer 4Qt,2,Home & Kitchen,84.00,false,3,84.00,
+1367,2025-10-31,,cancelled,38,Anthony Clark,anthony.clark38@example.com,Denver,CO,2025-03-18,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,2,65.00,0.00
+1368,2025-10-31,2025-11-04,shipped,49,Margaret Wilson,margaret.wilson49@example.com,Chicago,IL,2025-04-09,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,1,16.75,0.00
+1369,2025-10-31,2025-11-05,shipped,60,James Smith,james.smith60@example.com,New York,NY,2025-05-01,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,1,59.00,10.00
+1369,2025-10-31,2025-11-05,shipped,60,James Smith,james.smith60@example.com,New York,NY,2025-05-01,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,4,33.50,
+1370,2025-11-01,2025-11-02,shipped,71,Patricia Moore,patricia.moore71@example.com,Portland,OR,2025-05-23,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,2,49.00,0.00
+1370,2025-11-01,2025-11-02,shipped,71,Patricia Moore,patricia.moore71@example.com,Portland,OR,2025-05-23,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,1,31.50,0.00
+1370,2025-11-01,2025-11-02,shipped,71,Patricia Moore,patricia.moore71@example.com,Portland,OR,2025-05-23,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,4,199.00,0.00
+1371,2025-11-01,,paid,82,Michael Jones,michael.jones82@example.com,Seattle,WA,2025-06-14,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,2,17.99,0.00
+1372,2025-11-01,,pending,93,Elizabeth Perez,elizabeth.perez93@example.com,Boston,MA,2025-01-07,29,SKU-03-0029,Monitor Arm,3,Office Supplies,54.00,false,2,54.00,0.00
+1372,2025-11-01,,pending,93,Elizabeth Perez,elizabeth.perez93@example.com,Boston,MA,2025-01-07,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,1,27.50,0.00
+1373,2025-11-02,,cancelled,104,Richard Rodriguez,richard.rodriguez104@example.com,Minneapolis,MN,2025-01-29,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,4,65.00,0.00
+1373,2025-11-02,,cancelled,104,Richard Rodriguez,richard.rodriguez104@example.com,Minneapolis,MN,2025-01-29,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,3,38.00,0.00
+1373,2025-11-02,,cancelled,104,Richard Rodriguez,richard.rodriguez104@example.com,Minneapolis,MN,2025-01-29,31,SKU-04-0031,Relational Database Design,4,Books,52.00,false,1,52.00,0.00
+1374,2025-11-02,2025-11-07,shipped,115,Jessica Sanchez,jessica.sanchez115@example.com,Phoenix,AZ,2025-02-20,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,2,59.00,10.00
+1375,2025-11-02,2025-11-03,shipped,126,Charles Gonzalez, CHARLES.GONZALEZ126@EXAMPLE.COM ,Dallas,TX,2025-03-14,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,2,29.50,0.00
+1375,2025-11-02,2025-11-03,shipped,126,Charles Gonzalez, CHARLES.GONZALEZ126@EXAMPLE.COM ,Dallas,TX,2025-03-14,51,SKU-06-0051,Electric Toothbrush,6,Health & Personal Care,59.00,false,3,59.00,0.00
+1376,2025-11-03,2025-11-05,shipped,137,Lisa Robinson,lisa.robinson137@example.com,Rochester,NY,2025-04-05,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,1,21.00,0.00
+1376,2025-11-03,2025-11-05,shipped,137,Lisa Robinson,lisa.robinson137@example.com,Rochester,NY,2025-04-05,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,4,32.00,0.00
+1376,2025-11-03,2025-11-05,shipped,137,Lisa Robinson,lisa.robinson137@example.com,Rochester,NY,2025-04-05,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,4,19.99,0.00
+1377,2025-11-03,,paid,148,Anthony Taylor,anthony.taylor148@example.com,Philadelphia,PA,2025-04-27,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,4,49.99,0.00
+1378,2025-11-03,,pending,9,Margaret Brown,margaret.brown9@example.com,Atlanta,GA,2025-01-19,19,SKU-02-0019,Air Fryer 4Qt,2,Home & Kitchen,84.00,false,2,84.00,0.00
+1378,2025-11-03,,pending,9,Margaret Brown,margaret.brown9@example.com,Atlanta,GA,2025-01-19,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,4,38.00,0.00
+1379,2025-11-04,,cancelled,20,James Lee,james.lee20@example.com,Austin,TX,2025-02-10,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,3,19.99,0.00
+1379,2025-11-04,,cancelled,20,James Lee,james.lee20@example.com,Austin,TX,2025-02-10,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,1,24.00,10.00
+1379,2025-11-04,,cancelled,20,James Lee,james.lee20@example.com,Austin,TX,2025-02-10,40,SKU-04-0040,Network Security Basics,4,Books,44.00,false,4,44.00,0.00
+1380,2025-11-04,2025-11-05,shipped,31,Patricia Davis,patricia.davis31@example.com,Buffalo,ny,2025-03-04,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,3,12.99,0.00
+1381,2025-11-04,2025-11-06,shipped,42,Michael Harris,michael.harris42@example.com,Miami,FL,2025-03-26,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,4,49.99,0.00
+1381,2025-11-04,2025-11-06,shipped,42,Michael Harris,michael.harris42@example.com,Miami,FL,2025-03-26,53,SKU-06-0053,Humidifier Ultrasonic,6,Health & Personal Care,42.00,false,3,42.00,0.00
+1382,2025-11-05,2025-11-08,shipped,53,Elizabeth Lopez,elizabeth.lopez53@example.com,Denver,CO,2025-04-17,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,4,16.00,0.00
+1382,2025-11-05,2025-11-08,shipped,53,Elizabeth Lopez,elizabeth.lopez53@example.com,Denver,CO,2025-04-17,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,3,39.99,0.00
+1382,2025-11-05,2025-11-08,shipped,53,Elizabeth Lopez,elizabeth.lopez53@example.com,Denver,CO,2025-04-17,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,3,27.50,0.00
+1383,2025-11-05,,paid,64,Richard Lewis,richard.lewis64@example.com,Chicago,IL,2025-05-09,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,4,15.99,0.00
+1384,2025-11-05,,pending,75,Jessica Thomas,jessica.thomas75@example.com,New York,NY,2025-05-31,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,4,28.50,0.00
+1384,2025-11-05,,pending,75,Jessica Thomas,jessica.thomas75@example.com,New York,NY,2025-05-31,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,1,14.99,0.00
+1385,2025-11-06,,cancelled,86,Charles Williams,charles.williams86@example.com,Portland,OR,2025-06-22,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,3,18.99,0.00
+1385,2025-11-06,,cancelled,86,Charles Williams,charles.williams86@example.com,Portland,OR,2025-06-22,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,4,14.50,10.00
+1385,2025-11-06,,cancelled,86,Charles Williams,charles.williams86@example.com,Portland,OR,2025-06-22,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,4,79.50,0.00
+1386,2025-11-06,2025-11-08,shipped,97,Lisa Martin,lisa.martin97@example.com,Seattle,WA,2025-01-15,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,2,34.00,0.00
+1387,2025-11-06,2025-11-09,shipped,108,Anthony Miller,anthony.miller108@example.com,Boston,MA,2025-02-06,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,0.00
+1387,2025-11-06,2025-11-09,shipped,108,Anthony Miller,anthony.miller108@example.com,Boston,MA,2025-02-06,31,SKU-04-0031,Relational Database Design,4,Books,52.00,false,3,52.00,0.00
+1388,2025-11-07,2025-11-11,shipped,119,Margaret White,margaret.white119@example.com,Minneapolis,MN,2025-02-28,40,SKU-04-0040,Network Security Basics,4,Books,44.00,false,1,44.00,
+1388,2025-11-07,2025-11-11,shipped,119,Margaret White,margaret.white119@example.com,Minneapolis,MN,2025-02-28,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,4,23.50,0.00
+1388,2025-11-07,2025-11-11,shipped,119,Margaret White,margaret.white119@example.com,Minneapolis,MN,2025-02-28,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,3,45.00,0.00
+1389,2025-11-07,,paid,130,James Hernandez,james.hernandez130@example.com,Phoenix,AZ,2025-03-22,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,3,149.00,0.00
+1390,2025-11-07,,pending,141,Patricia Ramirez,patricia.ramirez141@example.com,Dallas,TX,2025-04-13,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,1,17.99,10.00
+1390,2025-11-07,,pending,141,Patricia Ramirez,patricia.ramirez141@example.com,Dallas,TX,2025-04-13,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,2,19.50,0.00
+1391,2025-11-08,,cancelled,2,Michael Anderson,michael.anderson2@example.com,Rochester,NY,2025-01-05,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,1,11.99,0.00
+1391,2025-11-08,,cancelled,2,Michael Anderson,michael.anderson2@example.com,Rochester,NY,2025-01-05,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,1,24.00,0.00
+1391,2025-11-08,,cancelled,2,Michael Anderson,michael.anderson2@example.com,Rochester,NY,2025-01-05,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,1,69.99,
+1392,2025-11-08,2025-11-11,shipped,13,Elizabeth Johnson,elizabeth.johnson13@example.com,Philadelphia,PA,2025-01-27,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,2,18.99,10.00
+1393,2025-11-08,2025-11-12,shipped,24,Richard Jackson,richard.jackson24@example.com,Atlanta,GA,2025-02-18,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,4,129.00,0.00
+1393,2025-11-08,2025-11-12,shipped,24,Richard Jackson,richard.jackson24@example.com,Atlanta,GA,2025-02-18,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,3,68.00,0.00
+1394,2025-11-09,2025-11-14,shipped,35,Jessica Garcia,jessica.garcia35@example.com,Austin,TX,2025-03-12,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,4,64.99,0.00
+1394,2025-11-09,2025-11-14,shipped,35,Jessica Garcia,jessica.garcia35@example.com,Austin,TX,2025-03-12,32,SKU-04-0032,Python Data Engineering,4,Books,46.50,false,3,46.50,0.00
+1394,2025-11-09,2025-11-14,shipped,35,Jessica Garcia,jessica.garcia35@example.com,Austin,TX,2025-03-12,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,1,48.00,10.00
+1395,2025-11-09,,paid,46,Charles Thompson,charles.thompson46@example.com,Buffalo,NY,2025-04-03,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,0.00
+1396,2025-11-09,,pending,57,Lisa Martinez,lisa.martinez57@example.com,Miami,FL,2025-04-25,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,3,14.50,0.00
+1396,2025-11-09,,pending,57,Lisa Martinez,lisa.martinez57@example.com,Miami,FL,2025-04-25,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,3,31.50,0.00
+1397,2025-11-10,,cancelled,68,Anthony Clark,anthony.clark68@example.com,Denver,CO,2025-05-17,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,3,68.00,
+1397,2025-11-10,,cancelled,68,Anthony Clark,anthony.clark68@example.com,Denver,CO,2025-05-17,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,3,24.99,0.00
+1397,2025-11-10,,cancelled,68,Anthony Clark,anthony.clark68@example.com,Denver,CO,2025-05-17,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,4,29.50,10.00
+1398,2025-11-10,2025-11-14,shipped,79,Margaret Wilson,margaret.wilson79@example.com,Chicago,IL,2025-06-08,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,4,16.00,0.00
+1399,2025-11-10,2025-11-15,shipped,90,James Smith,james.smith90@example.com,New York,NY,2025-01-01,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,4,16.50,10.00
+1399,2025-11-10,2025-11-15,shipped,90,James Smith,james.smith90@example.com,New York,NY,2025-01-01,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,2,45.00,
+1400,2025-11-11,2025-11-12,shipped,101,Patricia Moore, PATRICIA.MOORE101@EXAMPLE.COM ,Portland,or,2025-01-23,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,2,11.99,0.00
+1400,2025-11-11,2025-11-12,shipped,101,Patricia Moore, PATRICIA.MOORE101@EXAMPLE.COM ,Portland,or,2025-01-23,7,SKU-01-0007,Portable SSD 1TB,1,Electronics,89.99,false,4,89.99,
+1400,2025-11-11,2025-11-12,shipped,101,Patricia Moore, PATRICIA.MOORE101@EXAMPLE.COM ,Portland,or,2025-01-23,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,3,45.00,10.00
+1401,2025-11-11,,paid,112,Michael Jones,michael.jones112@example.com,Seattle,WA,2025-02-14,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,2,16.75,0.00
+1402,2025-11-11,,pending,123,Elizabeth Perez,elizabeth.perez123@example.com,Boston,MA,2025-03-08,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,2,28.50,0.00
+1402,2025-11-11,,pending,123,Elizabeth Perez,elizabeth.perez123@example.com,Boston,MA,2025-03-08,12,SKU-02-0012,Cast Iron Skillet,2,Home & Kitchen,44.95,false,3,44.95,
+1403,2025-11-12,,cancelled,134,Richard Rodriguez,richard.rodriguez134@example.com,Minneapolis,MN,2025-03-30,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,4,14.99,10.00
+1403,2025-11-12,,cancelled,134,Richard Rodriguez,richard.rodriguez134@example.com,Minneapolis,MN,2025-03-30,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,1,68.00,0.00
+1403,2025-11-12,,cancelled,134,Richard Rodriguez,richard.rodriguez134@example.com,Minneapolis,MN,2025-03-30,34,SKU-04-0034,Distributed Systems Guide,4,Books,58.00,false,2,58.00,0.00
+1404,2025-11-12,2025-11-17,shipped,145,Jessica Sanchez,jessica.sanchez145@example.com,Phoenix,AZ,2025-04-21,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,3,17.99,0.00
+1405,2025-11-12,2025-11-13,shipped,6,Charles Gonzalez,charles.gonzalez6@example.com,Dallas,TX,2025-01-13,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,2,249.99,0.00
+1405,2025-11-12,2025-11-13,shipped,6,Charles Gonzalez,charles.gonzalez6@example.com,Dallas,TX,2025-01-13,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,2,62.00,0.00
+1406,2025-11-13,2025-11-15,shipped,17,Lisa Robinson,lisa.robinson17@example.com,Rochester,NY,2025-02-04,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,3,39.99,0.00
+1406,2025-11-13,2025-11-15,shipped,17,Lisa Robinson,lisa.robinson17@example.com,Rochester,NY,2025-02-04,59,SKU-06-0059,Nail Grooming Kit,6,Health & Personal Care,15.00,false,2,15.00,10.00
+1406,2025-11-13,2025-11-15,shipped,17,Lisa Robinson,lisa.robinson17@example.com,Rochester,NY,2025-02-04,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,2,23.50,0.00
+1407,2025-11-13,,paid,28,Anthony Taylor,anthony.taylor28@example.com,Philadelphia,PA,2025-02-26,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,4,59.95,10.00
+1408,2025-11-13,,pending,39,Margaret Brown,margaret.brown39@example.com,Atlanta,GA,2025-03-20,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,3,17.99,0.00
+1408,2025-11-13,,pending,39,Margaret Brown,margaret.brown39@example.com,Atlanta,GA,2025-03-20,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,2,29.99,0.00
+1409,2025-11-14,,cancelled,50,James Lee,james.lee50@example.com,Austin,TX,2025-04-11,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,2,14.99,0.00
+1409,2025-11-14,,cancelled,50,James Lee,james.lee50@example.com,Austin,TX,2025-04-11,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,4,17.99,0.00
+1409,2025-11-14,,cancelled,50,James Lee,james.lee50@example.com,Austin,TX,2025-04-11,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,1,19.99,0.00
+1410,2025-11-14,2025-11-15,shipped,61,Patricia Davis,patricia.davis61@example.com,Buffalo,NY,2025-05-03,34,SKU-04-0034,Distributed Systems Guide,4,Books,58.00,false,1,58.00,0.00
+1411,2025-11-14,2025-11-16,shipped,72,Michael Harris,michael.harris72@example.com,Miami,FL,2025-05-25,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,4,62.00,0.00
+1411,2025-11-14,2025-11-16,shipped,72,Michael Harris,michael.harris72@example.com,Miami,FL,2025-05-25,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,3,49.00,10.00
+1412,2025-11-15,2025-11-18,shipped,83,Elizabeth Lopez,elizabeth.lopez83@example.com,Denver,CO,2025-06-16,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,2,199.00,0.00
+1412,2025-11-15,2025-11-18,shipped,83,Elizabeth Lopez,elizabeth.lopez83@example.com,Denver,CO,2025-06-16,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,2,16.00,0.00
+1412,2025-11-15,2025-11-18,shipped,83,Elizabeth Lopez,elizabeth.lopez83@example.com,Denver,CO,2025-06-16,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,3,29.50,
+1413,2025-11-15,,paid,94,Richard Lewis,richard.lewis94@example.com,Chicago,IL,2025-01-09,29,SKU-03-0029,Monitor Arm,3,Office Supplies,54.00,false,3,54.00,
+1414,2025-11-15,,pending,105,Jessica Thomas,jessica.thomas105@example.com,New York,NY,2025-01-31,40,SKU-04-0040,Network Security Basics,4,Books,44.00,false,3,44.00,0.00
+1414,2025-11-15,,pending,105,Jessica Thomas,jessica.thomas105@example.com,New York,NY,2025-01-31,53,SKU-06-0053,Humidifier Ultrasonic,6,Health & Personal Care,42.00,false,4,42.00,0.00
+1415,2025-11-16,,cancelled,116,Charles Williams,charles.williams116@example.com,Portland,OR,2025-02-22,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,3,13.50,0.00
+1415,2025-11-16,,cancelled,116,Charles Williams,charles.williams116@example.com,Portland,OR,2025-02-22,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,2,29.50,0.00
+1415,2025-11-16,,cancelled,116,Charles Williams,charles.williams116@example.com,Portland,OR,2025-02-22,33,SKU-04-0033,SQL Performance Explained,4,Books,38.00,false,1,38.00,0.00
+1416,2025-11-16,2025-11-18,shipped,127,Lisa Martin,lisa.martin127@example.com,Seattle,WA,2025-03-16,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,1,16.75,0.00
+1417,2025-11-16,2025-11-19,shipped,138,Anthony Miller,anthony.miller138@example.com,Boston,MA,2025-04-07,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,4,25.99,0.00
+1417,2025-11-16,2025-11-19,shipped,138,Anthony Miller,anthony.miller138@example.com,Boston,MA,2025-04-07,59,SKU-06-0059,Nail Grooming Kit,6,Health & Personal Care,15.00,false,1,15.00,0.00
+1418,2025-11-17,2025-11-21,shipped,149,Margaret White,margaret.white149@example.com,Minneapolis,MN,2025-04-29,36,SKU-04-0036,Algorithms Handbook,4,Books,62.00,false,3,62.00,0.00
+1418,2025-11-17,2025-11-21,shipped,149,Margaret White,margaret.white149@example.com,Minneapolis,MN,2025-04-29,29,SKU-03-0029,Monitor Arm,3,Office Supplies,54.00,false,4,54.00,0.00
+1418,2025-11-17,2025-11-21,shipped,149,Margaret White,margaret.white149@example.com,Minneapolis,MN,2025-04-29,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,1,29.50,0.00
+1419,2025-11-17,,paid,10,James Hernandez,james.hernandez10@example.com,Phoenix,AZ,2025-01-21,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,3,32.00,10.00
+1420,2025-11-17,,pending,21,Patricia Ramirez,patricia.ramirez21@example.com,Dallas,tx,2025-02-12,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,1,21.00,0.00
+1420,2025-11-17,,pending,21,Patricia Ramirez,patricia.ramirez21@example.com,Dallas,tx,2025-02-12,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,1,16.50,0.00
+1421,2025-11-18,,cancelled,32,Michael Anderson,michael.anderson32@example.com,Rochester,NY,2025-03-06,31,SKU-04-0031,Relational Database Design,4,Books,52.00,false,1,52.00,0.00
+1421,2025-11-18,,cancelled,32,Michael Anderson,michael.anderson32@example.com,Rochester,NY,2025-03-06,29,SKU-03-0029,Monitor Arm,3,Office Supplies,54.00,false,3,54.00,10.00
+1421,2025-11-18,,cancelled,32,Michael Anderson,michael.anderson32@example.com,Rochester,NY,2025-03-06,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,3,22.00,0.00
+1422,2025-11-18,2025-11-21,shipped,43,Elizabeth Johnson,elizabeth.johnson43@example.com,Philadelphia,PA,2025-03-28,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,4,16.00,0.00
+1423,2025-11-18,2025-11-22,shipped,54,Richard Jackson,richard.jackson54@example.com,Atlanta,GA,2025-04-19,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,0.00
+1423,2025-11-18,2025-11-22,shipped,54,Richard Jackson,richard.jackson54@example.com,Atlanta,GA,2025-04-19,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,2,25.99,
+1424,2025-11-19,2025-11-24,shipped,65,Jessica Garcia,jessica.garcia65@example.com,Austin,TX,2025-05-11,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,2,24.00,10.00
+1424,2025-11-19,2025-11-24,shipped,65,Jessica Garcia,jessica.garcia65@example.com,Austin,TX,2025-05-11,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,3,26.00,
+1424,2025-11-19,2025-11-24,shipped,65,Jessica Garcia,jessica.garcia65@example.com,Austin,TX,2025-05-11,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,3,45.00,0.00
+1425,2025-11-19,,paid,76,Charles Thompson, CHARLES.THOMPSON76@EXAMPLE.COM ,Buffalo,NY,2025-06-02,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,4,45.00,10.00
+1426,2025-11-19,,pending,87,Lisa Martinez,lisa.martinez87@example.com,Miami,FL,2025-06-24,34,SKU-04-0034,Distributed Systems Guide,4,Books,58.00,false,1,58.00,10.00
+1426,2025-11-19,,pending,87,Lisa Martinez,lisa.martinez87@example.com,Miami,FL,2025-06-24,32,SKU-04-0032,Python Data Engineering,4,Books,46.50,false,3,46.50,0.00
+1427,2025-11-20,,cancelled,98,Anthony Clark,anthony.clark98@example.com,Denver,CO,2025-01-17,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,1,24.00,0.00
+1427,2025-11-20,,cancelled,98,Anthony Clark,anthony.clark98@example.com,Denver,CO,2025-01-17,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,0.00
+1427,2025-11-20,,cancelled,98,Anthony Clark,anthony.clark98@example.com,Denver,CO,2025-01-17,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,2,26.00,10.00
+1428,2025-11-20,2025-11-24,shipped,109,Margaret Wilson,margaret.wilson109@example.com,Chicago,IL,2025-02-08,29,SKU-03-0029,Monitor Arm,3,Office Supplies,54.00,false,2,54.00,0.00
+1429,2025-11-20,2025-11-25,shipped,120,James Smith,james.smith120@example.com,New York,NY,2025-03-02,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,3,149.00,0.00
+1429,2025-11-20,2025-11-25,shipped,120,James Smith,james.smith120@example.com,New York,NY,2025-03-02,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,4,129.00,10.00
+1430,2025-11-21,2025-11-22,shipped,131,Patricia Moore,patricia.moore131@example.com,Portland,OR,2025-03-24,19,SKU-02-0019,Air Fryer 4Qt,2,Home & Kitchen,84.00,false,2,84.00,
+1430,2025-11-21,2025-11-22,shipped,131,Patricia Moore,patricia.moore131@example.com,Portland,OR,2025-03-24,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,3,39.99,0.00
+1430,2025-11-21,2025-11-22,shipped,131,Patricia Moore,patricia.moore131@example.com,Portland,OR,2025-03-24,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,1,26.00,0.00
+1431,2025-11-21,,paid,142,Michael Jones,michael.jones142@example.com,Seattle,WA,2025-04-15,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,2,12.99,0.00
+1432,2025-11-21,,pending,3,Elizabeth Perez,elizabeth.perez3@example.com,Boston,MA,2025-01-07,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,2,199.00,0.00
+1432,2025-11-21,,pending,3,Elizabeth Perez,elizabeth.perez3@example.com,Boston,MA,2025-01-07,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,3,29.50,10.00
+1433,2025-11-22,,cancelled,14,Richard Rodriguez,richard.rodriguez14@example.com,Minneapolis,MN,2025-01-29,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,1,41.00,0.00
+1433,2025-11-22,,cancelled,14,Richard Rodriguez,richard.rodriguez14@example.com,Minneapolis,MN,2025-01-29,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,4,49.99,0.00
+1433,2025-11-22,,cancelled,14,Richard Rodriguez,richard.rodriguez14@example.com,Minneapolis,MN,2025-01-29,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,3,29.99,
+1434,2025-11-22,2025-11-27,shipped,25,Jessica Sanchez,jessica.sanchez25@example.com,Phoenix,AZ,2025-02-20,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,1,14.50,0.00
+1435,2025-11-22,2025-11-23,shipped,36,Charles Gonzalez,charles.gonzalez36@example.com,Dallas,TX,2025-03-14,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,3,28.50,10.00
+1435,2025-11-22,2025-11-23,shipped,36,Charles Gonzalez,charles.gonzalez36@example.com,Dallas,TX,2025-03-14,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,1,64.99,10.00
+1436,2025-11-23,2025-11-25,shipped,47,Lisa Robinson,lisa.robinson47@example.com,Rochester,NY,2025-04-05,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,2,68.00,0.00
+1436,2025-11-23,2025-11-25,shipped,47,Lisa Robinson,lisa.robinson47@example.com,Rochester,NY,2025-04-05,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,3,14.50,0.00
+1436,2025-11-23,2025-11-25,shipped,47,Lisa Robinson,lisa.robinson47@example.com,Rochester,NY,2025-04-05,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,3,129.00,0.00
+1437,2025-11-23,,paid,58,Anthony Taylor,anthony.taylor58@example.com,Philadelphia,PA,2025-04-27,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,4,65.00,0.00
+1438,2025-11-23,,pending,69,Margaret Brown,margaret.brown69@example.com,Atlanta,GA,2025-05-19,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,4,149.00,0.00
+1438,2025-11-23,,pending,69,Margaret Brown,margaret.brown69@example.com,Atlanta,GA,2025-05-19,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,2,19.50,10.00
+1439,2025-11-24,,cancelled,80,James Lee,james.lee80@example.com,Austin,TX,2025-06-10,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,3,19.50,0.00
+1439,2025-11-24,,cancelled,80,James Lee,james.lee80@example.com,Austin,TX,2025-06-10,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,2,12.99,0.00
+1439,2025-11-24,,cancelled,80,James Lee,james.lee80@example.com,Austin,TX,2025-06-10,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,3,41.00,0.00
+1440,2025-11-24,2025-11-25,shipped,91,Patricia Davis,patricia.davis91@example.com,Buffalo,ny,2025-01-03,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,3,17.99,
+1441,2025-11-24,2025-11-26,shipped,102,Michael Harris,michael.harris102@example.com,Miami,FL,2025-01-25,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,1,19.50,0.00
+1441,2025-11-24,2025-11-26,shipped,102,Michael Harris,michael.harris102@example.com,Miami,FL,2025-01-25,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,2,249.99,10.00
+1442,2025-11-25,2025-11-28,shipped,113,Elizabeth Lopez,elizabeth.lopez113@example.com,Denver,CO,2025-02-16,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,1,65.00,
+1442,2025-11-25,2025-11-28,shipped,113,Elizabeth Lopez,elizabeth.lopez113@example.com,Denver,CO,2025-02-16,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,1,25.99,0.00
+1442,2025-11-25,2025-11-28,shipped,113,Elizabeth Lopez,elizabeth.lopez113@example.com,Denver,CO,2025-02-16,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,2,19.50,0.00
+1443,2025-11-25,,paid,124,Richard Lewis,richard.lewis124@example.com,Chicago,IL,2025-03-10,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,1,64.99,0.00
+1444,2025-11-25,,pending,135,Jessica Thomas,jessica.thomas135@example.com,New York,NY,2025-04-01,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,3,29.50,0.00
+1444,2025-11-25,,pending,135,Jessica Thomas,jessica.thomas135@example.com,New York,NY,2025-04-01,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,3,45.00,0.00
+1445,2025-11-26,,cancelled,146,Charles Williams,charles.williams146@example.com,Portland,OR,2025-04-23,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,4,33.50,0.00
+1445,2025-11-26,,cancelled,146,Charles Williams,charles.williams146@example.com,Portland,OR,2025-04-23,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,3,68.00,10.00
+1445,2025-11-26,,cancelled,146,Charles Williams,charles.williams146@example.com,Portland,OR,2025-04-23,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,4,79.50,0.00
+1446,2025-11-26,2025-11-28,shipped,7,Lisa Martin,lisa.martin7@example.com,Seattle,WA,2025-01-15,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,2,23.50,0.00
+1447,2025-11-26,2025-11-29,shipped,18,Anthony Miller,anthony.miller18@example.com,Boston,MA,2025-02-06,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,1,11.99,0.00
+1447,2025-11-26,2025-11-29,shipped,18,Anthony Miller,anthony.miller18@example.com,Boston,MA,2025-02-06,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,1,16.00,0.00
+1448,2025-11-27,2025-12-01,shipped,29,Margaret White,margaret.white29@example.com,Minneapolis,MN,2025-02-28,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,2,69.99,10.00
+1448,2025-11-27,2025-12-01,shipped,29,Margaret White,margaret.white29@example.com,Minneapolis,MN,2025-02-28,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,2,64.99,0.00
+1448,2025-11-27,2025-12-01,shipped,29,Margaret White,margaret.white29@example.com,Minneapolis,MN,2025-02-28,31,SKU-04-0031,Relational Database Design,4,Books,52.00,false,4,52.00,0.00
+1449,2025-11-27,,paid,40,James Hernandez,james.hernandez40@example.com,Phoenix,AZ,2025-03-22,1,SKU-01-0001,Wireless Mouse,1,Electronics,24.99,false,3,24.99,10.00
+1450,2025-11-27,,pending,51,Patricia Ramirez, PATRICIA.RAMIREZ51@EXAMPLE.COM ,Dallas,TX,2025-04-13,23,SKU-03-0023,Gel Pens 12-Pack,3,Office Supplies,9.99,false,2,9.99,0.00
+1450,2025-11-27,,pending,51,Patricia Ramirez, PATRICIA.RAMIREZ51@EXAMPLE.COM ,Dallas,TX,2025-04-13,20,SKU-02-0020,Silicone Spatula Set,2,Home & Kitchen,15.99,false,3,15.99,
+1451,2025-11-28,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,1,16.00,10.00
+1451,2025-11-28,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,1,64.99,0.00
+1451,2025-11-28,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,55,SKU-06-0055,Posture Corrector,6,Health & Personal Care,23.50,false,3,23.50,0.00
+1452,2025-11-28,2025-12-01,shipped,73,Elizabeth Johnson,elizabeth.johnson73@example.com,Philadelphia,PA,2025-05-27,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,3,29.50,10.00
+1453,2025-11-28,2025-12-02,shipped,84,Richard Jackson,richard.jackson84@example.com,Atlanta,GA,2025-06-18,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,4,25.99,0.00
+1453,2025-11-28,2025-12-02,shipped,84,Richard Jackson,richard.jackson84@example.com,Atlanta,GA,2025-06-18,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,1,19.50,10.00
+1454,2025-11-29,2025-12-04,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,2,41.00,0.00
+1454,2025-11-29,2025-12-04,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,3,21.00,0.00
+1454,2025-11-29,2025-12-04,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,3,14.99,0.00
+1455,2025-11-29,,paid,106,Charles Thompson,charles.thompson106@example.com,Buffalo,NY,2025-02-02,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,3,49.00,0.00
+1456,2025-11-29,,pending,117,Lisa Martinez,lisa.martinez117@example.com,Miami,FL,2025-02-24,58,SKU-06-0058,Heating Pad Electric,6,Health & Personal Care,29.50,false,3,29.50,0.00
+1456,2025-11-29,,pending,117,Lisa Martinez,lisa.martinez117@example.com,Miami,FL,2025-02-24,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,4,28.50,0.00
+1457,2025-11-30,,cancelled,128,Anthony Clark,anthony.clark128@example.com,Denver,CO,2025-03-18,32,SKU-04-0032,Python Data Engineering,4,Books,46.50,false,2,46.50,0.00
+1457,2025-11-30,,cancelled,128,Anthony Clark,anthony.clark128@example.com,Denver,CO,2025-03-18,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,1,28.50,0.00
+1457,2025-11-30,,cancelled,128,Anthony Clark,anthony.clark128@example.com,Denver,CO,2025-03-18,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,4,26.00,10.00
+1458,2025-11-30,2025-12-04,shipped,139,Margaret Wilson,margaret.wilson139@example.com,Chicago,IL,2025-04-09,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,3,16.75,0.00
+1459,2025-11-30,2025-12-05,shipped,150,James Smith,james.smith150@example.com,New York,NY,2025-05-01,32,SKU-04-0032,Python Data Engineering,4,Books,46.50,false,4,46.50,
+1459,2025-11-30,2025-12-05,shipped,150,James Smith,james.smith150@example.com,New York,NY,2025-05-01,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,2,79.50,0.00
+1460,2025-12-01,2025-12-02,shipped,11,Patricia Moore,patricia.moore11@example.com,Portland,or,2025-01-23,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,2,64.99,10.00
+1460,2025-12-01,2025-12-02,shipped,11,Patricia Moore,patricia.moore11@example.com,Portland,or,2025-01-23,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,3,12.99,0.00
+1460,2025-12-01,2025-12-02,shipped,11,Patricia Moore,patricia.moore11@example.com,Portland,or,2025-01-23,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,4,19.99,0.00
+1461,2025-12-01,,paid,22,Michael Jones,michael.jones22@example.com,Seattle,WA,2025-02-14,44,SKU-05-0044,Camping Lantern,5,Outdoor & Sports,27.50,false,2,27.50,
+1462,2025-12-01,,pending,33,Elizabeth Perez,elizabeth.perez33@example.com,Boston,MA,2025-03-08,52,SKU-06-0052,Digital Thermometer,6,Health & Personal Care,14.99,false,3,14.99,0.00
+1462,2025-12-01,,pending,33,Elizabeth Perez,elizabeth.perez33@example.com,Boston,MA,2025-03-08,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,1,48.00,0.00
+1463,2025-12-02,,cancelled,44,Richard Rodriguez,richard.rodriguez44@example.com,Minneapolis,MN,2025-03-30,47,SKU-05-0047,Jump Rope Speed,5,Outdoor & Sports,13.50,false,3,13.50,10.00
+1463,2025-12-02,,cancelled,44,Richard Rodriguez,richard.rodriguez44@example.com,Minneapolis,MN,2025-03-30,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,3,32.00,0.00
+1463,2025-12-02,,cancelled,44,Richard Rodriguez,richard.rodriguez44@example.com,Minneapolis,MN,2025-03-30,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,2,25.99,0.00
+1464,2025-12-02,2025-12-07,shipped,55,Jessica Sanchez,jessica.sanchez55@example.com,Phoenix,AZ,2025-04-21,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,3,17.99,0.00
+1465,2025-12-02,2025-12-03,shipped,66,Charles Gonzalez,charles.gonzalez66@example.com,Dallas,TX,2025-05-13,59,SKU-06-0059,Nail Grooming Kit,6,Health & Personal Care,15.00,false,1,15.00,0.00
+1465,2025-12-02,2025-12-03,shipped,66,Charles Gonzalez,charles.gonzalez66@example.com,Dallas,TX,2025-05-13,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,3,29.99,0.00
+1466,2025-12-03,2025-12-05,shipped,77,Lisa Robinson,lisa.robinson77@example.com,Rochester,NY,2025-06-04,40,SKU-04-0040,Network Security Basics,4,Books,44.00,false,3,44.00,0.00
+1466,2025-12-03,2025-12-05,shipped,77,Lisa Robinson,lisa.robinson77@example.com,Rochester,NY,2025-06-04,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,2,41.00,0.00
+1466,2025-12-03,2025-12-05,shipped,77,Lisa Robinson,lisa.robinson77@example.com,Rochester,NY,2025-06-04,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,1,79.50,0.00
+1467,2025-12-03,,paid,88,Anthony Taylor,anthony.taylor88@example.com,Philadelphia,PA,2025-06-26,59,SKU-06-0059,Nail Grooming Kit,6,Health & Personal Care,15.00,false,3,15.00,
+1468,2025-12-03,,pending,99,Margaret Brown,margaret.brown99@example.com,Atlanta,GA,2025-01-19,26,SKU-03-0026,Whiteboard 36x24,3,Office Supplies,48.00,false,3,48.00,0.00
+1468,2025-12-03,,pending,99,Margaret Brown,margaret.brown99@example.com,Atlanta,GA,2025-01-19,38,SKU-04-0038,Linear Algebra Review,4,Books,33.50,false,3,33.50,0.00
+1469,2025-12-04,,cancelled,110,James Lee,james.lee110@example.com,Austin,TX,2025-02-10,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,3,69.99,0.00
+1469,2025-12-04,,cancelled,110,James Lee,james.lee110@example.com,Austin,TX,2025-02-10,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,1,19.99,
+1469,2025-12-04,,cancelled,110,James Lee,james.lee110@example.com,Austin,TX,2025-02-10,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,4,79.50,0.00
+1470,2025-12-04,2025-12-05,shipped,121,Patricia Davis,patricia.davis121@example.com,Buffalo,NY,2025-03-04,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,1,49.99,0.00
+1471,2025-12-04,2025-12-06,shipped,132,Michael Harris,michael.harris132@example.com,Miami,FL,2025-03-26,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,2,31.50,0.00
+1471,2025-12-04,2025-12-06,shipped,132,Michael Harris,michael.harris132@example.com,Miami,FL,2025-03-26,28,SKU-03-0028,Stapler Heavy Duty,3,Office Supplies,16.75,true,4,16.75,0.00
+1472,2025-12-05,2025-12-08,shipped,143,Elizabeth Lopez,elizabeth.lopez143@example.com,Denver,CO,2025-04-17,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,2,29.99,0.00
+1472,2025-12-05,2025-12-08,shipped,143,Elizabeth Lopez,elizabeth.lopez143@example.com,Denver,CO,2025-04-17,56,SKU-06-0056,Sleep Mask Silk,6,Health & Personal Care,16.50,false,1,16.50,0.00
+1472,2025-12-05,2025-12-08,shipped,143,Elizabeth Lopez,elizabeth.lopez143@example.com,Denver,CO,2025-04-17,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,3,17.99,0.00
+1473,2025-12-05,,paid,4,Richard Lewis,richard.lewis4@example.com,Chicago,IL,2025-01-09,12,SKU-02-0012,Cast Iron Skillet,2,Home & Kitchen,44.95,false,2,44.95,10.00
+1474,2025-12-05,,pending,15,Jessica Thomas,jessica.thomas15@example.com,New York,NY,2025-01-31,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,3,249.99,0.00
+1474,2025-12-05,,pending,15,Jessica Thomas,jessica.thomas15@example.com,New York,NY,2025-01-31,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,4,22.00,
+1475,2025-12-06,,cancelled,26,Charles Williams, CHARLES.WILLIAMS26@EXAMPLE.COM ,Portland,OR,2025-02-22,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,1,64.99,10.00
+1475,2025-12-06,,cancelled,26,Charles Williams, CHARLES.WILLIAMS26@EXAMPLE.COM ,Portland,OR,2025-02-22,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,1,199.00,0.00
+1475,2025-12-06,,cancelled,26,Charles Williams, CHARLES.WILLIAMS26@EXAMPLE.COM ,Portland,OR,2025-02-22,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,2,65.00,0.00
+1476,2025-12-06,2025-12-08,shipped,37,Lisa Martin,lisa.martin37@example.com,Seattle,WA,2025-03-16,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,3,17.99,0.00
+1477,2025-12-06,2025-12-09,shipped,48,Anthony Miller,anthony.miller48@example.com,Boston,MA,2025-04-07,21,SKU-03-0021,Ergonomic Desk Chair,3,Office Supplies,199.00,false,3,199.00,
+1477,2025-12-06,2025-12-09,shipped,48,Anthony Miller,anthony.miller48@example.com,Boston,MA,2025-04-07,22,SKU-03-0022,Grid Notebook 3-Pack,3,Office Supplies,12.99,false,4,12.99,0.00
+1478,2025-12-07,2025-12-11,shipped,59,Margaret White,margaret.white59@example.com,Minneapolis,MN,2025-04-29,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,4,16.00,0.00
+1478,2025-12-07,2025-12-11,shipped,59,Margaret White,margaret.white59@example.com,Minneapolis,MN,2025-04-29,57,SKU-06-0057,Hand Sanitizer Pack,6,Health & Personal Care,11.99,true,4,11.99,10.00
+1478,2025-12-07,2025-12-11,shipped,59,Margaret White,margaret.white59@example.com,Minneapolis,MN,2025-04-29,25,SKU-03-0025,Document Shredder,3,Office Supplies,64.99,false,4,64.99,0.00
+1479,2025-12-07,,paid,70,James Hernandez,james.hernandez70@example.com,Phoenix,AZ,2025-05-21,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,2,26.00,0.00
+1480,2025-12-07,,pending,81,Patricia Ramirez,patricia.ramirez81@example.com,Dallas,tx,2025-06-12,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,2,16.00,0.00
+1480,2025-12-07,,pending,81,Patricia Ramirez,patricia.ramirez81@example.com,Dallas,tx,2025-06-12,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,3,25.99,0.00
+1481,2025-12-08,,cancelled,92,Michael Anderson,michael.anderson92@example.com,Rochester,NY,2025-01-05,27,SKU-03-0027,File Folder Box,3,Office Supplies,19.50,false,1,19.50,0.00
+1481,2025-12-08,,cancelled,92,Michael Anderson,michael.anderson92@example.com,Rochester,NY,2025-01-05,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,3,22.00,
+1481,2025-12-08,,cancelled,92,Michael Anderson,michael.anderson92@example.com,Rochester,NY,2025-01-05,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,4,25.99,10.00
+1482,2025-12-08,2025-12-11,shipped,103,Elizabeth Johnson,elizabeth.johnson103@example.com,Philadelphia,PA,2025-01-27,6,SKU-01-0006,Webcam 1080p,1,Electronics,49.99,false,1,49.99,0.00
+1483,2025-12-08,2025-12-12,shipped,114,Richard Jackson,richard.jackson114@example.com,Atlanta,GA,2025-02-18,31,SKU-04-0031,Relational Database Design,4,Books,52.00,false,3,52.00,0.00
+1483,2025-12-08,2025-12-12,shipped,114,Richard Jackson,richard.jackson114@example.com,Atlanta,GA,2025-02-18,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,2,79.50,10.00
+1484,2025-12-09,2025-12-14,shipped,125,Jessica Garcia,jessica.garcia125@example.com,Austin,TX,2025-03-12,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,1,21.00,0.00
+1484,2025-12-09,2025-12-14,shipped,125,Jessica Garcia,jessica.garcia125@example.com,Austin,TX,2025-03-12,35,SKU-04-0035,Clean Architecture Notes,4,Books,41.00,false,4,41.00,
+1484,2025-12-09,2025-12-14,shipped,125,Jessica Garcia,jessica.garcia125@example.com,Austin,TX,2025-03-12,4,SKU-01-0004,27-inch Monitor,1,Electronics,249.99,false,1,249.99,0.00
+1485,2025-12-09,,paid,136,Charles Thompson,charles.thompson136@example.com,Buffalo,NY,2025-04-03,23,SKU-03-0023,Gel Pens 12-Pack,3,Office Supplies,9.99,false,1,9.99,0.00
+1486,2025-12-09,,pending,147,Lisa Martinez,lisa.martinez147@example.com,Miami,FL,2025-04-25,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,2,28.50,0.00
+1486,2025-12-09,,pending,147,Lisa Martinez,lisa.martinez147@example.com,Miami,FL,2025-04-25,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,1,31.50,0.00
+1487,2025-12-10,,cancelled,8,Anthony Clark,anthony.clark8@example.com,Denver,CO,2025-01-17,5,SKU-01-0005,Noise-Cancelling Headphones,1,Electronics,149.00,false,1,149.00,0.00
+1487,2025-12-10,,cancelled,8,Anthony Clark,anthony.clark8@example.com,Denver,CO,2025-01-17,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,2,45.00,0.00
+1487,2025-12-10,,cancelled,8,Anthony Clark,anthony.clark8@example.com,Denver,CO,2025-01-17,42,SKU-05-0042,Yoga Mat 6mm,5,Outdoor & Sports,31.50,false,2,31.50,0.00
+1488,2025-12-10,2025-12-14,shipped,19,Margaret Wilson,margaret.wilson19@example.com,Chicago,IL,2025-02-08,3,SKU-01-0003,USB-C Hub,1,Electronics,34.00,false,4,34.00,
+1489,2025-12-10,2025-12-15,shipped,30,James Smith,james.smith30@example.com,New York,NY,2025-03-02,49,SKU-05-0049,Running Waist Pack,5,Outdoor & Sports,16.00,false,3,16.00,0.00
+1489,2025-12-10,2025-12-15,shipped,30,James Smith,james.smith30@example.com,New York,NY,2025-03-02,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,4,79.50,
+1490,2025-12-11,2025-12-12,shipped,41,Patricia Moore,patricia.moore41@example.com,Portland,OR,2025-03-24,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,3,39.99,0.00
+1490,2025-12-11,2025-12-12,shipped,41,Patricia Moore,patricia.moore41@example.com,Portland,OR,2025-03-24,13,SKU-02-0013,Digital Kitchen Scale,2,Home & Kitchen,18.99,false,4,18.99,0.00
+1490,2025-12-11,2025-12-12,shipped,41,Patricia Moore,patricia.moore41@example.com,Portland,OR,2025-03-24,54,SKU-06-0054,First Aid Kit 120pc,6,Health & Personal Care,25.99,false,1,25.99,0.00
+1491,2025-12-11,,paid,52,Michael Jones,michael.jones52@example.com,Seattle,WA,2025-04-15,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,2,79.50,0.00
+1492,2025-12-11,,pending,63,Elizabeth Perez,elizabeth.perez63@example.com,Boston,MA,2025-05-07,40,SKU-04-0040,Network Security Basics,4,Books,44.00,false,1,44.00,0.00
+1492,2025-12-11,,pending,63,Elizabeth Perez,elizabeth.perez63@example.com,Boston,MA,2025-05-07,10,SKU-01-0010,HDMI 2.1 Cable,1,Electronics,14.50,true,3,14.50,0.00
+1493,2025-12-12,,cancelled,74,Richard Rodriguez,richard.rodriguez74@example.com,Minneapolis,MN,2025-05-29,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,2,39.99,0.00
+1493,2025-12-12,,cancelled,74,Richard Rodriguez,richard.rodriguez74@example.com,Minneapolis,MN,2025-05-29,9,SKU-01-0009,Laptop Stand,1,Electronics,29.99,false,3,29.99,0.00
+1493,2025-12-12,,cancelled,74,Richard Rodriguez,richard.rodriguez74@example.com,Minneapolis,MN,2025-05-29,31,SKU-04-0031,Relational Database Design,4,Books,52.00,false,1,52.00,0.00
+1494,2025-12-12,2025-12-17,shipped,85,Jessica Sanchez,jessica.sanchez85@example.com,Phoenix,AZ,2025-06-20,43,SKU-05-0043,Resistance Bands Set,5,Outdoor & Sports,19.99,false,2,19.99,0.00
+1495,2025-12-12,2025-12-13,shipped,96,Charles Gonzalez,charles.gonzalez96@example.com,Dallas,TX,2025-01-13,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,4,59.95,0.00
+1495,2025-12-12,2025-12-13,shipped,96,Charles Gonzalez,charles.gonzalez96@example.com,Dallas,TX,2025-01-13,37,SKU-04-0037,Operating Systems Concepts,4,Books,69.99,false,1,69.99,0.00
+1496,2025-12-13,2025-12-15,shipped,107,Lisa Robinson,lisa.robinson107@example.com,Rochester,NY,2025-02-04,14,SKU-02-0014,Chef Knife 8-inch,2,Home & Kitchen,65.00,false,3,65.00,10.00
+1496,2025-12-13,2025-12-15,shipped,107,Lisa Robinson,lisa.robinson107@example.com,Rochester,NY,2025-02-04,30,SKU-03-0030,Cable Organizer Tray,3,Office Supplies,17.99,false,3,17.99,
+1496,2025-12-13,2025-12-15,shipped,107,Lisa Robinson,lisa.robinson107@example.com,Rochester,NY,2025-02-04,45,SKU-05-0045,Hiking Daypack 25L,5,Outdoor & Sports,68.00,false,2,68.00,0.00
+1497,2025-12-13,,paid,118,Anthony Taylor,anthony.taylor118@example.com,Philadelphia,PA,2025-02-26,17,SKU-02-0017,Cutting Board Set,2,Home & Kitchen,22.00,false,3,22.00,0.00
+1498,2025-12-13,,pending,129,Margaret Brown,margaret.brown129@example.com,Atlanta,GA,2025-03-20,50,SKU-05-0050,Trekking Poles Pair,5,Outdoor & Sports,45.00,false,1,45.00,0.00
+1498,2025-12-13,,pending,129,Margaret Brown,margaret.brown129@example.com,Atlanta,GA,2025-03-20,24,SKU-03-0024,Desk Lamp LED,3,Office Supplies,35.00,false,3,35.00,0.00
+1499,2025-12-14,,cancelled,140,James Lee,james.lee140@example.com,Austin,TX,2025-04-11,11,SKU-02-0011,Stainless French Press,2,Home & Kitchen,32.00,false,3,32.00,10.00
+1499,2025-12-14,,cancelled,140,James Lee,james.lee140@example.com,Austin,TX,2025-04-11,39,SKU-04-0039,Statistical Modeling,4,Books,49.00,false,3,49.00,0.00
+1499,2025-12-14,,cancelled,140,James Lee,james.lee140@example.com,Austin,TX,2025-04-11,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,4,21.00,
+1500,2025-12-14,2025-12-15,shipped,1,Patricia Davis, PATRICIA.DAVIS1@EXAMPLE.COM ,Buffalo,ny,2025-01-03,46,SKU-05-0046,Adjustable Dumbbells,5,Outdoor & Sports,129.00,false,3,129.00,0.00
+1001,2025-07-01,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,41,SKU-05-0041,Insulated Water Bottle,5,Outdoor & Sports,24.00,false,3,24.00,0.00
+9001,2025-07-01,,cancelled,,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,8,SKU-01-0008,Bluetooth Speaker,1,Electronics,59.95,false,2,59.95,0.00
+9002,2025-07-01,,cancelled,62,Michael Anderson,michael.anderson62@example.com,Rochester,NY,2025-05-05,2,SKU-01-0002,Mechanical Keyboard,1,Electronics,79.50,false,0,79.50,0.00
+9003,2025-07-01,2025-07-04,shipped,73,Elizabeth Johnson,elizabeth.johnson73@example.com,Philadelphia,PA,2025-05-27,48,SKU-05-0048,Foam Roller,5,Outdoor & Sports,21.00,false,3,-19.99,
+9004,2025-08-10,2025-08-05,shipped,84,Richard Jackson,richard.jackson84@example.com,Atlanta,GA,2025-06-18,18,SKU-02-0018,Ceramic Mug Set,2,Home & Kitchen,26.00,false,2,26.00,0.00
+9005,2025-07-01,2025-07-05,unknown_status,84,Richard Jackson,richard.jackson84@example.com,Atlanta,GA,2025-06-18,16,SKU-02-0016,Electric Kettle,2,Home & Kitchen,39.99,false,4,39.99,0.00
+9006,2025-07-02,2025-07-07,shipped,95,Jessica Garcia,jessica.garcia95@example.com,Austin,TX,2025-01-11,15,SKU-02-0015,Glass Food Containers,2,Home & Kitchen,28.50,false,4,28.50,150.00

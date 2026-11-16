@@ -1,0 +1,125 @@
+supplier_id,supplier_name,contact_email,country,product_id,sku,supply_cost,lead_time_days
+1,Apex Tech Distributors,orders@apextech.com,USA,1,SKU-01-0001,13.74,4
+2,Pacific Rim Electronics,supply@pacificrim.io,Taiwan,1,SKU-01-0001,14.99,8
+1,Apex Tech Distributors,orders@apextech.com,USA,2,SKU-01-0002,43.73,5
+2,Pacific Rim Electronics,supply@pacificrim.io,Taiwan,2,SKU-01-0002,47.7,9
+1,Apex Tech Distributors,orders@apextech.com,USA,3,SKU-01-0003,18.7,6
+2,Pacific Rim Electronics,supply@pacificrim.io,Taiwan,3,SKU-01-0003,20.4,10
+1,Apex Tech Distributors,orders@apextech.com,USA,4,SKU-01-0004,137.49,7
+2,Pacific Rim Electronics,supply@pacificrim.io,Taiwan,4,SKU-01-0004,149.99,11
+1,Apex Tech Distributors,  ORDERS@APEXTECH.COM ,USA,5,SKU-01-0005,81.95,8
+2,Pacific Rim Electronics,supply@pacificrim.io,Taiwan,5,SKU-01-0005,89.4,12
+1,Apex Tech Distributors,orders@apextech.com,USA,6,SKU-01-0006,27.49,9
+2,Pacific Rim Electronics,supply@pacificrim.io,Taiwan,6,SKU-01-0006,29.99,13
+1,Apex Tech Distributors,orders@apextech.com,USA,7,SKU-01-0007,49.49,10
+2,Pacific Rim Electronics,supply@pacificrim.io,Taiwan,7,SKU-01-0007,53.99,14
+1,Apex Tech Distributors,orders@apextech.com,USA,8,SKU-01-0008,32.97,11
+2,Pacific Rim Electronics,supply@pacificrim.io,Taiwan,8,SKU-01-0008,35.97,15
+1,Apex Tech Distributors,orders@apextech.com,USA,9,SKU-01-0009,16.49,12
+2,Pacific Rim Electronics,supply@pacificrim.io,Taiwan,9,SKU-01-0009,17.99,16
+1,Apex Tech Distributors,orders@apextech.com,USA,10,SKU-01-0010,7.98,3
+2,Pacific Rim Electronics,supply@pacificrim.io,Taiwan,10,SKU-01-0010,8.7,17
+3,HomeGoods Direct,sales@homegoodsdirect.com,USA,11,SKU-02-0011,17.6,4
+4,Nordic Kitchen Supply,b2b@nordickitchen.se,Sweden,11,SKU-02-0011,19.2,18
+3,HomeGoods Direct,sales@homegoodsdirect.com,USA,12,SKU-02-0012,24.72,5
+4,Nordic Kitchen Supply,b2b@nordickitchen.se,Sweden,12,SKU-02-0012,26.97,19
+3,HomeGoods Direct,sales@homegoodsdirect.com,USA,13,SKU-02-0013,10.44,6
+4,Nordic Kitchen Supply,b2b@nordickitchen.se,Sweden,13,SKU-02-0013,11.39,20
+3,HomeGoods Direct,sales@homegoodsdirect.com,USA,14,SKU-02-0014,35.75,7
+4,Nordic Kitchen Supply,b2b@nordickitchen.se,Sweden,14,SKU-02-0014,39.0,7
+3,HomeGoods Direct,sales@homegoodsdirect.com,USA,15,SKU-02-0015,15.68,8
+4,Nordic Kitchen Supply,b2b@nordickitchen.se,Sweden,15,SKU-02-0015,17.1,8
+3,HomeGoods Direct,sales@homegoodsdirect.com,USA,16,SKU-02-0016,21.99,9
+4,Nordic Kitchen Supply,b2b@nordickitchen.se,Sweden,16,SKU-02-0016,23.99,9
+3,HomeGoods Direct,sales@homegoodsdirect.com,USA,17,SKU-02-0017,12.1,10
+4,Nordic Kitchen Supply,b2b@nordickitchen.se,Sweden,17,SKU-02-0017,13.2,10
+3,HomeGoods Direct,sales@homegoodsdirect.com,USA,18,SKU-02-0018,14.3,11
+4,Nordic Kitchen Supply,b2b@nordickitchen.se,Sweden,18,SKU-02-0018,15.6,11
+3,HomeGoods Direct,sales@homegoodsdirect.com,USA,19,SKU-02-0019,46.2,12
+4,Nordic Kitchen Supply,b2b@nordickitchen.se,Sweden,19,SKU-02-0019,50.4,12
+3,HomeGoods Direct,sales@homegoodsdirect.com,USA,20,SKU-02-0020,8.79,3
+4,Nordic Kitchen Supply,b2b@nordickitchen.se,Sweden,20,SKU-02-0020,9.59,13
+5,Metro Office Wholesale,accounts@metrooffice.com,USA,21,SKU-03-0021,109.45,4
+6,Prime Paper & Print,info@primepaper.ca,Canada,21,SKU-03-0021,119.4,14
+5,Metro Office Wholesale,accounts@metrooffice.com,USA,22,SKU-03-0022,7.14,5
+6,Prime Paper & Print,info@primepaper.ca,Canada,22,SKU-03-0022,7.79,15
+5,Metro Office Wholesale,accounts@metrooffice.com,USA,23,SKU-03-0023,5.49,6
+6,Prime Paper & Print,info@primepaper.ca,Canada,23,SKU-03-0023,5.99,16
+5,Metro Office Wholesale,accounts@metrooffice.com,USA,24,SKU-03-0024,19.25,7
+6,Prime Paper & Print,info@primepaper.ca,Canada,24,SKU-03-0024,21.0,17
+5,Metro Office Wholesale,accounts@metrooffice.com,USA,25,SKU-03-0025,35.74,8
+6,Prime Paper & Print,info@primepaper.ca,Canada,25,SKU-03-0025,38.99,18
+5,Metro Office Wholesale,accounts@metrooffice.com,USA,26,SKU-03-0026,26.4,9
+6,Prime Paper & Print,info@primepaper.ca,Canada,26,SKU-03-0026,28.8,19
+5,Metro Office Wholesale,accounts@metrooffice.com,USA,27,SKU-03-0027,10.73,10
+6,Prime Paper & Print,info@primepaper.ca,Canada,27,SKU-03-0027,11.7,20
+5,Metro Office Wholesale,accounts@metrooffice.com,USA,28,SKU-03-0028,9.21,11
+6,Prime Paper & Print,info@primepaper.ca,Canada,28,SKU-03-0028,10.05,7
+5,Metro Office Wholesale,accounts@metrooffice.com,USA,29,SKU-03-0029,29.7,12
+6,Prime Paper & Print,info@primepaper.ca,Canada,29,SKU-03-0029,32.4,8
+5,Metro Office Wholesale,accounts@metrooffice.com,USA,30,SKU-03-0030,9.89,3
+6,Prime Paper & Print,info@primepaper.ca,Canada,30,SKU-03-0030,10.79,9
+7,Academic Press Partners,catalog@academicpress.org,UK,31,SKU-04-0031,28.6,4
+8,TechBooks Fulfillment,orders@techbooks.com,USA,31,SKU-04-0031,31.2,10
+7,Academic Press Partners,catalog@academicpress.org,UK,32,SKU-04-0032,25.58,5
+8,TechBooks Fulfillment,orders@techbooks.com,USA,32,SKU-04-0032,27.9,11
+7,Academic Press Partners,catalog@academicpress.org,UK,33,SKU-04-0033,20.9,6
+8,TechBooks Fulfillment,orders@techbooks.com,USA,33,SKU-04-0033,22.8,12
+7,Academic Press Partners,catalog@academicpress.org,UK,34,SKU-04-0034,31.9,7
+8,TechBooks Fulfillment,orders@techbooks.com,USA,34,SKU-04-0034,34.8,13
+7,Academic Press Partners,catalog@academicpress.org,UK,35,SKU-04-0035,22.55,8
+8,TechBooks Fulfillment,orders@techbooks.com,USA,35,SKU-04-0035,24.6,14
+7,Academic Press Partners,catalog@academicpress.org,UK,36,SKU-04-0036,34.1,9
+8,TechBooks Fulfillment,orders@techbooks.com,USA,36,SKU-04-0036,37.2,15
+7,Academic Press Partners,catalog@academicpress.org,UK,37,SKU-04-0037,38.49,10
+8,TechBooks Fulfillment,orders@techbooks.com,USA,37,SKU-04-0037,41.99,16
+7,Academic Press Partners,catalog@academicpress.org,UK,38,SKU-04-0038,18.43,11
+8,TechBooks Fulfillment,orders@techbooks.com,USA,38,SKU-04-0038,20.1,17
+7,Academic Press Partners,catalog@academicpress.org,UK,39,SKU-04-0039,26.95,12
+8,TechBooks Fulfillment,orders@techbooks.com,USA,39,SKU-04-0039,29.4,18
+7,Academic Press Partners,catalog@academicpress.org,UK,40,SKU-04-0040,24.2,3
+8,TechBooks Fulfillment,orders@techbooks.com,USA,40,SKU-04-0040,26.4,19
+9,Summit Outdoor Gear,wholesale@summitgear.com,USA,41,SKU-05-0041,13.2,4
+10,Alpine Sports Logistics,export@alpinesports.de,Germany,41,SKU-05-0041,14.4,20
+9,Summit Outdoor Gear,wholesale@summitgear.com,USA,42,SKU-05-0042,17.33,5
+10,Alpine Sports Logistics,export@alpinesports.de,Germany,42,SKU-05-0042,18.9,7
+9,Summit Outdoor Gear,wholesale@summitgear.com,USA,43,SKU-05-0043,10.99,6
+10,Alpine Sports Logistics,export@alpinesports.de,Germany,43,SKU-05-0043,11.99,8
+9,Summit Outdoor Gear,wholesale@summitgear.com,USA,44,SKU-05-0044,15.13,7
+10,Alpine Sports Logistics,export@alpinesports.de,Germany,44,SKU-05-0044,16.5,9
+9,Summit Outdoor Gear,wholesale@summitgear.com,USA,45,SKU-05-0045,37.4,8
+10,Alpine Sports Logistics,export@alpinesports.de,Germany,45,SKU-05-0045,40.8,10
+9,Summit Outdoor Gear,wholesale@summitgear.com,USA,46,SKU-05-0046,70.95,9
+10,Alpine Sports Logistics,export@alpinesports.de,Germany,46,SKU-05-0046,77.4,11
+9,Summit Outdoor Gear,wholesale@summitgear.com,USA,47,SKU-05-0047,7.43,10
+10,Alpine Sports Logistics,export@alpinesports.de,Germany,47,SKU-05-0047,8.1,12
+9,Summit Outdoor Gear,wholesale@summitgear.com,USA,48,SKU-05-0048,11.55,11
+10,Alpine Sports Logistics,export@alpinesports.de,Germany,48,SKU-05-0048,12.6,13
+9,Summit Outdoor Gear,wholesale@summitgear.com,USA,49,SKU-05-0049,8.8,12
+10,Alpine Sports Logistics,export@alpinesports.de,Germany,49,SKU-05-0049,9.6,14
+9,Summit Outdoor Gear,wholesale@summitgear.com,USA,50,SKU-05-0050,24.75,3
+10,Alpine Sports Logistics,export@alpinesports.de,Germany,50,SKU-05-0050,27.0,15
+11,MedCare Essentials,supply@medcare.com,USA,51,SKU-06-0051,32.45,4
+12,WellLife Manufacturing,contact@welllife.jp,Japan,51,SKU-06-0051,35.4,16
+11,MedCare Essentials,supply@medcare.com,USA,52,SKU-06-0052,8.24,5
+12,WellLife Manufacturing,contact@welllife.jp,Japan,52,SKU-06-0052,8.99,17
+11,MedCare Essentials,supply@medcare.com,USA,53,SKU-06-0053,23.1,6
+12,WellLife Manufacturing,contact@welllife.jp,Japan,53,SKU-06-0053,25.2,18
+11,MedCare Essentials,supply@medcare.com,USA,54,SKU-06-0054,14.29,7
+12,WellLife Manufacturing,contact@welllife.jp,Japan,54,SKU-06-0054,15.59,19
+11,MedCare Essentials,supply@medcare.com,USA,55,SKU-06-0055,12.93,8
+12,WellLife Manufacturing,contact@welllife.jp,Japan,55,SKU-06-0055,14.1,20
+11,MedCare Essentials,supply@medcare.com,USA,56,SKU-06-0056,9.08,9
+12,WellLife Manufacturing,contact@welllife.jp,Japan,56,SKU-06-0056,9.9,7
+11,MedCare Essentials,supply@medcare.com,USA,57,SKU-06-0057,6.59,10
+12,WellLife Manufacturing,contact@welllife.jp,Japan,57,SKU-06-0057,7.19,8
+11,MedCare Essentials,supply@medcare.com,USA,58,SKU-06-0058,16.23,11
+12,WellLife Manufacturing,contact@welllife.jp,Japan,58,SKU-06-0058,17.7,9
+11,MedCare Essentials,supply@medcare.com,USA,59,SKU-06-0059,8.25,12
+12,WellLife Manufacturing,contact@welllife.jp,Japan,59,SKU-06-0059,9.0,10
+11,MedCare Essentials,supply@medcare.com,USA,60,SKU-06-0060,26.39,3
+12,WellLife Manufacturing,contact@welllife.jp,Japan,60,SKU-06-0060,28.79,11
+1,Apex Tech Distributors,orders@apextech.com,USA,1,SKU-01-0001,13.74,4
+1,Apex Tech Distributors,orders@apextech.com,USA,999,SKU-99-0999,15.0,5
+5,Metro Office Wholesale,accounts@metrooffice.com,USA,1,SKU-01-0001,-12.50,4
+6,Prime Paper & Print,info@primepaper.ca,Canada,11,SKU-02-0011,18.00,0
