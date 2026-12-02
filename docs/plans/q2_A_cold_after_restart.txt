@@ -1,0 +1,49 @@
+-- Q2 baseline (no index), FIRST run right after 'pg_ctl -D /opt/homebrew/var/postgresql@14 restart' (shared_buffers empty)
+Sort  (cost=83.52..83.64 rows=50 width=150) (actual time=3.403..3.404 rows=15 loops=1)
+  Sort Key: ranked.overall_rank, ranked.customer_id
+  Sort Method: quicksort  Memory: 27kB
+  Buffers: shared hit=12 read=17
+  ->  Subquery Scan on ranked  (cost=74.61..82.11 rows=50 width=150) (actual time=2.295..2.340 rows=15 loops=1)
+        Filter: (ranked.overall_rank <= 15)
+        Rows Removed by Filter: 110
+        Buffers: shared hit=6 read=17
+        ->  WindowAgg  (cost=74.61..80.23 rows=150 width=150) (actual time=2.294..2.336 rows=125 loops=1)
+              Buffers: shared hit=6 read=17
+              ->  WindowAgg  (cost=74.61..77.23 rows=150 width=118) (actual time=2.228..2.270 rows=125 loops=1)
+                    Buffers: shared hit=6 read=17
+                    ->  Sort  (cost=74.61..74.98 rows=150 width=110) (actual time=2.227..2.230 rows=125 loops=1)
+                          Sort Key: t.lifetime_net_revenue DESC
+                          Sort Method: quicksort  Memory: 42kB
+                          Buffers: shared hit=6 read=17
+                          ->  WindowAgg  (cost=66.19..69.19 rows=150 width=110) (actual time=2.156..2.199 rows=125 loops=1)
+                                Buffers: shared hit=3 read=17
+                                ->  Sort  (cost=66.19..66.56 rows=150 width=102) (actual time=2.010..2.013 rows=125 loops=1)
+                                      Sort Key: c.customer_state, t.lifetime_net_revenue DESC
+                                      Sort Method: quicksort  Memory: 42kB
+                                      Buffers: shared hit=3 read=17
+                                      ->  Hash Join  (cost=56.86..60.76 rows=150 width=102) (actual time=1.940..1.961 rows=125 loops=1)
+                                            Hash Cond: (c.customer_id = t.customer_id)
+                                            Buffers: shared read=17
+                                            ->  Seq Scan on dim_customers c  (cost=0.00..3.50 rows=150 width=22) (actual time=0.200..0.205 rows=150 loops=1)
+                                                  Buffers: shared read=2
+                                            ->  Hash  (cost=54.36..54.36 rows=200 width=84) (actual time=1.733..1.734 rows=125 loops=1)
+                                                  Buckets: 1024  Batches: 1  Memory Usage: 17kB
+                                                  Buffers: shared read=15
+                                                  ->  Subquery Scan on t  (cost=48.86..54.36 rows=200 width=84) (actual time=1.687..1.721 rows=125 loops=1)
+                                                        Buffers: shared read=15
+                                                        ->  HashAggregate  (cost=48.86..52.36 rows=200 width=84) (actual time=1.686..1.716 rows=125 loops=1)
+                                                              Group Key: f.customer_id
+                                                              Batches: 1  Memory Usage: 96kB
+                                                              Buffers: shared read=15
+                                                              ->  HashAggregate  (cost=32.48..38.33 rows=468 width=44) (actual time=1.481..1.529 rows=416 loops=1)
+                                                                    Group Key: f.order_id, f.customer_id, f.order_date
+                                                                    Batches: 1  Memory Usage: 297kB
+                                                                    Buffers: shared read=15
+                                                                    ->  Seq Scan on fct_order_items f  (cost=0.00..25.00 rows=748 width=18) (actual time=0.087..0.767 rows=748 loops=1)
+                                                                          Filter: (NOT is_cancelled)
+                                                                          Rows Removed by Filter: 252
+                                                                          Buffers: shared read=15
+Planning:
+  Buffers: shared hit=122 read=32
+Planning Time: 7.467 ms
+Execution Time: 7.199 ms

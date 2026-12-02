@@ -1,0 +1,6 @@
+relation | kind | est_rows (pg_class) | pages (8 kB) | size | exact_rows
+marts.dim_customers | r | 150 | 2 | 16 kB | 150
+marts.dim_date | r | 184 | 2 | 16 kB | 184
+marts.dim_products | r | 60 | 2 | 16 kB | 60
+marts.fct_order_items | r | 1000 | 15 | 120 kB | 1000
+marts.fct_oi_nc_customer_order_idx | i | 748 | 6 | 48 kB
