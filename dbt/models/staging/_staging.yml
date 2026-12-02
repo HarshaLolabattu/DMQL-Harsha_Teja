@@ -1,0 +1,57 @@
+version: 2
+
+models:
+  - name: stg_categories
+    description: Categories with trimmed names. View, 1:1 with source.
+    columns:
+      - name: category_id
+        description: Category primary key.
+        data_tests: [unique, not_null]
+      - name: category_name
+        description: Display name of the category.
+
+  - name: stg_customers
+    description: Customers with standardized names (customer_*), lower-cased email, upper-cased state.
+    columns:
+      - name: customer_id
+        description: Customer primary key.
+      - name: customer_signup_date
+        description: Date the customer account was created (source column created_at).
+
+  - name: stg_suppliers
+    description: Suppliers with standardized column names.
+    columns:
+      - name: supplier_id
+        description: Supplier primary key.
+
+  - name: stg_products
+    description: Products; source unit_price is renamed list_price to distinguish it from the price charged on an order.
+    columns:
+      - name: product_id
+        description: Product primary key.
+      - name: list_price
+        description: Current catalog price (source products.unit_price).
+
+  - name: stg_product_suppliers
+    description: Product-supplier bridge rows (M:N). Several rows per product are possible.
+
+  - name: stg_orders
+    description: Order headers with order_status lower-cased.
+    columns:
+      - name: order_id
+        description: Order primary key.
+
+  - name: stg_order_items
+    description: Order lines with a single-column order_item_key built from (order_id, product_id).
+    columns:
+      - name: order_item_key
+        description: "Surrogate text key 'order_id-product_id'."
+
+  - name: int_product_supplier_summary
+    description: >
+      One row per product summarizing its suppliers (count, cheapest cost, lead times, preferred
+      = cheapest supplier). Exists to stop the M:N supplier bridge from fanning out order lines.
+    columns:
+      - name: product_id
+        description: One row per product.
+        data_tests: [unique, not_null]

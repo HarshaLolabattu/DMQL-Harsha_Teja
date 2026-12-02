@@ -1,0 +1,32 @@
+name: retail_analytics
+version: "2.0.0"
+config-version: 2
+
+profile: retail_analytics
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages", "logs"]
+
+vars:
+  # Expected number of rows in fct_order_items for the loaded input.
+  # Full Phase 1 load = 1000 order lines. CI overrides this with the fixture's count.
+  expected_fct_order_items_rows: 1000
+
+models:
+  retail_analytics:
+    staging:
+      +schema: staging
+      +materialized: view
+    intermediate:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table
+
+tests:
+  retail_analytics:
+    +severity: error

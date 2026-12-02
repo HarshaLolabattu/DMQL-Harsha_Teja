@@ -1,0 +1,162 @@
+>> Recreating isolated database dmql_ci
+>> Applying DELIBERATELY INVALID data (ci/fixture_invalid.sql)
+ fixture_order_items 
+---------------------
+                  14
+(1 row)
+
+00:11:00  Running with dbt=1.12.7
+00:11:00  dbt version: 1.12.7
+00:11:00  python version: 3.13.11
+00:11:00  python path: /Users/sri/Desktop/DMQL/DMQL-Harsha_Teja/.venv/bin/python3.13
+00:11:00  os info: macOS-26.6.2-arm64-arm-64bit-Mach-O
+00:11:00  Using profiles dir at /Users/sri/Desktop/DMQL/DMQL-Harsha_Teja/dbt
+00:11:00  Using profiles.yml file at /Users/sri/Desktop/DMQL/DMQL-Harsha_Teja/dbt/profiles.yml
+00:11:00  Using dbt_project.yml file at /Users/sri/Desktop/DMQL/DMQL-Harsha_Teja/dbt/dbt_project.yml
+00:11:00  adapter type: postgres
+00:11:00  adapter version: 1.11.0
+00:11:00  Configuration:
+00:11:00    profiles.yml file [OK found and valid]
+00:11:00    dbt_project.yml file [OK found and valid]
+00:11:00  Required dependencies:
+00:11:00   - git [OK found]
+
+00:11:00  Connection:
+00:11:00    host: localhost
+00:11:00    port: 5432
+00:11:00    user: sri
+00:11:00    database: dmql_ci
+00:11:00    schema: analytics
+00:11:00    connect_timeout: 10
+00:11:00    role: None
+00:11:00    search_path: None
+00:11:00    keepalives_idle: 0
+00:11:00    sslmode: None
+00:11:00    sslcert: None
+00:11:00    sslkey: None
+00:11:00    sslrootcert: None
+00:11:00    application_name: dbt
+00:11:00    autocommit: False
+00:11:00    retries: 1
+00:11:00  Registered adapter: postgres=1.11.0
+00:11:00    Connection test: [OK connection ok]
+
+00:11:00  All checks passed!
+00:11:01  Running with dbt=1.12.7
+00:11:01  Registered adapter: postgres=1.11.0
+00:11:01  Found 12 models, 29 data tests, 7 sources, 479 macros
+00:11:01  
+00:11:01  Concurrency: 4 threads (target='ci')
+00:11:01  
+00:11:02  1 of 12 START sql view model staging.stg_categories ............................ [RUN]
+00:11:02  2 of 12 START sql view model staging.stg_customers ............................. [RUN]
+00:11:02  3 of 12 START sql view model staging.stg_order_items ........................... [RUN]
+00:11:02  4 of 12 START sql view model staging.stg_orders ................................ [RUN]
+00:11:02  3 of 12 OK created sql view model staging.stg_order_items ...................... [CREATE VIEW in 0.08s]
+00:11:02  1 of 12 OK created sql view model staging.stg_categories ....................... [CREATE VIEW in 0.08s]
+00:11:02  4 of 12 OK created sql view model staging.stg_orders ........................... [CREATE VIEW in 0.08s]
+00:11:02  2 of 12 OK created sql view model staging.stg_customers ........................ [CREATE VIEW in 0.08s]
+00:11:02  5 of 12 START sql view model staging.stg_product_suppliers ..................... [RUN]
+00:11:02  6 of 12 START sql view model staging.stg_products .............................. [RUN]
+00:11:02  7 of 12 START sql view model staging.stg_suppliers ............................. [RUN]
+00:11:02  8 of 12 START sql table model marts.dim_date ................................... [RUN]
+00:11:02  5 of 12 OK created sql view model staging.stg_product_suppliers ................ [CREATE VIEW in 0.04s]
+00:11:02  9 of 12 START sql table model marts.dim_customers .............................. [RUN]
+00:11:02  6 of 12 OK created sql view model staging.stg_products ......................... [CREATE VIEW in 0.06s]
+00:11:02  7 of 12 OK created sql view model staging.stg_suppliers ........................ [CREATE VIEW in 0.06s]
+00:11:02  10 of 12 START sql view model staging.int_product_supplier_summary ............. [RUN]
+00:11:02  9 of 12 OK created sql table model marts.dim_customers ......................... [SELECT 4 in 0.03s]
+00:11:02  8 of 12 OK created sql table model marts.dim_date .............................. [SELECT 122 in 0.08s]
+00:11:02  10 of 12 OK created sql view model staging.int_product_supplier_summary ........ [CREATE VIEW in 0.03s]
+00:11:02  11 of 12 START sql table model marts.dim_products .............................. [RUN]
+00:11:02  11 of 12 OK created sql table model marts.dim_products ......................... [SELECT 5 in 0.02s]
+00:11:02  12 of 12 START sql table model marts.fct_order_items ........................... [RUN]
+00:11:02  12 of 12 OK created sql table model marts.fct_order_items ...................... [SELECT 14 in 0.02s]
+00:11:02  
+00:11:02  Finished running 4 table models, 8 view models in 0 hours 0 minutes and 0.35 seconds (0.35s).
+00:11:02  
+00:11:02  Completed successfully
+00:11:02  
+00:11:02  Done. PASS=12 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=12
+00:11:03  Running with dbt=1.12.7
+00:11:03  Registered adapter: postgres=1.11.0
+00:11:03  Found 12 models, 29 data tests, 7 sources, 479 macros
+00:11:03  
+00:11:03  Concurrency: 4 threads (target='ci')
+00:11:03  
+00:11:03  1 of 29 START test accepted_values_fct_order_items_order_status__pending__paid__shipped__cancelled  [RUN]
+00:11:03  3 of 29 START test assert_fct_order_items_expected_row_count ................... [RUN]
+00:11:03  4 of 29 START test assert_net_amount_consistent ................................ [RUN]
+00:11:03  2 of 29 START test assert_fct_no_fanout_or_loss ................................ [RUN]
+00:11:03  4 of 29 PASS assert_net_amount_consistent ...................................... [PASS in 0.04s]
+00:11:03  1 of 29 PASS accepted_values_fct_order_items_order_status__pending__paid__shipped__cancelled  [PASS in 0.05s]
+00:11:03  2 of 29 PASS assert_fct_no_fanout_or_loss ...................................... [PASS in 0.04s]
+00:11:03  3 of 29 PASS assert_fct_order_items_expected_row_count ......................... [PASS in 0.05s]
+00:11:03  5 of 29 START test assert_orders_not_before_customer_signup .................... [RUN]
+00:11:03  6 of 29 START test assert_supply_cost_below_list_price ......................... [RUN]
+00:11:03  7 of 29 START test not_null_dim_customers_customer_id .......................... [RUN]
+00:11:03  8 of 29 START test not_null_dim_date_date_key .................................. [RUN]
+00:11:03  5 of 29 FAIL 2 assert_orders_not_before_customer_signup ........................ [FAIL 2 in 0.02s]
+00:11:03  9 of 29 START test not_null_dim_products_category_name ......................... [RUN]
+00:11:03  7 of 29 PASS not_null_dim_customers_customer_id ................................ [PASS in 0.03s]
+00:11:03  6 of 29 FAIL 1 assert_supply_cost_below_list_price ............................. [FAIL 1 in 0.03s]
+00:11:03  8 of 29 PASS not_null_dim_date_date_key ........................................ [PASS in 0.03s]
+00:11:03  10 of 29 START test not_null_dim_products_product_id ........................... [RUN]
+00:11:03  11 of 29 START test not_null_fct_order_items_customer_id ....................... [RUN]
+00:11:03  12 of 29 START test not_null_fct_order_items_net_amount ........................ [RUN]
+00:11:03  9 of 29 PASS not_null_dim_products_category_name ............................... [PASS in 0.02s]
+00:11:03  13 of 29 START test not_null_fct_order_items_order_date_key .................... [RUN]
+00:11:04  11 of 29 PASS not_null_fct_order_items_customer_id ............................. [PASS in 0.02s]
+00:11:04  14 of 29 START test not_null_fct_order_items_order_id .......................... [RUN]
+00:11:04  10 of 29 PASS not_null_dim_products_product_id ................................. [PASS in 0.03s]
+00:11:04  12 of 29 PASS not_null_fct_order_items_net_amount .............................. [PASS in 0.03s]
+00:11:04  15 of 29 START test not_null_fct_order_items_order_item_key .................... [RUN]
+00:11:04  16 of 29 START test not_null_fct_order_items_product_id ........................ [RUN]
+00:11:04  13 of 29 PASS not_null_fct_order_items_order_date_key .......................... [PASS in 0.02s]
+00:11:04  17 of 29 START test not_null_fct_order_items_quantity .......................... [RUN]
+00:11:04  14 of 29 PASS not_null_fct_order_items_order_id ................................ [PASS in 0.03s]
+00:11:04  18 of 29 START test not_null_int_product_supplier_summary_product_id ........... [RUN]
+00:11:04  16 of 29 PASS not_null_fct_order_items_product_id .............................. [PASS in 0.03s]
+00:11:04  15 of 29 PASS not_null_fct_order_items_order_item_key .......................... [PASS in 0.03s]
+00:11:04  17 of 29 PASS not_null_fct_order_items_quantity ................................ [PASS in 0.02s]
+00:11:04  19 of 29 START test not_null_stg_categories_category_id ........................ [RUN]
+00:11:04  20 of 29 START test relationships_fct_order_items_customer_id__customer_id__ref_dim_customers_  [RUN]
+00:11:04  21 of 29 START test relationships_fct_order_items_order_date_key__date_key__ref_dim_date_  [RUN]
+00:11:04  18 of 29 PASS not_null_int_product_supplier_summary_product_id ................. [PASS in 0.03s]
+00:11:04  22 of 29 START test relationships_fct_order_items_product_id__product_id__ref_dim_products_  [RUN]
+00:11:04  21 of 29 PASS relationships_fct_order_items_order_date_key__date_key__ref_dim_date_  [PASS in 0.03s]
+00:11:04  23 of 29 START test relationships_fct_order_items_shipped_date_key__date_key__ref_dim_date_  [RUN]
+00:11:04  20 of 29 PASS relationships_fct_order_items_customer_id__customer_id__ref_dim_customers_  [PASS in 0.04s]
+00:11:04  19 of 29 PASS not_null_stg_categories_category_id .............................. [PASS in 0.04s]
+00:11:04  24 of 29 START test unique_dim_customers_customer_id ........................... [RUN]
+00:11:04  22 of 29 PASS relationships_fct_order_items_product_id__product_id__ref_dim_products_  [PASS in 0.02s]
+00:11:04  25 of 29 START test unique_dim_date_date_key ................................... [RUN]
+00:11:04  26 of 29 START test unique_dim_products_product_id ............................. [RUN]
+00:11:04  23 of 29 PASS relationships_fct_order_items_shipped_date_key__date_key__ref_dim_date_  [PASS in 0.03s]
+00:11:04  27 of 29 START test unique_fct_order_items_order_item_key ...................... [RUN]
+00:11:04  25 of 29 PASS unique_dim_date_date_key ......................................... [PASS in 0.02s]
+00:11:04  24 of 29 PASS unique_dim_customers_customer_id ................................. [PASS in 0.03s]
+00:11:04  28 of 29 START test unique_int_product_supplier_summary_product_id ............. [RUN]
+00:11:04  29 of 29 START test unique_stg_categories_category_id .......................... [RUN]
+00:11:04  26 of 29 PASS unique_dim_products_product_id ................................... [PASS in 0.03s]
+00:11:04  27 of 29 PASS unique_fct_order_items_order_item_key ............................ [PASS in 0.02s]
+00:11:04  29 of 29 PASS unique_stg_categories_category_id ................................ [PASS in 0.02s]
+00:11:04  28 of 29 PASS unique_int_product_supplier_summary_product_id ................... [PASS in 0.03s]
+00:11:04  
+00:11:04  Finished running 29 data tests in 0 hours 0 minutes and 0.34 seconds (0.34s).
+00:11:04  
+00:11:04  Completed with 2 errors, 0 partial successes, and 0 warnings:
+00:11:04  
+00:11:04  [ERROR]: in test assert_orders_not_before_customer_signup (tests/assert_orders_not_before_customer_signup.sql)
+00:11:04    Got 2 results, configured to fail if != 0
+00:11:04  
+00:11:04    compiled code at target/compiled/retail_analytics/tests/assert_orders_not_before_customer_signup.sql
+00:11:04  
+00:11:04  [ERROR]: in test assert_supply_cost_below_list_price (tests/assert_supply_cost_below_list_price.sql)
+00:11:04    Got 1 result, configured to fail if != 0
+00:11:04  
+00:11:04    compiled code at target/compiled/retail_analytics/tests/assert_supply_cost_below_list_price.sql
+00:11:04  
+00:11:04  Done. PASS=27 WARN=0 ERROR=2 SKIP=0 NO-OP=0 REUSED=0 TOTAL=29
+>> OK: dbt tests failed on the invalid fixture, as expected (exit 1).
+>> Dropping throwaway database dmql_ci (live database untouched)

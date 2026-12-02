@@ -1,0 +1,48 @@
+version: 2
+
+sources:
+  - name: retail
+    description: >
+      Normalized 3NF tables created by schema.sql and loaded by ingest.py in Phase 1.
+      dbt only reads these tables; it never writes to the public schema.
+    schema: public
+    tables:
+      - name: categories
+        description: One row per product category.
+        columns:
+          - name: category_id
+            description: Primary key.
+      - name: customers
+        description: One row per customer (deduplicated from the order export).
+        columns:
+          - name: customer_id
+            description: Primary key.
+      - name: suppliers
+        description: One row per supplier.
+        columns:
+          - name: supplier_id
+            description: Primary key.
+      - name: products
+        description: One row per product with current catalog price.
+        columns:
+          - name: product_id
+            description: Primary key.
+      - name: product_suppliers
+        description: Bridge table resolving the M:N between products and suppliers.
+        columns:
+          - name: product_id
+            description: Part of composite primary key (product_id, supplier_id).
+          - name: supplier_id
+            description: Part of composite primary key (product_id, supplier_id).
+      - name: orders
+        description: One row per order header.
+        columns:
+          - name: order_id
+            description: Primary key.
+      - name: order_items
+        description: One row per order line; composite primary key (order_id, product_id).
+        columns:
+          - name: order_id
+            description: Part of composite primary key.
+          - name: product_id
+            description: Part of composite primary key.

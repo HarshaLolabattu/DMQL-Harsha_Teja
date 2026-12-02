@@ -1,0 +1,140 @@
+>> Recreating isolated database dmql_ci
+NOTICE:  database "dmql_ci" does not exist, skipping
+ fixture_order_items 
+---------------------
+                  14
+(1 row)
+
+00:10:54  Running with dbt=1.12.7
+00:10:54  dbt version: 1.12.7
+00:10:54  python version: 3.13.11
+00:10:54  python path: /Users/sri/Desktop/DMQL/DMQL-Harsha_Teja/.venv/bin/python3.13
+00:10:54  os info: macOS-26.6.2-arm64-arm-64bit-Mach-O
+00:10:54  Using profiles dir at /Users/sri/Desktop/DMQL/DMQL-Harsha_Teja/dbt
+00:10:54  Using profiles.yml file at /Users/sri/Desktop/DMQL/DMQL-Harsha_Teja/dbt/profiles.yml
+00:10:54  Using dbt_project.yml file at /Users/sri/Desktop/DMQL/DMQL-Harsha_Teja/dbt/dbt_project.yml
+00:10:54  adapter type: postgres
+00:10:54  adapter version: 1.11.0
+00:10:54  Configuration:
+00:10:54    profiles.yml file [OK found and valid]
+00:10:54    dbt_project.yml file [OK found and valid]
+00:10:54  Required dependencies:
+00:10:54   - git [OK found]
+
+00:10:54  Connection:
+00:10:54    host: localhost
+00:10:54    port: 5432
+00:10:54    user: sri
+00:10:54    database: dmql_ci
+00:10:54    schema: analytics
+00:10:54    connect_timeout: 10
+00:10:54    role: None
+00:10:54    search_path: None
+00:10:54    keepalives_idle: 0
+00:10:54    sslmode: None
+00:10:54    sslcert: None
+00:10:54    sslkey: None
+00:10:54    sslrootcert: None
+00:10:54    application_name: dbt
+00:10:54    autocommit: False
+00:10:54    retries: 1
+00:10:54  Registered adapter: postgres=1.11.0
+00:10:55    Connection test: [OK connection ok]
+
+00:10:55  All checks passed!
+00:10:56  Running with dbt=1.12.7
+00:10:56  Registered adapter: postgres=1.11.0
+00:10:56  Unable to do partial parsing because config vars, config profile, or config target have changed
+00:10:56  Unable to do partial parsing because profile has changed
+00:10:57  Found 12 models, 29 data tests, 7 sources, 479 macros
+00:10:57  
+00:10:57  Concurrency: 4 threads (target='ci')
+00:10:57  
+00:10:58  1 of 41 START sql view model staging.stg_categories ............................ [RUN]
+00:10:58  3 of 41 START sql view model staging.stg_order_items ........................... [RUN]
+00:10:58  4 of 41 START sql view model staging.stg_orders ................................ [RUN]
+00:10:58  2 of 41 START sql view model staging.stg_customers ............................. [RUN]
+00:10:58  2 of 41 OK created sql view model staging.stg_customers ........................ [CREATE VIEW in 0.08s]
+00:10:58  4 of 41 OK created sql view model staging.stg_orders ........................... [CREATE VIEW in 0.08s]
+00:10:58  1 of 41 OK created sql view model staging.stg_categories ....................... [CREATE VIEW in 0.08s]
+00:10:58  3 of 41 OK created sql view model staging.stg_order_items ...................... [CREATE VIEW in 0.08s]
+00:10:58  5 of 41 START sql view model staging.stg_product_suppliers ..................... [RUN]
+00:10:58  6 of 41 START sql view model staging.stg_products .............................. [RUN]
+00:10:58  7 of 41 START sql view model staging.stg_suppliers ............................. [RUN]
+00:10:58  8 of 41 START sql table model marts.dim_customers .............................. [RUN]
+00:10:58  6 of 41 OK created sql view model staging.stg_products ......................... [CREATE VIEW in 0.05s]
+00:10:58  7 of 41 OK created sql view model staging.stg_suppliers ........................ [CREATE VIEW in 0.06s]
+00:10:58  9 of 41 START sql table model marts.dim_date ................................... [RUN]
+00:10:58  8 of 41 OK created sql table model marts.dim_customers ......................... [SELECT 4 in 0.06s]
+00:10:58  5 of 41 OK created sql view model staging.stg_product_suppliers ................ [CREATE VIEW in 0.06s]
+00:10:58  10 of 41 START test not_null_stg_categories_category_id ........................ [RUN]
+00:10:58  11 of 41 START test unique_stg_categories_category_id .......................... [RUN]
+00:10:58  12 of 41 START test not_null_dim_customers_customer_id ......................... [RUN]
+00:10:58  10 of 41 PASS not_null_stg_categories_category_id .............................. [PASS in 0.04s]
+00:10:58  11 of 41 PASS unique_stg_categories_category_id ................................ [PASS in 0.03s]
+00:10:58  13 of 41 START test unique_dim_customers_customer_id ........................... [RUN]
+00:10:58  12 of 41 PASS not_null_dim_customers_customer_id ............................... [PASS in 0.03s]
+00:10:58  14 of 41 START sql view model staging.int_product_supplier_summary ............. [RUN]
+00:10:58  15 of 41 START test assert_supply_cost_below_list_price ........................ [RUN]
+00:10:58  9 of 41 OK created sql table model marts.dim_date .............................. [SELECT 92 in 0.07s]
+00:10:58  16 of 41 START test not_null_dim_date_date_key ................................. [RUN]
+00:10:58  13 of 41 PASS unique_dim_customers_customer_id ................................. [PASS in 0.03s]
+00:10:58  15 of 41 PASS assert_supply_cost_below_list_price .............................. [PASS in 0.02s]
+00:10:58  17 of 41 START test unique_dim_date_date_key ................................... [RUN]
+00:10:58  16 of 41 PASS not_null_dim_date_date_key ....................................... [PASS in 0.02s]
+00:10:58  14 of 41 OK created sql view model staging.int_product_supplier_summary ........ [CREATE VIEW in 0.04s]
+00:10:58  19 of 41 START test unique_int_product_supplier_summary_product_id ............. [RUN]
+00:10:58  18 of 41 START test not_null_int_product_supplier_summary_product_id ........... [RUN]
+00:10:58  17 of 41 PASS unique_dim_date_date_key ......................................... [PASS in 0.02s]
+00:10:58  18 of 41 PASS not_null_int_product_supplier_summary_product_id ................. [PASS in 0.02s]
+00:10:58  19 of 41 PASS unique_int_product_supplier_summary_product_id ................... [PASS in 0.02s]
+00:10:58  20 of 41 START sql table model marts.dim_products .............................. [RUN]
+00:10:58  20 of 41 OK created sql table model marts.dim_products ......................... [SELECT 5 in 0.02s]
+00:10:58  22 of 41 START test not_null_dim_products_product_id ........................... [RUN]
+00:10:58  21 of 41 START test not_null_dim_products_category_name ........................ [RUN]
+00:10:58  23 of 41 START test unique_dim_products_product_id ............................. [RUN]
+00:10:58  22 of 41 PASS not_null_dim_products_product_id ................................. [PASS in 0.03s]
+00:10:58  21 of 41 PASS not_null_dim_products_category_name .............................. [PASS in 0.03s]
+00:10:58  23 of 41 PASS unique_dim_products_product_id ................................... [PASS in 0.03s]
+00:10:58  24 of 41 START sql table model marts.fct_order_items ........................... [RUN]
+00:10:58  24 of 41 OK created sql table model marts.fct_order_items ...................... [SELECT 14 in 0.02s]
+00:10:58  27 of 41 START test assert_fct_order_items_expected_row_count .................. [RUN]
+00:10:58  26 of 41 START test assert_fct_no_fanout_or_loss ............................... [RUN]
+00:10:58  28 of 41 START test assert_net_amount_consistent ............................... [RUN]
+00:10:58  25 of 41 START test accepted_values_fct_order_items_order_status__pending__paid__shipped__cancelled  [RUN]
+00:10:58  26 of 41 PASS assert_fct_no_fanout_or_loss ..................................... [PASS in 0.02s]
+00:10:58  29 of 41 START test assert_orders_not_before_customer_signup ................... [RUN]
+00:10:58  27 of 41 PASS assert_fct_order_items_expected_row_count ........................ [PASS in 0.02s]
+00:10:58  25 of 41 PASS accepted_values_fct_order_items_order_status__pending__paid__shipped__cancelled  [PASS in 0.02s]
+00:10:58  30 of 41 START test not_null_fct_order_items_customer_id ....................... [RUN]
+00:10:58  28 of 41 PASS assert_net_amount_consistent ..................................... [PASS in 0.03s]
+00:10:58  31 of 41 START test not_null_fct_order_items_net_amount ........................ [RUN]
+00:10:58  32 of 41 START test not_null_fct_order_items_order_date_key .................... [RUN]
+00:10:58  29 of 41 PASS assert_orders_not_before_customer_signup ......................... [PASS in 0.02s]
+00:10:58  33 of 41 START test not_null_fct_order_items_order_id .......................... [RUN]
+00:10:58  30 of 41 PASS not_null_fct_order_items_customer_id ............................. [PASS in 0.02s]
+00:10:58  34 of 41 START test not_null_fct_order_items_order_item_key .................... [RUN]
+00:10:58  31 of 41 PASS not_null_fct_order_items_net_amount .............................. [PASS in 0.02s]
+00:10:58  32 of 41 PASS not_null_fct_order_items_order_date_key .......................... [PASS in 0.02s]
+00:10:58  35 of 41 START test not_null_fct_order_items_product_id ........................ [RUN]
+00:10:58  36 of 41 START test not_null_fct_order_items_quantity .......................... [RUN]
+00:10:58  33 of 41 PASS not_null_fct_order_items_order_id ................................ [PASS in 0.02s]
+00:10:58  37 of 41 START test relationships_fct_order_items_customer_id__customer_id__ref_dim_customers_  [RUN]
+00:10:58  35 of 41 PASS not_null_fct_order_items_product_id .............................. [PASS in 0.02s]
+00:10:58  34 of 41 PASS not_null_fct_order_items_order_item_key .......................... [PASS in 0.03s]
+00:10:58  38 of 41 START test relationships_fct_order_items_order_date_key__date_key__ref_dim_date_  [RUN]
+00:10:58  39 of 41 START test relationships_fct_order_items_product_id__product_id__ref_dim_products_  [RUN]
+00:10:58  36 of 41 PASS not_null_fct_order_items_quantity ................................ [PASS in 0.02s]
+00:10:58  40 of 41 START test relationships_fct_order_items_shipped_date_key__date_key__ref_dim_date_  [RUN]
+00:10:58  37 of 41 PASS relationships_fct_order_items_customer_id__customer_id__ref_dim_customers_  [PASS in 0.03s]
+00:10:58  41 of 41 START test unique_fct_order_items_order_item_key ...................... [RUN]
+00:10:58  39 of 41 PASS relationships_fct_order_items_product_id__product_id__ref_dim_products_  [PASS in 0.03s]
+00:10:58  38 of 41 PASS relationships_fct_order_items_order_date_key__date_key__ref_dim_date_  [PASS in 0.03s]
+00:10:58  40 of 41 PASS relationships_fct_order_items_shipped_date_key__date_key__ref_dim_date_  [PASS in 0.03s]
+00:10:58  41 of 41 PASS unique_fct_order_items_order_item_key ............................ [PASS in 0.02s]
+00:10:58  
+00:10:58  Finished running 4 table models, 29 data tests, 8 view models in 0 hours 0 minutes and 0.59 seconds (0.59s).
+00:10:58  
+00:10:58  Completed successfully
+00:10:58  
+00:10:58  Done. PASS=41 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=41

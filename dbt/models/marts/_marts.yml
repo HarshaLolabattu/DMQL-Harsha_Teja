@@ -1,0 +1,147 @@
+version: 2
+
+models:
+  - name: fct_order_items
+    description: >
+      Fact table. **Grain: one row per order line** (one product on one order, source key
+      order_id + product_id). Measures are additive across any dimension. Cancelled orders are
+      kept and flagged with is_cancelled so analysts choose whether to exclude them.
+    columns:
+      - name: order_item_key
+        description: "Primary key of the fact, 'order_id-product_id'."
+        data_tests: [unique, not_null]
+      - name: order_id
+        description: Degenerate dimension (order number); no separate order dimension is needed.
+        data_tests: [not_null]
+      - name: product_id
+        description: Foreign key to dim_products.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: product_id
+      - name: customer_id
+        description: Foreign key to dim_customers (taken from the order header).
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customers')
+                field: customer_id
+      - name: order_date_key
+        description: Foreign key to dim_date (YYYYMMDD) for the order date.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: shipped_date_key
+        description: Role-playing foreign key to dim_date for the ship date; NULL when not shipped.
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: order_date
+        description: Calendar date the order was placed (kept alongside order_date_key for convenience).
+      - name: shipped_date
+        description: Calendar date the order shipped; NULL when not shipped.
+      - name: order_status
+        description: Order status copied from the header (pending, paid, shipped, cancelled).
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['pending', 'paid', 'shipped', 'cancelled']
+      - name: is_cancelled
+        description: True when order_status = 'cancelled'.
+      - name: quantity
+        description: Units ordered on the line (measure, additive).
+        data_tests: [not_null]
+      - name: unit_price
+        description: Price per unit actually charged on this order (not the current list price).
+      - name: discount_pct
+        description: Line discount percentage, 0-100.
+      - name: gross_amount
+        description: quantity * unit_price, rounded to cents.
+      - name: discount_amount
+        description: gross_amount * discount_pct / 100, rounded to cents.
+      - name: net_amount
+        description: gross_amount - discount_amount. Revenue measure used in reports.
+        data_tests: [not_null]
+      - name: est_cost_amount
+        description: >
+          Estimated cost = quantity * cheapest current supplier cost. The source holds no
+          historical cost, so this is an estimate, not booked COGS.
+      - name: days_to_ship
+        description: shipped_date - order_date in days; NULL for unshipped orders. Non-additive.
+
+  - name: dim_customers
+    description: "Customer dimension. Grain: one row per customer."
+    columns:
+      - name: customer_id
+        description: Primary key (natural key from the source system).
+        data_tests: [unique, not_null]
+      - name: customer_name
+        description: Full name.
+      - name: customer_email
+        description: Lower-cased email, unique in the source.
+      - name: customer_city
+        description: City.
+      - name: customer_state
+        description: Two-letter US state code.
+      - name: customer_signup_date
+        description: Account creation date.
+
+  - name: dim_products
+    description: >
+      Product dimension. Grain: one row per product. Category attributes are denormalized in,
+      and supplier information is pre-aggregated (int_product_supplier_summary) so joining this
+      dimension never multiplies fact rows.
+    columns:
+      - name: product_id
+        description: Primary key.
+        data_tests: [unique, not_null]
+      - name: sku
+        description: Stock keeping unit, unique.
+      - name: product_name
+        description: Display name of the product.
+      - name: category_id
+        description: Category identifier from the source system.
+      - name: category_name
+        description: Category the product belongs to.
+        data_tests: [not_null]
+      - name: list_price
+        description: Current catalog price.
+      - name: is_discontinued
+        description: True if the product is no longer sold.
+      - name: supplier_count
+        description: Number of suppliers that can supply this product.
+      - name: preferred_supplier_id
+        description: Supplier with the lowest supply cost (ties broken by lead time, then id).
+      - name: preferred_supplier_name
+        description: Name of the preferred (cheapest) supplier.
+      - name: preferred_supplier_country
+        description: Country of the preferred supplier.
+      - name: preferred_supplier_lead_time_days
+        description: Lead time in days of the preferred (cheapest) supplier.
+      - name: min_supply_cost
+        description: Lowest supply cost across suppliers.
+      - name: min_lead_time_days
+        description: Fastest lead time across all suppliers of the product.
+      - name: max_lead_time_days
+        description: Slowest lead time across all suppliers of the product.
+      - name: avg_supply_cost
+        description: Average supply cost across suppliers.
+
+  - name: dim_date
+    description: "Calendar dimension. Grain: one row per day, whole months spanning all order/ship dates."
+    columns:
+      - name: date_key
+        description: Primary key, integer YYYYMMDD.
+        data_tests: [unique, not_null]
+      - name: date_day
+        description: The calendar date.
+      - name: month_start_date
+        description: First day of the month, used for monthly grouping.

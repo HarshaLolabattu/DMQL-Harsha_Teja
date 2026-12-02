@@ -1,0 +1,31 @@
+# Connection settings come from environment variables (same names as the Phase 1 .env).
+# Nothing secret is stored here.
+#
+#   dev : local Phase 1 database (default target)
+#   ci  : the throwaway PostgreSQL service container in GitHub Actions.
+#         Host, user and password are hard-coded to the container, and the
+#         database name comes from DBT_CI_ISOLATED_DB, which has no default and
+#         is set only by .github/workflows/ci.yml, so the ci target can never
+#         silently fall back to the live database.
+retail_analytics:
+  target: "{{ env_var('DBT_TARGET', 'dev') }}"
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('DB_HOST', 'localhost') }}"
+      port: "{{ env_var('DB_PORT', '5432') | int }}"
+      dbname: "{{ env_var('DB_NAME', 'dmql_phase1') }}"
+      user: "{{ env_var('DB_USER', 'postgres') }}"
+      password: "{{ env_var('DB_PASSWORD', '') }}"
+      schema: analytics
+      threads: 4
+
+    ci:
+      type: postgres
+      host: localhost
+      port: 5432
+      dbname: "{{ env_var('DBT_CI_ISOLATED_DB') }}"
+      user: "{{ env_var('DBT_CI_USER', 'postgres') }}"
+      password: "{{ env_var('DBT_CI_PASSWORD', 'postgres') }}"
+      schema: analytics
+      threads: 4

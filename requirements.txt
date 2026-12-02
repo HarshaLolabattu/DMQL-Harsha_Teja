@@ -1,4 +1,10 @@
+# Phase 1: ingestion
 pandas>=2.0.0
 sqlalchemy>=2.0.0
 psycopg2-binary>=2.9.0
 python-dotenv>=1.0.0
+
+# Phase 2: analytical model, tests, linting
+dbt-core==1.12.7
+dbt-postgres==1.11.0
+sqlfluff==4.5.0
