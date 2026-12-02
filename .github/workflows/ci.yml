@@ -1,0 +1,112 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# CI never targets the live database. Every database job starts its own empty
+# PostgreSQL 16 service container, loads schema.sql + a small fixture, and runs dbt
+# with the `ci` target (hard-wired to localhost:5432/$DBT_CI_ISOLATED_DB).
+# No database secrets are configured or used.
+
+env:
+  PYTHON_VERSION: "3.12"
+
+jobs:
+  lint-sql:
+    name: Lint plain SQL (SQLFluff)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: sqlfluff lint sql/
+        run: sqlfluff lint sql/ --format github-annotation-native
+
+  dbt-build:
+    name: dbt build on isolated fixture DB
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: dmql_ci
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PGHOST: localhost
+      PGPORT: "5432"
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      DBT_CI_ISOLATED_DB: dmql_ci
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ensure psql client
+        run: command -v psql || (sudo apt-get update && sudo apt-get install -y postgresql-client)
+      - name: Load valid fixture and run dbt build (models + all tests)
+        run: bash scripts/run_fixture_build.sh valid
+      - name: Generate dbt docs
+        working-directory: dbt
+        env:
+          DBT_TARGET: ci
+          DBT_PROFILES_DIR: .
+        run: dbt docs generate
+      - name: Upload dbt artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dbt-artifacts
+          path: |
+            dbt/target/run_results.json
+            dbt/target/manifest.json
+            dbt/target/catalog.json
+            dbt/target/index.html
+            dbt/logs/dbt.log
+
+  dbt-catches-invalid-fixture:
+    name: dbt tests catch a deliberately invalid fixture (expected failure)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: dmql_ci
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PGHOST: localhost
+      PGPORT: "5432"
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      DBT_CI_ISOLATED_DB: dmql_ci
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ensure psql client
+        run: command -v psql || (sudo apt-get update && sudo apt-get install -y postgresql-client)
+      # The script exits 0 only if dbt FAILS on ci/fixture_invalid.sql, then drops the DB.
+      - name: Apply invalid fixture and assert dbt tests fail
+        run: bash scripts/run_fixture_build.sh invalid

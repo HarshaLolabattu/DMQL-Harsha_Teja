@@ -1,3 +1,299 @@
+# DMQL Project: Retail Orders and Supplier Analytics
+
+| Phase | What it delivers | Jump to |
+|---|---|---|
+| Phase 2 | dbt star schema, data tests, CI, analytical SQL, EXPLAIN study | [Phase 2](#phase-2-analytical-sql-and-automated-quality) |
+| Phase 1 | 3NF schema, cleaning and idempotent ingestion | [Phase 1](#dmql-phase-1-relational-modeling-and-ingestion) |
+
+---
+
+# Phase 2: Analytical SQL and Automated Quality
+
+## Submission summary
+
+| Item | Location |
+|---|---|
+| Repository | https://github.com/HarshaLolabattu/DMQL-Harsha_Teja |
+| CI workflow runs | https://github.com/HarshaLolabattu/DMQL-Harsha_Teja/actions/workflows/ci.yml |
+| Star diagram | [`star_schema.svg`](star_schema.svg) (and Mermaid below) |
+| dbt project | [`dbt/`](dbt/) |
+| Test results (full data / CI fixture) | [`docs/evidence/full_data_dbt_build_pass.log`](docs/evidence/full_data_dbt_build_pass.log), [`docs/evidence/ci_fixture_dbt_build_pass.log`](docs/evidence/ci_fixture_dbt_build_pass.log) |
+| Deliberate-failure evidence | [`docs/evidence/deliberate_failure_dbt_build.log`](docs/evidence/deliberate_failure_dbt_build.log) and CI job `dbt-catches-invalid-fixture` |
+| Three analytical queries and outputs | [`sql/`](sql/), [`docs/results/`](docs/results/) |
+| Performance note and linked plans | [`docs/performance_note.md`](docs/performance_note.md), [`docs/plans/`](docs/plans/) |
+
+## Repository layout (Phase 2 additions)
+
+```text
+dbt/                      dbt project (profile: retail_analytics)
+  models/staging/         _sources.yml + 7 staging views + docs/tests
+  models/intermediate/    int_product_supplier_summary (collapses M:N supplier bridge)
+  models/marts/           fct_order_items, dim_customers, dim_products, dim_date
+  tests/                  5 singular SQL tests
+  macros/                 generate_schema_name (schemas "staging" and "marts")
+  profiles.yml            dev target (.env) and ci target (isolated container only)
+ci/fixture.sql            small valid fixture (14 order lines) used by CI
+ci/fixture_invalid.sql    deliberately invalid changes that dbt must catch
+sql/                      three analytical queries (linted by SQLFluff)
+sql/explain/              index DDL used in the EXPLAIN comparison
+scripts/run_fixture_build.sh   reproduces CI locally (valid | invalid)
+scripts/explain_benchmark.py   reproduces the plan and timing comparison
+.github/workflows/ci.yml  CI: lint, dbt build on fixture, expected-failure job
+docs/                     performance note, plans, query results, evidence logs
+star_schema.svg           star diagram
+```
+
+## 1. Analytical model (dbt)
+
+**Layers:**
+1. **Sources** (`public.*`): the seven Phase 1 tables, declared in `models/staging/_sources.yml`. dbt never writes to `public`.
+2. **Staging** (`staging.*`, views): one model per source table. These standardize names and types: `full_name` becomes `customer_name`, `created_at` becomes `customer_signup_date`, and `products.unit_price` becomes `list_price` so it can't be confused with the price charged on an order. Values are trimmed and lower- or upper-cased, and `stg_order_items` adds a single-column `order_item_key`.
+3. **Intermediate** (`staging.int_product_supplier_summary`, view): one row per product, with supplier count, cheapest and average supply cost, lead times, and the preferred (cheapest) supplier, picked with `row_number()`.
+4. **Marts** (`marts.*`, tables): one fact table and three dimensions.
+
+### Star schema
+
+![Star schema](star_schema.svg)
+
+```mermaid
+erDiagram
+    dim_customers ||--o{ fct_order_items : "customer_id"
+    dim_products  ||--o{ fct_order_items : "product_id"
+    dim_date      ||--o{ fct_order_items : "order_date_key"
+    dim_date      |o--o{ fct_order_items : "shipped_date_key (role-playing, nullable)"
+
+    fct_order_items {
+        text order_item_key PK "order_id-product_id"
+        int order_id "degenerate dimension"
+        int product_id FK
+        int customer_id FK
+        int order_date_key FK
+        int shipped_date_key FK "NULL if not shipped"
+        text order_status
+        bool is_cancelled
+        int quantity "measure"
+        numeric gross_amount "measure"
+        numeric discount_amount "measure"
+        numeric net_amount "measure"
+        numeric est_cost_amount "measure"
+        int days_to_ship "non-additive"
+    }
+    dim_customers {
+        int customer_id PK
+        text customer_name
+        text customer_email
+        text customer_city
+        char customer_state
+        date customer_signup_date
+    }
+    dim_products {
+        int product_id PK
+        text sku
+        text product_name
+        text category_name "denormalized from categories"
+        numeric list_price
+        bool is_discontinued
+        int supplier_count "pre-aggregated"
+        int preferred_supplier_id
+        numeric min_supply_cost
+        int preferred_supplier_lead_time_days
+    }
+    dim_date {
+        int date_key PK "YYYYMMDD"
+        date date_day
+        date month_start_date
+        int year_number
+        int quarter_number
+        bool is_weekend
+    }
+```
+
+### Grain, measures and join paths
+
+- **Fact grain:** one row in `marts.fct_order_items` per **order line**, meaning one product on one order (source key `order_id, product_id`). Full load: 1,000 rows; CI fixture: 14.
+- **Measures:**
+
+  | Measure | Definition |
+  |---|---|
+  | `quantity` | units on the line |
+  | `gross_amount` | `quantity * unit_price` (the price charged on the order) |
+  | `discount_amount` | `gross_amount * discount_pct / 100` |
+  | `net_amount` | `gross_amount - discount_amount` (the revenue measure) |
+  | `est_cost_amount` | `quantity * cheapest current supply cost` (an estimate; the source has no historical cost) |
+  | `days_to_ship` | `shipped_date - order_date` (non-additive; average it, don't sum it) |
+
+  Money values are rounded to cents per line.
+- **Dimensions:**
+  - `dim_customers`: one row per customer.
+  - `dim_products`: one row per product, with the category denormalized in and the supplier summary attached.
+  - `dim_date`: one row per day, whole months covering every order and ship date. It is role-playing: used once for order date and once for ship date.
+  - `order_id` and `order_status` stay on the fact as degenerate attributes, because orders have no attributes beyond the customer and dates.
+- **Join paths (all many-to-one):**
+  - `fct.customer_id = dim_customers.customer_id`
+  - `fct.product_id = dim_products.product_id`
+  - `fct.order_date_key = dim_date.date_key`
+  - `fct.shipped_date_key = dim_date.date_key`
+- **Fanout and double counting:**
+  - The only many-to-many in the source is products <-> suppliers, and every product has 2 suppliers in the data. Joining `product_suppliers` straight to order lines would duplicate every line and double revenue. Instead, `int_product_supplier_summary` collapses it to one row per product, which `dim_products` then joins 1:1.
+  - Order-level metrics (orders per customer, average order value) are computed by first aggregating lines to order grain in a CTE (see Q2). They are never computed by averaging lines.
+  - These rules are enforced by tests:
+    - unique keys on every dimension and on `int_product_supplier_summary.product_id`;
+    - relationship tests on every foreign key;
+    - `assert_fct_no_fanout_or_loss`, which requires fact row count and total units to equal the source `order_items`.
+- **Reconciliation with Phase 1:** the fact has 1,000 rows, 2,530 units and $116,859.23 gross revenue, all matching `verify.py` exactly. Net revenue is $115,057.90 against Phase 1's $115,058.05. The $0.15 gap is because the fact rounds each line's discount to cents, while `verify.py` summed unrounded values.
+
+## 2. Tests and documentation
+
+`dbt build` runs **29 configured data tests** (each generic test or singular SQL file counts once) plus 12 models. The full list is in [`docs/evidence/dbt_test_list.txt`](docs/evidence/dbt_test_list.txt).
+
+| # | Purpose | Test(s) | Model |
+|---|---|---|---|
+| 1 | Key uniqueness | `unique` on `order_item_key`, `customer_id`, `product_id`, `date_key`, `int_product_supplier_summary.product_id`, `stg_categories.category_id` | fact, dims, staging |
+| 2 | Non-nullness | `not_null` on the fact key, `order_id`, all three non-null FKs, `quantity`, `net_amount`; on every dimension PK; on `dim_products.category_name`, `int_product_supplier_summary.product_id`, `stg_categories.category_id` | fact, dims, staging |
+| 3 | Relationships | `relationships`: `customer_id` -> `dim_customers`, `product_id` -> `dim_products`, `order_date_key` and `shipped_date_key` -> `dim_date` | fact |
+| 4 | Business rule: valid status | `accepted_values` on `order_status` (`pending`, `paid`, `shipped`, `cancelled`) | fact |
+| 5 | Business rule: positive margin | `assert_supply_cost_below_list_price`: no supplier may cost us as much as our list price. This spans two tables, so no CHECK constraint can express it. | staging |
+| 6 | Business rule: order after signup | `assert_orders_not_before_customer_signup` | fact / dim_customers |
+| 7 | Business rule: amounts consistent | `assert_net_amount_consistent`: `0 <= net <= gross` and `gross - discount = net` | fact |
+| 8 | **Expected nonzero fact-row count** | `assert_fct_order_items_expected_row_count`: fails if the count is 0 or differs from `var('expected_fct_order_items_rows')`. The default is 1000 (full load); CI passes 14 for the fixture. | fact |
+| 9 | Fanout / no lost rows | `assert_fct_no_fanout_or_loss`: fact rows and units equal source `order_items` | fact vs source |
+
+**Results:**
+- Full data: `PASS=41 WARN=0 ERROR=0` ([log](docs/evidence/full_data_dbt_build_pass.log)).
+- CI fixture: `PASS=41` ([log](docs/evidence/ci_fixture_dbt_build_pass.log)).
+
+**Deliberate failure.** [`ci/fixture_invalid.sql`](ci/fixture_invalid.sql) is applied on top of the valid fixture. It makes two changes that still satisfy every PostgreSQL constraint:
+1. It sets supplier 1's cost for the USB-C Hub to $39.00, above its $34.50 list price.
+2. It moves order 1005 to 2025-06-15, before customer 4 signed up on 2025-06-30.
+
+`dbt test` then reports ([log](docs/evidence/deliberate_failure_dbt_build.log)):
+
+```text
+5 of 29 FAIL 2 assert_orders_not_before_customer_signup ... [FAIL 2]
+6 of 29 FAIL 1 assert_supply_cost_below_list_price ........ [FAIL 1]
+Done. PASS=27 WARN=0 ERROR=2 SKIP=0 TOTAL=29
+```
+
+The row-count and fanout tests still pass, because the changes alter no row counts.
+
+The invalid data only ever exists in the throwaway `dmql_ci` database. The script drops it afterwards, and the live database and the submitted fixture contain valid data only. CI repeats this check on every run in the separate `dbt-catches-invalid-fixture` job, which succeeds only if dbt fails.
+
+**Documentation.** Every source, staging, intermediate and mart model is described in YAML, along with every fact column and every key and important dimension column. Run `dbt docs generate && dbt docs serve` to browse it with the lineage graph. CI also generates the docs and uploads them as the `dbt-artifacts` artifact.
+
+## 3. Continuous integration
+
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on **pull requests to `main`** and **pushes to `main`** (plus manual dispatch). It has three jobs:
+
+| Job | What it does |
+|---|---|
+| `lint-sql` | `sqlfluff lint sql/` (PostgreSQL dialect, raw templater, config in [`.sqlfluff`](.sqlfluff)) |
+| `dbt-build` | Starts an empty `postgres:16` service container, applies `schema.sql`, loads `ci/fixture.sql`, then runs `dbt debug`, `dbt build --vars '{expected_fct_order_items_rows: 14}'` and `dbt docs generate` |
+| `dbt-catches-invalid-fixture` | Same isolated setup plus `ci/fixture_invalid.sql`; passes only if dbt tests fail |
+
+**CI never targets the live database:**
+- No database secrets exist in the workflow.
+- The dbt `ci` target is hard-wired to `localhost:5432` inside the runner, and its database name comes from `DBT_CI_ISOLATED_DB`. That variable has no default and is set only by the workflow; without it, dbt stops with `Env var required but not provided`.
+- `scripts/run_fixture_build.sh` also refuses to run if the fixture database name equals the live `DB_NAME`.
+
+## 4. Analytical SQL
+
+All three queries read the marts. Each file's header comment states the question and how its measures are defined. Outputs on the full data are in [`docs/results/`](docs/results/). Across the set they use joins, aggregation, CTEs and window functions (`LAG`, `SUM OVER`, `RANK`, `DENSE_RANK`).
+
+| Query | Question | Techniques |
+|---|---|---|
+| [Q1](sql/q1_monthly_category_revenue.sql) | How does net revenue per category change month over month, and what share of each month does each category take? | 2 joins, aggregation, 2 CTEs, `SUM() OVER (PARTITION BY month)`, `LAG()` |
+| [Q2](sql/q2_customer_value_ranking.sql) | Who are the most valuable customers overall and within their state? | 3 CTEs (line -> order -> customer grain), join, `RANK()` (x2), `SUM() OVER ()` |
+| [Q3](sql/q3_product_margin_by_category.sql) | Which products earn the most estimated margin in each category, and how fast can their preferred supplier restock? | join, aggregation, 2 CTEs, `DENSE_RANK()` top 3 per category |
+
+All three exclude cancelled orders (`where not is_cancelled`).
+
+**Interpretation:**
+
+- **Q1 (36 rows: 6 categories x 6 months)**
+  - Electronics is the largest category in every month. Its monthly revenue share peaks in August at 39.0% ($6,427.94, +60.3% over July), while total revenue peaks slightly higher in September at $6,461.24 (+0.5% MoM, 34.0% share).
+  - In October Electronics fell 50.9% and Health & Personal Care rose 64.2% to second place. November recovered across most categories (Outdoor & Sports +72.5%).
+  - Every category falls sharply in December, but only because the data ends on 2025-12-14. December is a partial month, so its MoM change is not a real decline.
+- **Q2 (top 15)**
+  - 125 of 150 customers have non-cancelled revenue, and the top 15 account for 26.9% of it.
+  - The leader, customer 71 in Oregon, spent $2,251.99 over 3 orders, an average order value of $750.66.
+  - Average order value comes from the order-level CTE. Averaging lines directly would understate it, because multi-line orders would count several times.
+  - `rank_in_state` shows that several states (OR, MN, TX, GA) place two or three customers in the overall top 15.
+  - Some customer names repeat (synthetic data), so `customer_id` is the identifier.
+- **Q3 (top 3 per category, 18 rows)**
+  - The 27-inch Monitor ($3,337.50) and the Ergonomic Desk Chair ($3,223.80) have the highest estimated margin.
+  - Estimated margin % only ranges from 42.8% to 45.0%. In this dataset every cheapest supply cost is about 45% below list price (rounded to cents, 44.96%-45.04%), so the ranking is driven by sales volume, and the small differences in % come from the 10% line discounts.
+  - Costs are current supplier costs, not historical, so margin is an estimate.
+
+These queries are written to serve as the data layer for the application in later phases.
+
+## 5. Query performance
+
+See the **[performance note](docs/performance_note.md)** (about 1.5 pages, with links to every plan).
+
+**Summary:**
+- I investigated Q2 with `EXPLAIN (ANALYZE, BUFFERS)` after running `VACUUM ANALYZE`.
+- The fact table is 15 pages (120 kB), and the planner's Seq Scan is the correct plan.
+- A justified partial covering index (`customer_id, order_id, order_date INCLUDE net_amount WHERE NOT is_cancelled`) was:
+  - **rejected by the planner** (cost 35.49 against 25.00);
+  - when forced, it read 6 pages instead of 15, with 0 heap fetches.
+- Median of 5 runs:
+
+  | Version | Median ms |
+  |---|---:|
+  | A: no index | 0.601 |
+  | B: index available | 0.624 |
+  | C: index forced | 0.560 |
+
+  The differences are within noise (less than A's run-to-run spread). Results are identical across all versions.
+- A cold cache right after restarting PostgreSQL took 7.20 ms vs 0.60 ms on the warm second run (roughly 12x slower), showing that caching dominates at this scale.
+- Conclusion: no index was added to the model. Caching and data size matter more than access path at this scale.
+
+## 6. How to reproduce (evaluator steps)
+
+```bash
+# 0. Python environment (Phase 1 + dbt + SQLFluff)
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+
+# 1. Phase 1 database (see Phase 1 section): .env, createdb, schema.sql, ingest.py
+cp .env.example .env          # fill DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD
+createdb dmql_phase1
+psql -d dmql_phase1 -f schema.sql
+python ingest.py
+
+# 2. dbt: debug, build (models + 29 tests), docs
+cd dbt
+set -a; source ../.env; set +a     # dbt reads the same DB_* variables
+export DBT_PROFILES_DIR="$PWD"
+dbt debug
+dbt build                           # expects PASS=41
+dbt docs generate && dbt docs serve # optional: browse docs + lineage
+cd ..
+
+# 3. Analytical queries and lint
+psql -d dmql_phase1 -f sql/q1_monthly_category_revenue.sql
+psql -d dmql_phase1 -f sql/q2_customer_value_ranking.sql
+psql -d dmql_phase1 -f sql/q3_product_margin_by_category.sql
+sqlfluff lint sql/
+
+# 4. Plan comparison (writes docs/plans/*, drops the index afterwards)
+python scripts/explain_benchmark.py --runs 5
+
+# 5. Reproduce CI locally against a THROWAWAY database (never the live one)
+#    PG* variables must point at a server where you may create/drop dmql_ci.
+PGUSER=postgres PGPASSWORD=postgres scripts/run_fixture_build.sh          # valid: PASS=41
+PGUSER=postgres PGPASSWORD=postgres scripts/run_fixture_build.sh invalid  # must FAIL 2 tests
+```
+
+Rerunning is safe:
+- `ingest.py` upserts.
+- dbt rebuilds views and tables from the sources on every `dbt build`.
+- The fixture script drops and recreates `dmql_ci` each time.
+
+Tested with PostgreSQL 14 (local) and PostgreSQL 16 (CI), Python 3.12/3.13, dbt-core 1.12.7, dbt-postgres 1.11.0 and SQLFluff 4.5.0.
+
+---
+
 # DMQL Phase 1: Relational Modeling and Ingestion
 
 ## 1. Domain and Source Subset

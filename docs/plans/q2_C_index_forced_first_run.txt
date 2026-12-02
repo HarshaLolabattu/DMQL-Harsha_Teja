@@ -1,0 +1,48 @@
+Sort  (cost=10000000094.01..10000000094.14 rows=50 width=150) (actual time=0.580..0.580 rows=15 loops=1)
+  Sort Key: ranked.overall_rank, ranked.customer_id
+  Sort Method: quicksort  Memory: 27kB
+  Buffers: shared hit=3 read=5
+  ->  Subquery Scan on ranked  (cost=10000000085.10..10000000092.60 rows=50 width=150) (actual time=0.528..0.577 rows=15 loops=1)
+        Filter: (ranked.overall_rank <= 15)
+        Rows Removed by Filter: 110
+        Buffers: shared hit=3 read=5
+        ->  WindowAgg  (cost=10000000085.10..10000000090.73 rows=150 width=150) (actual time=0.528..0.573 rows=125 loops=1)
+              Buffers: shared hit=3 read=5
+              ->  WindowAgg  (cost=10000000085.10..10000000087.73 rows=150 width=118) (actual time=0.456..0.500 rows=125 loops=1)
+                    Buffers: shared hit=3 read=5
+                    ->  Sort  (cost=10000000085.10..10000000085.48 rows=150 width=110) (actual time=0.455..0.458 rows=125 loops=1)
+                          Sort Key: t.lifetime_net_revenue DESC
+                          Sort Method: quicksort  Memory: 42kB
+                          Buffers: shared hit=3 read=5
+                          ->  WindowAgg  (cost=10000000076.68..10000000079.68 rows=150 width=110) (actual time=0.390..0.435 rows=125 loops=1)
+                                Buffers: shared hit=3 read=5
+                                ->  Sort  (cost=10000000076.68..10000000077.06 rows=150 width=102) (actual time=0.389..0.391 rows=125 loops=1)
+                                      Sort Key: c.customer_state, t.lifetime_net_revenue DESC
+                                      Sort Method: quicksort  Memory: 42kB
+                                      Buffers: shared hit=3 read=5
+                                      ->  Hash Join  (cost=10000000067.35..10000000071.26 rows=150 width=102) (actual time=0.327..0.347 rows=125 loops=1)
+                                            Hash Cond: (c.customer_id = t.customer_id)
+                                            Buffers: shared hit=3 read=5
+                                            ->  Seq Scan on dim_customers c  (cost=10000000000.00..10000000003.50 rows=150 width=22) (actual time=0.001..0.005 rows=150 loops=1)
+                                                  Buffers: shared hit=2
+                                            ->  Hash  (cost=64.85..64.85 rows=200 width=84) (actual time=0.325..0.325 rows=125 loops=1)
+                                                  Buckets: 1024  Batches: 1  Memory Usage: 17kB
+                                                  Buffers: shared hit=1 read=5
+                                                  ->  Subquery Scan on t  (cost=59.35..64.85 rows=200 width=84) (actual time=0.276..0.314 rows=125 loops=1)
+                                                        Buffers: shared hit=1 read=5
+                                                        ->  HashAggregate  (cost=59.35..62.85 rows=200 width=84) (actual time=0.276..0.308 rows=125 loops=1)
+                                                              Group Key: f.customer_id
+                                                              Batches: 1  Memory Usage: 96kB
+                                                              Buffers: shared hit=1 read=5
+                                                              ->  HashAggregate  (cost=42.97..48.82 rows=468 width=44) (actual time=0.172..0.224 rows=416 loops=1)
+                                                                    Group Key: f.order_id, f.customer_id, f.order_date
+                                                                    Batches: 1  Memory Usage: 297kB
+                                                                    Buffers: shared hit=1 read=5
+                                                                    ->  Index Only Scan using fct_oi_nc_customer_order_idx on fct_order_items f  (cost=0.28..35.49 rows=748 width=18) (actual time=0.018..0.061 rows=748 loops=1)
+                                                                          Heap Fetches: 0
+                                                                          Buffers: shared hit=1 read=5
+Settings: enable_seqscan = 'off', jit = 'off'
+Planning:
+  Buffers: shared hit=1
+Planning Time: 0.063 ms
+Execution Time: 0.612 ms
