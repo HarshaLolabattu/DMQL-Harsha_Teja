@@ -30,6 +30,7 @@ An end-to-end retail order and supplier analytics project built on PostgreSQL. I
 | Live screenshots | [`docs/screenshots/dashboard_overview.png`](docs/screenshots/dashboard_overview.png), [`docs/screenshots/dashboard_filtered.png`](docs/screenshots/dashboard_filtered.png) |
 | CI workflow | https://github.com/HarshaLolabattu/DMQL-Harsha_Teja/actions/workflows/ci.yml |
 | Team walkthrough video (6-8 min) | `[Add walkthrough video link on submission]` |
+| Contributions & integration notes | [`docs/contributions.md`](docs/contributions.md) |
 | Final tag | `v1.0-final` (see [Final freeze checklist](#final-freeze-checklist)) |
 
 ## Data sources and terms
@@ -149,6 +150,8 @@ cd ..
 - **Cold starts:** Render Free web services sleep after 15 minutes with no HTTP traffic. The first request wakes the container and opens a fresh TLS connection pool (`30-60 s`), after which requests return quickly and hit the 5-minute `@st.cache_data` cache when filters repeat.
 
 ## Team roles and contributions record
+
+See [`docs/contributions.md`](docs/contributions.md) for the full artifact mapping, pull request reviews, direct-merge notes, and weekly integration log.
 
 | Team member | GitHub account | Contributions |
 |---|---|---|
