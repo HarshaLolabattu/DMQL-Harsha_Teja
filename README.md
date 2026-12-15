@@ -1,9 +1,172 @@
 # DMQL Project: Retail Orders and Supplier Analytics
 
+An end-to-end retail order and supplier analytics project built on PostgreSQL. It cleans and loads raw CSV exports into a normalized 3NF schema (Phase 1), transforms and tests them into a dbt star schema (Phase 2), and serves interactive analytical results through a read-only Streamlit dashboard ready for Render Free deployment (Phase 3).
+
 | Phase | What it delivers | Jump to |
 |---|---|---|
+| Phase 3 | Read-only PostgreSQL role, Streamlit dashboard, Render deployment, tests | [Phase 3](#phase-3-application-and-delivery) |
 | Phase 2 | dbt star schema, data tests, CI, analytical SQL, EXPLAIN study | [Phase 2](#phase-2-analytical-sql-and-automated-quality) |
 | Phase 1 | 3NF schema, cleaning and idempotent ingestion | [Phase 1](#dmql-phase-1-relational-modeling-and-ingestion) |
+
+---
+
+# Phase 3: Application and Delivery
+
+## Goal and submission summary
+
+**Goal:** Deliver one small, reproducible web application backed directly by our PostgreSQL analytical mart (`marts.*`), answering two core retail domain questions with interactive SQL filters, least-privilege database security, TLS, and hosted deployment support.
+
+| Item | Location / Value |
+|---|---|
+| Repository | https://github.com/HarshaLolabattu/DMQL-Harsha_Teja |
+| Hosted application URL | `[Add Render Free URL after deploy]` (local contingency below) |
+| Architecture diagram | [`architecture.svg`](architecture.svg) (and Mermaid below) |
+| Operational schema (3NF) | [`schema.sql`](schema.sql) and [`erd.svg`](erd.svg) |
+| Analytical schema (Star) | [`dbt/models/marts/`](dbt/models/marts/) and [`star_schema.svg`](star_schema.svg) |
+| Dashboard code | [`app/dashboard.py`](app/dashboard.py), [`app/queries.py`](app/queries.py), [`app/db.py`](app/db.py) |
+| Read-only DB role setup | [`sql/roles/setup_readonly_role.sql`](sql/roles/setup_readonly_role.sql), [`scripts/setup_readonly_role.py`](scripts/setup_readonly_role.py) |
+| Security & query tests | [`tests/test_app_db.py`](tests/test_app_db.py) |
+| Render deployment config | [`render.yaml`](render.yaml), [`requirements-app.txt`](requirements-app.txt) |
+| Live screenshots | [`docs/screenshots/dashboard_overview.png`](docs/screenshots/dashboard_overview.png), [`docs/screenshots/dashboard_filtered.png`](docs/screenshots/dashboard_filtered.png) |
+| CI workflow | https://github.com/HarshaLolabattu/DMQL-Harsha_Teja/actions/workflows/ci.yml |
+| Team walkthrough video (6-8 min) | `[Add walkthrough video link on submission]` |
+| Final tag | `v1.0-final` (see [Final freeze checklist](#final-freeze-checklist)) |
+
+## Data sources and terms
+
+- **Input files:** [`data/orders_export.csv`](data/orders_export.csv) (1,007 raw rows; 1,000 valid order lines across 500 orders and 150 customers) and [`data/supplier_catalog.csv`](data/supplier_catalog.csv) (124 raw rows; 120 valid product-supplier links across 60 products and 12 suppliers).
+- **Period covered:** July 1, 2025 through December 14, 2025 (December 2025 is a partial 14-day month).
+- **Terms of use:** Synthetic retail dataset created for coursework; no personally identifiable real customer or supplier records are included.
+
+## Architecture
+
+![Architecture](architecture.svg)
+
+```mermaid
+flowchart LR
+    CSV["Raw CSVs (data/)"] -->|"ingest.py (DB_*)"| PUB["PostgreSQL public (3NF)"]
+    PUB -->|"dbt build (DB_*)"| STG["PostgreSQL staging (Views)"]
+    STG -->|"dbt marts"| MARTS["PostgreSQL marts (Star Schema)"]
+    MARTS -->|"TLS + analytics_reader (SELECT only)"| APP["Streamlit App (app/dashboard.py)"]
+    APP -->|"0.0.0.0:$PORT"| WEB["Render Free / Local Browser"]
+```
+
+### Security, connections, and caching
+
+- **Separate credentials:** Phase 1 ingestion (`ingest.py`) and Phase 2 modeling (`dbt`) use owner/loader environment variables (`DB_HOST`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`). The Phase 3 web app reads only `APP_DATABASE_URL` or `APP_DB_*` and never falls back to `DB_*`.
+- **Read-only database role:** [`scripts/setup_readonly_role.py`](scripts/setup_readonly_role.py) creates `analytics_reader` (`NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT`) and runs [`sql/roles/setup_readonly_role.sql`](sql/roles/setup_readonly_role.sql). It grants `USAGE` on `marts` and `SELECT` only on the three tables the app queries (`marts.fct_order_items`, `marts.dim_date`, `marts.dim_products`), while denying access to `marts.dim_customers`, `public.*`, and `staging.*`. Connections also set `default_transaction_read_only=on` and a `10000 ms` `statement_timeout`.
+- **TLS enforcement:** Remote connections default to `APP_DB_SSLMODE=require` and reject `disable` or `allow`. Local development on `localhost` may use `APP_DB_SSLMODE=prefer`.
+- **Bound parameters & safe errors:** All SQL in [`app/queries.py`](app/queries.py) uses validated inputs and SQLAlchemy bound parameters (`:start_date`, `:end_date`, `any(:categories)`, `any(:statuses)`, `:top_n`). [`app/db.py`](app/db.py) uses a small connection pool (`pool_size=3`, `max_overflow=2`, `pool_pre_ping=True`, `pool_recycle=300`) and translates database exceptions into plain messages without leaking passwords, URLs, SQL text, or stack traces (`.streamlit/config.toml` sets `showErrorDetails = false`).
+- **Cache behavior:** `get_engine()` uses `@st.cache_resource` to reuse the SQLAlchemy engine across reruns. All four query helpers (`load_filter_options`, `load_kpi_summary`, `load_monthly_revenue`, `load_product_margin`) use `@st.cache_data(ttl=300)` keyed by the active filter values (`start_date`, `end_date`, `categories`, `statuses`, `top_n`). Changing any sidebar filter executes a fresh parameterized query against PostgreSQL when that filter combination is not yet cached, and clicking **Clear cache & refresh** clears `@st.cache_data` immediately.
+
+## Both schemas at a glance
+
+- **Phase 1 operational schema (`public.*`, [`erd.svg`](erd.svg)):** Seven 3NF tables (`categories`, `customers`, `suppliers`, `products`, `product_suppliers`, `orders`, `order_items`) enforcing keys, check constraints, and referential integrity.
+- **Phase 2 analytical schema (`marts.*`, [`star_schema.svg`](star_schema.svg)):** Star schema with one line-grain fact table (`fct_order_items`, 1,000 rows) and three dimensions (`dim_customers` 150 rows, `dim_products` 60 rows with supplier summary pre-aggregated 1:1, and `dim_date` 184 calendar days). All dashboard queries run only against `marts.*`.
+
+## Dashboard features and screenshots
+
+The Streamlit app ([`app/dashboard.py`](app/dashboard.py)) answers two domain questions with four Altair visualizations and live sidebar SQL filters (`Order date range`, `Exclude partial month (Dec 2025)` toggle, `Product categories`, `Order status`, and `Top products per category` slider):
+
+1. **Monthly Category Revenue and Share of Month:** Line chart of monthly net revenue (`$`) by category and stacked bar chart of monthly revenue share (`%`), with month-over-month change tooltips and expandable data table.
+2. **Top Product Margin and Preferred Supplier Restock Lead Time:** Horizontal bar chart of top-ranked products per category by estimated gross margin (`$`) and scatter plot of estimated margin (`$`) vs. preferred supplier lead time (`days`), sized by units sold.
+
+### Default full-period view (Jul 1 - Dec 14, 2025, 6 of 6 categories, non-cancelled)
+
+![Dashboard overview](docs/screenshots/dashboard_overview.png)
+
+### Filtered view (partial Dec 2025 excluded, 3 of 6 categories)
+
+![Dashboard filtered](docs/screenshots/dashboard_filtered.png)
+
+## Key analytical findings
+
+Using the default non-cancelled filter (`pending`, `paid`, `shipped`, Jul 1 - Dec 14, 2025):
+
+- **Overall scale:** 416 non-cancelled orders and 1,880 units sold generated **$87,896.65** in net revenue and **$38,820.82** in estimated gross margin (**44.2%**).
+- **Question 1 - Monthly revenue & category share:** Electronics leads every month, peaking in August at **39.0%** monthly share ($6,427.94, +60.3% over July) and reaching its highest monthly revenue in September ($6,461.24, 34.0% share). In October, Electronics fell 50.9% while Health & Personal Care rose 64.2% to $2,663.71 (second place). Excluding the partial December window (Jul-Nov across Electronics, Office Supplies, and Outdoor & Sports) yields **$48,932.23** net revenue across 250 orders and 869 units.
+- **Question 2 - Product margin & supplier restock lead time:** **27-inch Monitor** ($3,337.50 estimated margin, 7-day lead time from Apex Tech Distributors) and **Ergonomic Desk Chair** ($3,223.80, 4-day lead time from Metro Office Wholesale) earn the highest estimated gross margin. High-margin items like **Air Fryer 4Qt** ($907.20) and **Monitor Arm** ($702.00) carry longer 12-day preferred-supplier lead times, flagging higher restock lead-time exposure.
+
+## Limitations
+
+- **Synthetic dataset:** Orders and supplier costs are synthetic coursework data; results illustrate modeling and query patterns rather than real retail behavior.
+- **Partial final month:** December 2025 ends on December 14 (14 days), so raw December totals look artificially low unless the **Exclude partial month (Dec 2025)** filter is checked.
+- **Estimated cost only:** The source catalog has no historical per-order wholesale cost, so `est_cost_amount` multiplies line quantity by the cheapest current supplier cost in `dim_products`.
+- **Small data volume & free-tier hosting:** At 1,000 fact rows, PostgreSQL sequential scans finish in under a millisecond; Render Free web services spin down after 15 minutes of inactivity, adding a 30-60 second cold start on the first visit.
+
+## Dependencies
+
+- **Python:** 3.12 / 3.13 / 3.14
+- **PostgreSQL:** 14 (local) and 16 (CI / hosted)
+- **Full toolchain ([`requirements.txt`](requirements.txt)):** `pandas>=2.0.0`, `sqlalchemy>=2.0.0`, `psycopg2-binary>=2.9.0`, `python-dotenv>=1.0.0`, `dbt-core==1.12.7`, `dbt-postgres==1.11.0`, `sqlfluff==4.5.0`, `streamlit>=1.50.0`, `altair>=5.0.0`, `pytest>=8.0.0`
+- **App runtime only ([`requirements-app.txt`](requirements-app.txt)):** lightweight subset installed on Render (`streamlit`, `altair`, `pandas`, `sqlalchemy`, `psycopg2-binary`, `python-dotenv`).
+
+## Setup, run, and test commands (local reproduction / contingency)
+
+These steps reproduce the entire stack locally from an empty database and serve as the documented local contingency if hosted services are asleep or unavailable:
+
+```bash
+# 1. Create virtual environment and install dependencies
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+
+# 2. Configure environment variables (.env is gitignored)
+cp .env.example .env
+# Fill DB_* (loader/dbt owner) and APP_DB_* (analytics_reader + APP_DB_SSLMODE=prefer for localhost)
+
+# 3. Create database, apply Phase 1 schema, and run idempotent ingestion
+createdb dmql_phase1
+psql -d dmql_phase1 -f schema.sql
+.venv/bin/python ingest.py
+.venv/bin/python verify.py
+
+# 4. Build Phase 2 dbt star schema and run all 29 dbt tests
+cd dbt
+set -a; source ../.env; set +a
+export DBT_PROFILES_DIR="$PWD"
+../.venv/bin/dbt build
+cd ..
+
+# 5. Create/update the least-privilege read-only role
+.venv/bin/python scripts/setup_readonly_role.py
+
+# 6. Run SQL lint and Phase 3 security/query tests
+.venv/bin/sqlfluff lint sql/
+.venv/bin/pytest tests/test_app_db.py -v
+
+# 7. Launch the Streamlit dashboard locally
+.venv/bin/streamlit run app/dashboard.py
+```
+
+## Deployment on Render Free and cold starts
+
+[`render.yaml`](render.yaml) configures a Python web service on Render Free:
+
+- **Build command:** `pip install -r requirements-app.txt`
+- **Start command:** `streamlit run app/dashboard.py --server.address=0.0.0.0 --server.port=$PORT --server.headless=true`
+- **Health check:** `/_stcore/health`
+- **Hosted database setup:** Provision a hosted PostgreSQL database (Render Postgres or Neon), load Phase 1 + Phase 2 + `analytics_reader` using [`scripts/bootstrap_hosted_db.sh`](scripts/bootstrap_hosted_db.sh) with admin `DB_*` credentials, then set `APP_DATABASE_URL` (the `analytics_reader` connection URL) and `APP_DB_SSLMODE=require` in Render's environment variables.
+- **Cold starts:** Render Free web services sleep after 15 minutes with no HTTP traffic. The first request wakes the container and opens a fresh TLS connection pool (`30-60 s`), after which requests return quickly and hit the 5-minute `@st.cache_data` cache when filters repeat.
+
+## Team roles and contributions record
+
+| Team member | GitHub account | Contributions |
+|---|---|---|
+| Harsha | `HarshaLolabattu` | Phase 1 schema/ingestion/verification; Phase 2 analytical SQL queries (`sql/`), `EXPLAIN` performance study, GitHub Actions CI; Phase 3 Streamlit dashboard (`app/dashboard.py`), Render config (`render.yaml`, `requirements-app.txt`), `architecture.svg`, screenshots, and final README |
+| Teja | `Teja-Kokku-25` | Phase 2 dbt star schema (`dbt/`), data quality tests, isolated CI fixtures, `star_schema.svg`; Phase 3 read-only role & least-privilege SQL (`sql/roles/`, `scripts/setup_readonly_role.py`), TLS/connection layer & parameterized queries (`app/db.py`, `app/queries.py`), and `pytest` security/integration test suite (`tests/test_app_db.py`) |
+
+## AI disclosure
+
+Minimal AI usage was limited to basic correctness checks, syntax reviews, and similar minor checks. All database schemas, SQL queries, application logic, and tests were built and verified directly against PostgreSQL.
+
+## Final freeze checklist
+
+After deploying on Render Free, paste the live service URL into the submission summary table above, commit and push on `main`, and freeze the final submission commit with an annotated tag:
+
+```bash
+git tag -a v1.0-final -m "Freeze final DMQL Phase 3 submission"
+git push origin v1.0-final
+```
 
 ---
 

@@ -110,3 +110,50 @@ jobs:
       # The script exits 0 only if dbt FAILS on ci/fixture_invalid.sql, then drops the DB.
       - name: Apply invalid fixture and assert dbt tests fail
         run: bash scripts/run_fixture_build.sh invalid
+
+  test-app:
+    name: App security and analytical query tests (pytest)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: dmql_ci
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PGHOST: localhost
+      PGPORT: "5432"
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      DBT_CI_ISOLATED_DB: dmql_ci
+      DB_HOST: localhost
+      DB_PORT: "5432"
+      DB_NAME: dmql_ci
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      APP_DB_HOST: localhost
+      APP_DB_PORT: "5432"
+      APP_DB_NAME: dmql_ci
+      APP_DB_USER: analytics_reader
+      APP_DB_PASSWORD: ci_reader_pass
+      APP_DB_SSLMODE: prefer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ensure psql client
+        run: command -v psql || (sudo apt-get update && sudo apt-get install -y postgresql-client)
+      - name: Load fixture and build marts
+        run: bash scripts/run_fixture_build.sh valid
+      - name: Create read-only application role
+        run: python scripts/setup_readonly_role.py
+      - name: Run pytest suite against read-only role
+        run: pytest tests/test_app_db.py -v

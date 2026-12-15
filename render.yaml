@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: retail-analytics-dashboard
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-app.txt
+    startCommand: streamlit run app/dashboard.py --server.address=0.0.0.0 --server.port=$PORT --server.headless=true
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: APP_DB_SSLMODE
+        value: require
+      - key: APP_DATABASE_URL
+        sync: false

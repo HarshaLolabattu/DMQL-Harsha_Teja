@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="540" viewBox="0 0 1120 540" font-family="Helvetica, Arial, sans-serif" font-size="12">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#444"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#922b21"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="540" fill="#ffffff"/>
+  <text x="560" y="32" text-anchor="middle" font-size="18" font-weight="bold" fill="#111">End-to-End Application Architecture (Phases 1 - 3)</text>
+  <text x="560" y="52" text-anchor="middle" font-size="12" fill="#444">Separate loader/dbt credentials from the least-privilege read-only role used by the hosted Streamlit dashboard.</text>
+
+  <!-- Phase 1: CSV + Ingest -->
+  <rect x="30" y="88" width="215" height="160" rx="6" fill="#f7f9fc" stroke="#4a607a" stroke-width="1.5"/>
+  <rect x="30" y="88" width="215" height="28" rx="6" fill="#4a607a"/>
+  <rect x="30" y="108" width="215" height="8" fill="#4a607a"/>
+  <text x="137.5" y="107" text-anchor="middle" font-weight="bold" fill="#fff" font-size="13">Phase 1: Source &amp; Ingest</text>
+  <text x="44" y="136" font-weight="bold" fill="#111">Raw CSVs (data/)</text>
+  <text x="44" y="155" fill="#333">- orders_export.csv (1,007)</text>
+  <text x="44" y="173" fill="#333">- supplier_catalog.csv (124)</text>
+  <line x1="44" y1="186" x2="230" y2="186" stroke="#d0d7de"/>
+  <text x="44" y="205" font-weight="bold" fill="#111">ingest.py + schema.sql</text>
+  <text x="44" y="223" fill="#333">- Clean, reject, upsert (ON CONFLICT)</text>
+  <text x="44" y="239" fill="#555" font-size="11">Uses loader creds (DB_*)</text>
+
+  <!-- PostgreSQL Cluster Container -->
+  <rect x="285" y="76" width="465" height="390" rx="8" fill="#fafbfc" stroke="#1f4e79" stroke-width="1.8"/>
+  <rect x="285" y="76" width="465" height="30" rx="8" fill="#1f4e79"/>
+  <rect x="285" y="98" width="465" height="8" fill="#1f4e79"/>
+  <text x="517.5" y="96" text-anchor="middle" font-weight="bold" fill="#fff" font-size="14">PostgreSQL Database (TLS required on hosted DB)</text>
+
+  <!-- public schema -->
+  <rect x="305" y="124" width="205" height="145" rx="6" fill="#fff" stroke="#6c7a89" stroke-width="1.4"/>
+  <rect x="305" y="124" width="205" height="24" rx="6" fill="#6c7a89"/>
+  <rect x="305" y="140" width="205" height="8" fill="#6c7a89"/>
+  <text x="407.5" y="140" text-anchor="middle" font-weight="bold" fill="#fff" font-size="12">public (3NF Source Tables)</text>
+  <text x="317" y="166" fill="#222">categories (6), customers (150)</text>
+  <text x="317" y="184" fill="#222">suppliers (12), products (60)</text>
+  <text x="317" y="202" fill="#222">product_suppliers (120)</text>
+  <text x="317" y="220" fill="#222">orders (500), order_items (1,000)</text>
+  <text x="317" y="255" fill="#922b21" font-size="11" font-weight="bold">analytics_reader: DENIED</text>
+
+  <!-- staging schema -->
+  <rect x="530" y="124" width="200" height="145" rx="6" fill="#fff" stroke="#6c7a89" stroke-width="1.4"/>
+  <rect x="530" y="124" width="200" height="24" rx="6" fill="#6c7a89"/>
+  <rect x="530" y="140" width="200" height="8" fill="#6c7a89"/>
+  <text x="630" y="140" text-anchor="middle" font-weight="bold" fill="#fff" font-size="12">staging (dbt Views)</text>
+  <text x="542" y="166" fill="#222">7 staging views (stg_*)</text>
+  <text x="542" y="184" fill="#222">int_product_supplier_summary</text>
+  <text x="542" y="204" fill="#444" font-size="11">- Standardizes names &amp; types</text>
+  <text x="542" y="220" fill="#444" font-size="11">- Collapses M:N bridge (1:1)</text>
+  <text x="542" y="255" fill="#922b21" font-size="11" font-weight="bold">analytics_reader: DENIED</text>
+
+  <!-- marts schema -->
+  <rect x="305" y="295" width="425" height="150" rx="6" fill="#f4faf6" stroke="#1e7b34" stroke-width="1.6"/>
+  <rect x="305" y="295" width="425" height="26" rx="6" fill="#1e7b34"/>
+  <rect x="305" y="313" width="425" height="8" fill="#1e7b34"/>
+  <text x="517.5" y="312" text-anchor="middle" font-weight="bold" fill="#fff" font-size="13">marts (Star Schema Tables - 29 dbt Tests Verified)</text>
+  <text x="320" y="340" font-weight="bold" fill="#111">fct_order_items (1,000 rows)</text>
+  <text x="320" y="358" fill="#333">Line grain: quantity, gross/discount/net_amount, est_cost_amount</text>
+  <text x="320" y="382" font-weight="bold" fill="#111">Dimensions:</text>
+  <text x="320" y="400" fill="#333">dim_products (60)  |  dim_customers (150)  |  dim_date (184 days)</text>
+  <text x="320" y="430" fill="#1e7b34" font-size="11.5" font-weight="bold">analytics_reader: SELECT on fct_order_items, dim_date, dim_products (dim_customers DENIED)</text>
+
+  <!-- Phase 2: dbt build -->
+  <rect x="30" y="285" width="215" height="160" rx="6" fill="#faf7fc" stroke="#5b4b8a" stroke-width="1.5"/>
+  <rect x="30" y="285" width="215" height="28" rx="6" fill="#5b4b8a"/>
+  <rect x="30" y="305" width="215" height="8" fill="#5b4b8a"/>
+  <text x="137.5" y="304" text-anchor="middle" font-weight="bold" fill="#fff" font-size="13">Phase 2: dbt &amp; CI</text>
+  <text x="44" y="332" font-weight="bold" fill="#111">dbt build (dbt/)</text>
+  <text x="44" y="350" fill="#333">- 12 models, 29 data tests</text>
+  <text x="44" y="368" fill="#333">- SQLFluff + pytest in GitHub CI</text>
+  <line x1="44" y1="382" x2="230" y2="382" stroke="#d0d7de"/>
+  <text x="44" y="401" font-weight="bold" fill="#111">setup_readonly_role.py</text>
+  <text x="44" y="419" fill="#333">- Grants marts.* SELECT only</text>
+  <text x="44" y="435" fill="#555" font-size="11">Uses admin/dbt creds (DB_*)</text>
+
+  <!-- Phase 3: Streamlit App on Render -->
+  <rect x="795" y="110" width="295" height="315" rx="6" fill="#fdf5f4" stroke="#7b2d26" stroke-width="1.6"/>
+  <rect x="795" y="110" width="295" height="28" rx="6" fill="#7b2d26"/>
+  <rect x="795" y="130" width="295" height="8" fill="#7b2d26"/>
+  <text x="942.5" y="129" text-anchor="middle" font-weight="bold" fill="#fff" font-size="13">Phase 3: Streamlit on Render Free</text>
+
+  <text x="810" y="160" font-weight="bold" fill="#111">app/db.py (Security &amp; Pool)</text>
+  <text x="810" y="178" fill="#333">- APP_DATABASE_URL / APP_DB_*</text>
+  <text x="810" y="196" fill="#333">- Enforces sslmode=require (remote)</text>
+  <text x="810" y="214" fill="#333">- Pooled Engine + safe error text</text>
+
+  <line x1="810" y1="228" x2="1075" y2="228" stroke="#e2d0ce"/>
+
+  <text x="810" y="248" font-weight="bold" fill="#111">app/queries.py (Bound SQL)</text>
+  <text x="810" y="266" fill="#333">- Validates dates, status, categories</text>
+  <text x="810" y="284" fill="#333">- Parameterized SELECT on marts.*</text>
+
+  <line x1="810" y1="298" x2="1075" y2="298" stroke="#e2d0ce"/>
+
+  <text x="810" y="318" font-weight="bold" fill="#111">app/dashboard.py (UI &amp; Cache)</text>
+  <text x="810" y="336" fill="#333">- 4 Altair charts + SQL sidebar filters</text>
+  <text x="810" y="354" fill="#333">- @st.cache_data (TTL = 300 s)</text>
+  <text x="810" y="372" fill="#333">- Binds 0.0.0.0:$PORT (headless)</text>
+  <text x="810" y="390" fill="#555" font-size="11">Health check: /_stcore/health</text>
+  <text x="810" y="408" fill="#555" font-size="11">Stack traces hidden in hosted UI</text>
+
+  <!-- Arrows -->
+  <line x1="245" y1="168" x2="303" y2="168" stroke="#444" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="510" y1="195" x2="528" y2="195" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="245" y1="365" x2="303" y2="365" stroke="#444" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="630" y1="269" x2="630" y2="293" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="730" y1="355" x2="793" y2="355" stroke="#444" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="762" y="346" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#1e7b34">TLS</text>
+  <text x="762" y="372" text-anchor="middle" font-size="10.5" fill="#444">RO SQL</text>
+
+  <!-- Footer legend -->
+  <text x="30" y="505" font-size="11.5" fill="#444">Security boundary: Phase 1/2 loader credentials (DB_*) are kept strictly separate from Phase 3 runtime credentials (APP_DB_* / APP_DATABASE_URL).</text>
+  <text x="30" y="523" font-size="11.5" fill="#444">Local contingency: All components run identically against local PostgreSQL when Render Free is cold-starting or offline.</text>
+</svg>
