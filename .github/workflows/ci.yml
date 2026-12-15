@@ -131,11 +131,6 @@ jobs:
       PGUSER: postgres
       PGPASSWORD: postgres
       DBT_CI_ISOLATED_DB: dmql_ci
-      DB_HOST: localhost
-      DB_PORT: "5432"
-      DB_NAME: dmql_ci
-      DB_USER: postgres
-      DB_PASSWORD: postgres
       APP_DB_HOST: localhost
       APP_DB_PORT: "5432"
       APP_DB_NAME: dmql_ci
@@ -154,6 +149,12 @@ jobs:
       - name: Load fixture and build marts
         run: bash scripts/run_fixture_build.sh valid
       - name: Create read-only application role
+        env:
+          DB_HOST: localhost
+          DB_PORT: "5432"
+          DB_NAME: dmql_ci
+          DB_USER: postgres
+          DB_PASSWORD: postgres
         run: python scripts/setup_readonly_role.py
       - name: Run pytest suite against read-only role
         run: pytest tests/test_app_db.py -v
