@@ -19,7 +19,7 @@ An end-to-end retail order and supplier analytics project built on PostgreSQL. I
 | Item | Location / Value |
 |---|---|
 | Repository | https://github.com/HarshaLolabattu/DMQL-Harsha_Teja |
-| Hosted application URL | `[Add Render Free URL after deploy]` (local contingency below) |
+| Hosted application URL | `[https://retail-analytics-dashboard-fjsf.onrender.com]` |
 | Architecture diagram | [`architecture.svg`](architecture.svg) (and Mermaid below) |
 | Operational schema (3NF) | [`schema.sql`](schema.sql) and [`erd.svg`](erd.svg) |
 | Analytical schema (Star) | [`dbt/models/marts/`](dbt/models/marts/) and [`star_schema.svg`](star_schema.svg) |
@@ -29,7 +29,7 @@ An end-to-end retail order and supplier analytics project built on PostgreSQL. I
 | Render deployment config | [`render.yaml`](render.yaml), [`requirements-app.txt`](requirements-app.txt) |
 | Live screenshots | [`docs/screenshots/dashboard_overview.png`](docs/screenshots/dashboard_overview.png), [`docs/screenshots/dashboard_filtered.png`](docs/screenshots/dashboard_filtered.png) |
 | CI workflow | https://github.com/HarshaLolabattu/DMQL-Harsha_Teja/actions/workflows/ci.yml |
-| Team walkthrough video (6-8 min) | `[Add walkthrough video link on submission]` |
+| Team walkthrough video (6-8 min) | `(https://drive.google.com/file/d/1Lq11s6spj6ybQrZlGfZQJPpuVvuBocmF/view?usp=sharing)` |
 | Contributions & integration notes | [`docs/contributions.md`](docs/contributions.md) |
 | Final tag | `v1.0-final` (see [Final freeze checklist](#final-freeze-checklist)) |
 
