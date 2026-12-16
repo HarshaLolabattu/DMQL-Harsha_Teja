@@ -68,7 +68,7 @@ def main():
             if exists:
                 cur.execute(
                     sql.SQL(
-                        "ALTER ROLE {} WITH LOGIN NOSUPERUSER NOCREATEDB "
+                        "ALTER ROLE {} WITH LOGIN NOCREATEDB "
                         "NOCREATEROLE NOINHERIT PASSWORD %s"
                     ).format(sql.Identifier(app_user)),
                     (app_password,),
@@ -76,7 +76,7 @@ def main():
             else:
                 cur.execute(
                     sql.SQL(
-                        "CREATE ROLE {} WITH LOGIN NOSUPERUSER NOCREATEDB "
+                        "CREATE ROLE {} WITH LOGIN NOCREATEDB "
                         "NOCREATEROLE NOINHERIT PASSWORD %s"
                     ).format(sql.Identifier(app_user)),
                     (app_password,),
