@@ -26,8 +26,9 @@ models:
     marts:
       +schema: marts
       +materialized: table
-      +post-hook:
-        - "{{ grant_app_readonly() }}"
+
+on-run-end:
+  - "{{ grant_app_readonly() }}"
 
 tests:
   retail_analytics:

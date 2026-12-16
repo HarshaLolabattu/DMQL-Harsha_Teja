@@ -27,7 +27,7 @@ This record tracks team responsibilities, artifacts, pull request reviews, and w
 | Item | Branch / Link | Owner | Reviewer | Notes |
 |---|---|---|---|---|
 | Phase 2 analytical SQL, EXPLAIN study, CI | `phase2-sql-performance-ci` (PR #1, commit `dd32c8f`) | Harsha (`HarshaLolabattu`) | Teja (`Teja-Kokku-25`) | Reviewed query grain (order-level CTE in Q2), EXPLAIN benchmark reproducibility, and CI workflow isolation before merging to `main` |
-| dbt grant preservation & teamwork record | `fix/dbt-grants-and-contributions` (PR #2) | Teja (`Teja-Kokku-25`) | Harsha (`HarshaLolabattu`) | Preserved `analytics_reader` `SELECT` grants across `dbt build` table rebuilds via post-hook macro and verified teamwork record before merging to `main` |
+| dbt grant preservation & teamwork record | `fix/dbt-grants-and-contributions` (PR #2) | Teja (`Teja-Kokku-25`) | Harsha (`HarshaLolabattu`) | Preserved `analytics_reader` `SELECT` grants across `dbt build` table rebuilds via on-run-end macro and verified teamwork record before merging to `main` |
 
 *(Update issue numbers in this table if linking GitHub Issues created on the repository.)*
 
